@@ -9,7 +9,6 @@ import type { ReadLang, ReadScope } from "./speech";
 import { readBarOpen, setReadBarOpen, subscribeReadBar } from "./readbar";
 import type { BookFile, Lang, ManifestBook, Settings } from "./types";
 import {
-  BibliographyView,
   BookView,
   BrandMark,
   ChapterView,
@@ -73,8 +72,16 @@ export function App() {
   }, [attempt]);
 
   useEffect(() => {
+    // Old bibliography links open the book page scrolled to the bibliography at the bottom.
+    if (route.page === "bibliography" && books) {
+      const target = document.getElementById("bibliography");
+      if (target) {
+        target.scrollIntoView({ block: "start" });
+        return;
+      }
+    }
     window.scrollTo(0, 0);
-  }, [pageKey(route)]);
+  }, [pageKey(route), books]);
 
   useEffect(() => {
     if (route.page !== "section" || !books) return;
@@ -334,12 +341,12 @@ function renderRoute(
       </>
     );
   }
-  if (route.page === "book") return <BookView ui={ctx.ui} lang={ctx.lang} meta={meta} book={book} missing={route.missing} />;
+  // The old #/book/<ID>/bibliography page now lives at the end of the book page.
+  if (route.page === "book" || route.page === "bibliography") {
+    return <BookView ui={ctx.ui} lang={ctx.lang} both={ctx.both} meta={meta} book={book} missing={route.page === "book" ? route.missing : undefined} />;
+  }
   if (route.page === "intro") {
     return <IntroView ui={ctx.ui} lang={ctx.lang} both={ctx.both} meta={meta} book={book} rate={ctx.rate} onRate={ctx.onRate} read={ctx.read} />;
-  }
-  if (route.page === "bibliography") {
-    return <BibliographyView ui={ctx.ui} lang={ctx.lang} both={ctx.both} meta={meta} book={book} />;
   }
   if (route.page === "chapter") {
     return <ChapterView ui={ctx.ui} lang={ctx.lang} meta={meta} book={book} chapter={route.chapter} />;

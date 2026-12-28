@@ -7,7 +7,6 @@ import { groupLabel, type Messages } from "./i18n";
 import { blocksFromMarkdown } from "./markdown";
 import { formatCitation, parseReference, sectionFor } from "./reference";
 import {
-  bibliographyHref,
   bookHref,
   chapterHref,
   introHref,
@@ -78,6 +77,7 @@ export function HomeView({
       <header className="hero">
         <Cross />
         <h1 id="page-title">{ui.appTitle}</h1>
+        <p className="hero-credit">Developed and published by ZB, Copyright 2026</p>
       </header>
       {last ? (
         <a className="continue-card" href={sectionHref(last.code, last.sectionId)}>
@@ -156,12 +156,14 @@ export function BookView({
   lang,
   meta,
   book,
+  both,
   missing,
 }: {
   ui: Messages;
   lang: Lang;
   meta: ManifestBook;
   book: BookFile;
+  both: boolean;
   missing?: string;
 }) {
   const present = new Set(book.sections.map((section) => section.chapter));
@@ -174,7 +176,6 @@ export function BookView({
       {missing ? <p className="banner">{ui.notLoaded}</p> : null}
       <nav className="book-links">
         <a href={introHref(meta.code)}>{ui.introduction}</a>
-        <a href={bibliographyHref(meta.code)}>{ui.bibliography}</a>
       </nav>
       <h2>{ui.chapters}</h2>
       <div className="chapter-grid">
@@ -191,7 +192,46 @@ export function BookView({
         )}
       </div>
       {inactive ? <p className="note">{ui.inactiveChapters}</p> : null}
+      <BibliographySection ui={ui} lang={lang} both={both} book={book} />
     </>
+  );
+}
+
+/** Bibliography shown at the very end of the book page. */
+function BibliographySection({
+  ui,
+  lang,
+  both,
+  book,
+}: {
+  ui: Messages;
+  lang: Lang;
+  both: boolean;
+  book: BookFile;
+}) {
+  return (
+    <section id="bibliography" className="book-bibliography" aria-labelledby="bibliography-title">
+      <h2 id="bibliography-title">{ui.bibliography}</h2>
+      <h3>{ui.bibleText}</h3>
+      <ul className="works">
+        <li>{book.sources.bible_en}</li>
+        <li>{book.sources.bible_mk}</li>
+      </ul>
+      <Columns
+        lang={lang}
+        both={both}
+        render={(column) => (
+          <>
+            <h3>{column === "mk" ? "Користени дела" : "Works cited"}</h3>
+            <ol className="works">
+              {book.bibliography[column].map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ol>
+          </>
+        )}
+      />
+    </section>
   );
 }
 
@@ -422,46 +462,6 @@ export function IntroView({
         onVoice={speaker.onVoice}
       />
     </div>
-  );
-}
-
-export function BibliographyView({
-  ui,
-  lang,
-  both,
-  meta,
-  book,
-}: {
-  ui: Messages;
-  lang: Lang;
-  both: boolean;
-  meta: ManifestBook;
-  book: BookFile;
-}) {
-  return (
-    <>
-      <h1 id="page-title">{ui.bibliography}</h1>
-      <p className="ref">{meta.name[lang]}</p>
-      <h2>{ui.bibleText}</h2>
-      <ul className="works">
-        <li>{book.sources.bible_en}</li>
-        <li>{book.sources.bible_mk}</li>
-      </ul>
-      <Columns
-        lang={lang}
-        both={both}
-        render={(column) => (
-          <>
-            <h2>{column === "mk" ? "Користени дела" : "Works cited"}</h2>
-            <ol className="works">
-              {book.bibliography[column].map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ol>
-          </>
-        )}
-      />
-    </>
   );
 }
 

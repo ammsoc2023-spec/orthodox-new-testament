@@ -155,6 +155,12 @@ h2 { font-size: 1.15rem; margin: 1.2rem 0 0.4rem; }
 }
 .hero { text-align: center; padding: 0.4rem 0 0.6rem; }
 .hero .cross { width: 2.2rem; height: 2.2rem; }
+.hero-credit {
+  margin: 0.35rem 0 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
 .install-note { font-size: 0.92rem; }
 .continue-card, .book-row, .section-list a, .book-links a {
   display: flex;
@@ -177,6 +183,14 @@ h2 { font-size: 1.15rem; margin: 1.2rem 0 0.4rem; }
 .soon { color: var(--gold); }
 .book-links { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 .book-links a { flex-direction: row; }
+.book-bibliography {
+  margin-top: 2rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 8.5rem;
+}
+.book-bibliography h3 { font-size: 1rem; margin: 1rem 0 0.3rem; }
+.book-bibliography .works li + li { margin-top: 0.35rem; }
 .chapter-grid { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .chapter-grid a, .chapter-grid .off {
   width: 2.75rem;
