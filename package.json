@@ -6,17 +6,23 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
     "build": "tsc --noEmit && vite build",
+    "mobile:build": "VITE_BASE=/ npm run build",
+    "mobile:sync": "VITE_BASE=/ npm run build && npx cap sync",
     "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
     "test": "vitest run",
     "test:ui": "playwright test",
     "icons": "node scripts/make-icons.mjs"
   },
   "dependencies": {
+    "@capacitor/core": "^9.2.1",
     "@fontsource/noto-serif": "^5.3.1",
     "minisearch": "^7.2.0",
     "preact": "^11.3.0"
   },
   "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/ios": "^9.2.1",
     "@playwright/test": "^1.66.0",
     "@preact/preset-vite": "^2.10.6",
     "typescript": "^7.1.2",

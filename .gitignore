@@ -10,3 +10,8 @@ playwright-report
 test-results
 blob-report
 *.tsbuildinfo
+
+# Signing keys (never commit these)
+*.jks
+*.keystore
+android/app/release/
