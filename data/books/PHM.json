@@ -1,0 +1,217 @@
+{
+  "book": {
+    "code": "PHM",
+    "order": 18,
+    "name": {
+      "en": "Philemon",
+      "mk": "Филимон"
+    },
+    "chapters": 1
+  },
+  "intro": {
+    "en": "**Philemon** is St Paul’s shortest and most intimate letter — a single chapter of twenty-five verses written from prison (probably Rome, around AD 60–62) alongside Colossians. It is a personal appeal on behalf of Onesimus, a runaway slave from Colossae who had encountered Paul in prison, repented, and been baptised into Christ. Sending Onesimus back to his Christian master Philemon, Paul refuses to issue orders and instead appeals “for love’s sake”, asking Philemon to welcome Onesimus back “no longer as a slave but more than a slave—a beloved brother”, and offering to pay any debt himself (“put that on my account”). In twenty-five brief verses, Philemon shows the Gospel transforming human dignity, forgiveness, and reconciliation from the inside out. St John Chrysostom’s three Homilies on Philemon are the main guide for this commentary.",
+    "mk": "**Посланието до Филимон** е најкраткото и најличното послание на Св. апостол Павле — едно поглавје од дваесет и пет стихови напишано од затвор (најверојатно Рим, околу 60–62 година) истовремено со Посланието до Колосјаните. Тоа е лична молба за Онисим, избеган роб од Колос, кој го сретнал Павле во затворот, се покајал и се крстил во Христос. Враќајќи го Онисим кај неговиот христијански господар Филимон, Павле не наредува, туку моли „од љубов“ Филимон да го прими „веќе не како роб, туку повеќе од роб — како возљубен брат“, нудејќи самиот да го плати секој долг. Во дваесет и пет кратки стихови, Филимон покажува како Евангелието ги преобразува човечкото достоинство, простувањето и помирувањето одвнатре. Главен водич за овој коментар се трите Беседи на Посланието до Филимон од Св. Јован Златоуст."
+  },
+  "sections": [
+    {
+      "id": "PHM-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 25
+      },
+      "reference": {
+        "en": "Philemon 1:1–25",
+        "mk": "Филимон 1,1–25"
+      },
+      "heading": {
+        "en": "A Brother Beloved: Paul's Appeal for Onesimus",
+        "mk": "Возљубен брат: Павловата молба за Онисим"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon, our beloved fellow worker,",
+          "mk": "Павле, затвореник на Исус Христос, и братот Тимотеј, до возљубениот Филимон, нашиот сотрудник,"
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "to the beloved Apphia, to Archippus our fellow soldier, and to the assembly in your house:",
+          "mk": "и до Апфија, возљубената сестра, и до Архип, нашиот соборец, и до твојата домашна црква."
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
+          "mk": "Благодат вам и мир од Бога, нашиот Отец, и од Господ Исус Христос!"
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "I thank my God always, making mention of you in my prayers,",
+          "mk": "Секогаш Му благодарам на мојот Бог, кога те спомнувам во молитвите свои,"
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "hearing of your love and of the faith which you have toward the Lord Jesus and toward all the saints,",
+          "mk": "бидејќи слушам за твојата љубов и вера, која ја имаш во Господ Исус и кон сите светии,"
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "that the fellowship of your faith may become effective in the knowledge of every good thing which is in us in Christ Jesus.",
+          "mk": "и молам нашата заедничка вера да се покаже во тебе на дело во познанието на секое добро, кое го имаме за Исус Христос."
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "For we have much joy and comfort in your love, because the hearts of the saints have been refreshed through you, brother.",
+          "mk": "Зашто ние многу се радуваме и утешуваме поради твојата љубов, брате, бидејќи преку тебе се успокоија срцата на светиите."
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "Therefore though I have all boldness in Christ to command you that which is appropriate,",
+          "mk": "Затоа, иако имам во Христос голема слобода да ти заповедам што треба да правиш,"
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "yet for love’s sake I rather appeal to you, being such a one as Paul, the aged, but also a prisoner of Jesus Christ.",
+          "mk": "сепак, од љубов кон тебе, те молам јас, каков што сум, старецот Павле, а сега и затвореник за Исус Христос,"
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "I appeal to you for my child Onesimus, whom I have become the father of in my chains,",
+          "mk": "и те молам за моето чедо, Онисим, што го родив во оковите свои:"
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "en": "who once was useless to you, but now is useful to you and to me.",
+          "mk": "и тој некогаш беше непотребен за тебе, а сега ни е многу попотребен и тебе, и мене."
+        },
+        {
+          "c": 1,
+          "v": 12,
+          "en": "I am sending him back. Therefore receive him, that is, my own heart,",
+          "mk": "Ти го праќам назад него – прими го како да е моето срце."
+        },
+        {
+          "c": 1,
+          "v": 13,
+          "en": "whom I desired to keep with me, that on your behalf he might serve me in my chains for the Good News.",
+          "mk": "Јас сакав да го задржам кај мене, за да ми служи место тебе во оковите што ги носам за Евангелието."
+        },
+        {
+          "c": 1,
+          "v": 14,
+          "en": "But I was willing to do nothing without your consent, that your goodness would not be as of necessity, but of free will.",
+          "mk": "Но без твоја согласност не сакав ништо да направам, за да биде твојата добрина не како принуда, туку доброволна."
+        },
+        {
+          "c": 1,
+          "v": 15,
+          "en": "For perhaps he was therefore separated from you for a while that you would have him forever,",
+          "mk": "Зашто, можеби тој поради тоа се одвои од тебе за малку време, за да го примиш засекогаш,"
+        },
+        {
+          "c": 1,
+          "v": 16,
+          "en": "no longer as a slave, but more than a slave, a beloved brother—especially to me, but how much rather to you, both in the flesh and in the Lord.",
+          "mk": "не веќе како роб, а повеќе од роб, како возљубен брат, а особено за мене, и уште повеќе за тебе – и по тело, и во Господа."
+        },
+        {
+          "c": 1,
+          "v": 17,
+          "en": "If then you count me a partner, receive him as you would receive me.",
+          "mk": "И така, ако ме имаш за содругар, прими го како да си ме примил мене."
+        },
+        {
+          "c": 1,
+          "v": 18,
+          "en": "But if he has wronged you at all or owes you anything, put that to my account.",
+          "mk": "Ако, пак, во нешто ти згрешил, или ти е должен, префрли го тоа на моја сметка."
+        },
+        {
+          "c": 1,
+          "v": 19,
+          "en": "I, Paul, write this with my own hand: I will repay it (not to mention to you that you owe to me even your own self besides).",
+          "mk": "Јас, Павле, напишав со своја рака: јас ќе платам, за да не ти речам дека ти и самиот цел си ми должен."
+        },
+        {
+          "c": 1,
+          "v": 20,
+          "en": "Yes, brother, let me have joy from you in the Lord. Refresh my heart in the Lord.",
+          "mk": "Да, брате, да го добијат од тебе во Господ она за што Го молам; развесели го срцето мое во Господ."
+        },
+        {
+          "c": 1,
+          "v": 21,
+          "en": "Having confidence in your obedience, I write to you, knowing that you will do even beyond what I say.",
+          "mk": "Убеден во твојата послушност, ти напишав, знаејќи дека ќе направиш и повеќе отколку што ти велам."
+        },
+        {
+          "c": 1,
+          "v": 22,
+          "en": "Also, prepare a guest room for me, for I hope that through your prayers I will be restored to you.",
+          "mk": "А заедно со ова приготви ми и сместување, зашто се надевам дека со вашите молитви ќе ви бидам даруван вам."
+        },
+        {
+          "c": 1,
+          "v": 23,
+          "en": "Epaphras, my fellow prisoner in Christ Jesus, greets you,",
+          "mk": "Те поздравува Епафрас, кој е со мене затвореник во Христос Исус,"
+        },
+        {
+          "c": 1,
+          "v": 24,
+          "en": "as do Mark, Aristarchus, Demas, and Luke, my fellow workers.",
+          "mk": "Марко, Аристарх, Димас, Лука – моите соработници."
+        },
+        {
+          "c": 1,
+          "v": 25,
+          "en": "The grace of our Lord Jesus Christ be with your spirit. Amen.",
+          "mk": "Благодатта на нашиот Господ Исус Христос нека биде со вашиот дух. Амин!"
+        }
+      ],
+      "commentary": {
+        "en": "**A personal note to a generous friend.** Philemon is the shortest of St Paul’s letters — just twenty-five verses — yet it is one of the most tender and revolutionary documents in the New Testament. Paul writes from prison (around AD 60–62, at the same time as Colossians) to Philemon, a wealthy Christian in Colossae whose home hosted the local church. Before making a delicate request, Paul sincerely thanks God for Philemon’s faith and love, “because the hearts of the saints have been refreshed by you, brother.” Good leadership always affirms what is already good before asking for something hard.\n\n**From runaway slave to beloved brother.** Now comes the real reason for the letter. Onesimus was Philemon’s enslaved servant who had run away — and probably stolen money to fund his escape. Under Roman law, a recaptured runaway slave could be branded, beaten, or even crucified. Yet in God’s surprising providence, Onesimus ran straight into the imprisoned St Paul, heard the Gospel, repented, and was baptised! Paul lovingly calls him “my son Onesimus, whom I have begotten while in my chains” and makes a playful pun on his Greek name (Onesimus literally means “useful”): “who once was unprofitable to you, but now is profitable to you and to me.” Paul refuses to pull rank and order Philemon around; instead, “for love’s sake I rather appeal to you.” Sending Onesimus back, Paul asks for something that blew apart the entire Roman social order: receive him “no longer as a slave but more than a slave—a beloved brother, especially to me but how much more to you, both in the flesh and in the Lord.”\n\n**Put it on my account.** Look at the Gospel in miniature in verses 17–19! “If then you count me as a partner, receive him as you would me. But if he has wronged you or owes anything, put that on my account. I, Paul, am writing with my own hand. I will repay—not to mention to you that you owe me even your own self besides.” That is literally what Jesus Christ did for every one of us before the Father: He stood in our place, took our debt on His own account, and said, Receive them as You would receive Me! Paul adds a gentle, joyful hint (“knowing that you will do even more than I say” — almost certainly hinting at freeing Onesimus!) and even asks Philemon to “prepare a guest room for me” — a warm, humorous reminder that Paul hopes to visit and see how Philemon welcomed him.\n\n**The Fathers on how the Gospel dismantled slavery.** In his three Homilies on Philemon, St John Chrysostom marvels at Paul’s tact, love, and courage: instead of inciting a violent slave revolt that Rome would have crushed in blood, Paul plants a spiritual dynamite charge inside the Christian conscience. Once a master kneels beside his servant at the Chalice and embraces him as “a beloved brother... both in the flesh and in the Lord”, slavery is doomed from the inside out. Orthodox tradition also remembers St Onesimus with deep honour — early Church history (including St Ignatius of Antioch) speaks of a beloved Bishop Onesimus of Ephesus, and the Orthodox Church celebrates both St Philemon and St Onesimus as saints!\n\n**The shortest letter of St Paul—and one of the most revolutionary in human history.** At just 25 verses long, the Epistle to Philemon is a deeply personal note from an aging, imprisoned St Paul to a wealthy, generous Christian friend in Colossae named Philemon (along with Apphia, Archippus, and the church meeting in Philemon's home). Yet St John Chrysostom—who devoted three whole homilies to this tiny letter!—explains why the Church treasured it as Holy Scripture: it shows how the Gospel of Jesus Christ quietly dismantled the brutal institution of Roman slavery *from the inside out*, not by bloody riots, but by transforming human hearts into brothers!\n\n**Onesimus: from \"useless\" runaway to \"useful\" beloved brother.** Here is the dramatic backstory. Philemon owned a household slave named **Onesimus** (whose Greek name literally means \"*useful*\"). Onesimus had run away—apparently stealing money or property from Philemon—and somehow ended up in Rome, where he met the imprisoned Apostle Paul, repented, was baptized, and became Paul's devoted spiritual son! Under harsh Roman law, a recaptured runaway slave could be branded on the forehead, tortured, or even crucified. Yet Paul sends Onesimus right back to Colossae carrying this tender letter in his hand—and notice Paul's gentle, joyful wordplay on his name: \"Formerly he was *useless* to you, but now he is indeed *useful* to you and to me!\"\n\n**Appealing through love rather than pulling rank.** Notice how St Paul refuses to bully Philemon with his apostolic authority: \"Accordingly, though I am bold enough in Christ to command you to do what is required, yet **for love's sake I prefer to appeal to you**—I, Paul, an old man and now a prisoner also for Christ Jesus—I appeal to you for my child, Onesimus, whose father I became in my imprisonment.\" Sending Onesimus back is like sending Paul's \"very heart\" (*splanchna*). And then comes the astonishing, history-changing plea: perhaps Onesimus was parted from you for a little while \"that you might have him back forever, **no longer as a bondservant but more than a bondservant, as a beloved brother**—especially to me, but how much more to you, both in the flesh and in the Lord!\" St John Chrysostom marvels at those words: once a master truly embraces his former slave as a **beloved brother in the Lord**, slavery's cruelty is dead at the root!\n\n**\"Charge that to my account!\"—a living icon of Christ on the Cross.** Look at Paul's breathtaking Christ-like gesture when it comes to whatever money Onesimus owed Philemon: \"**If he has wronged you at all, or owes you anything, charge that to my account. I, Paul, write this with my own hand: I will repay it**—to say nothing of your owing me even your own self!\" St Theophylact of Ochrid and St John Chrysostom see right here a glowing living icon of what Jesus Christ did for every single one of us before the Father: we were runaway debtors with nothing to pay, and Christ stepped between us and justice, saying, \"Welcome them as My own heart—and put all their debt on My account!\"\n\n**How the story ended—and what it asks of us today.** Ancient Church tradition (echoed in St Ignatius of Antioch's letter to the Ephesians around AD 110!) joyfully tells us that Philemon did even more than Paul asked: he forgave and freed Onesimus, who later became a beloved Bishop and holy Martyr of the Orthodox Church! Philemon reminds every one of us that no past mistake puts a person beyond Christ's renewal, and that in the Church there are no \"second-class\" people—only beloved brothers and sisters united in the grace of our Lord Jesus Christ.\n\n**The quiet power of Christian reconciliation.** St John Chrysostom marvels that a twenty-five-verse personal note could carry enough Gospel light to overturn centuries of social cruelty—and heal every strained relationship in our own lives today. Whenever we choose appeal over bullying, forgiveness over scorekeeping, and brotherhood in Christ over status or past grudges, we mirror the exact self-giving love of our Lord.\n\n**Living it.** Forgiveness and reconciliation are never just abstract ideas. Like Paul stepping between Philemon and Onesimus, Christians are called to be peacemakers who absorb cost and restore broken relationships. And like Philemon, we are called to forgive generously because we owe Christ “our own selves”.\n\n**Everyday example.** Suppose someone genuinely wronged you — broke your trust, owed you money, or hurt your family — and now comes back sincerely sorry and changed. Every instinct in you wants to hold their past over their head forever. Philemon invites you to do something Christlike: remember how much Christ has cancelled on your own account, let go of the grudge, and welcome them back not as a permanent offender, but as a brother or sister in the Lord.",
+        "mk": "**Лично писмо до великодушен пријател.** Посланието до Филимон е најкраткото Павлово писмо — само дваесет и пет стихови — но едно од најнежните и најреволуционерни писма во Новиот Завет. Павле пишува од затвор (околу 60–62 година, истовремено со Колосјаните) до Филимон, имотен христијанин во Колос во чиј дом се собирала црквата. Пред да побара нешто тешко, Павле искрено Му благодари на Бога за Филимоновата вера и љубов, зашто преку него се утешиле срцата на светиите.\n\n**Од избеган роб до возљубен брат.** Еве ја причината за писмото: Онисим бил роб на Филимон кој побегнал, а веројатно и го оштетил. Според римскиот закон, фатениот бегалец можел да биде сурово казнет, па дури и распнат. Но по Божјата промисла, Онисим го сретнал затворениот апостол Павле, го чул Евангелието, се покајал и се крстил! Павле со љубов го нарекува свое чедо родено во оковите и прави нежна игра на зборови со неговото име („Онисим“ значи „корисен“): некогаш ти бил некорисен, а сега е корисен и за тебе и за мене. Павле не наредува со власт, туку моли од љубов: прими го веќе не како роб, туку повеќе од роб — како возљубен брат, и по тело и во Господа. Тоа барање го разнишало целиот римски општествен поредок одвнатре!\n\n**Стави го тоа на моја сметка.** Погледни го Евангелието во мало во стиховите 17–19: ако ме сметаш за соработник, прими го како мене; а ако ти згрешил нешто или ти должи, стави го тоа на моја сметка — јас, Павле, ќе платам! Токму тоа го направи Исус Христос за секој од нас: застана на наше место, го зеде нашиот долг врз Себе и рече да нè примат како Него! Павле со топла доверба додава дека знае оти Филимон ќе направи и повеќе од она што го бара (навестувајќи ослободување на Онисим) и со насмевка го моли да му подготви гостинска соба кога ќе дојде.\n\n**Светите Отци за тоа како Евангелието го сруши ропството.** Во трите Беседи на Посланието до Филимон, Св. Јован Златоуст му се восхитува на Павловиот такт и храброст: наместо да крева крвав бунт, Павле поставил духовна сила во христијанската совест. Штом господарот ќе се причести покрај слугата и ќе го прегрне како возљубен брат во Господа, ропството веќе е осудено на пропаст одвнатре. Православната Црква со голема чест ги слави и Св. Филимон и Св. Онисим како светии!\n\n**Најкраткото, но едно од најдлабоките посланија на Свети Павле.** Со само дваесет и пет стиха, Посланието до Филимон е лично писмо од остарениот, затворен Свети Павле до неговиот богат и гостољубив пријател Филимон во Колоса (заедно со Апфија, Архип и црквата во неговиот дом). Свети Јован Златоуст, кој му посветил три цели беседи на ова мало писмо, објаснува зошто Црквата го чува во Светото Писмо: тоа покажува како Евангелието тивко го урнало суровото римско ропство *однатре*, претворајќи ги господарите и робовите во вистински браќа во Христа!\n\n**Онисим: од „бескорисен“ бегалец до „корисен“ возљубен брат.** Еве ја трогателната приказна: Филимон имал роб по име **Онисим** (што на грчки значи „*корисен*“), кој побегнал — веројатно оштетувајќи го својот господар — и во Рим го сретнал затворениот Павле, се покајал, се крстил и му станал сакан духовен син! Според суровиот римски закон, избеганиот роб го чекала страшна казна. Но Павле го враќа Онисим назад во Колоса со ова нежно писмо и со топла игра на зборови: „Некогаш ти беше *бескорисен*, а сега и тебе и мене ни е *корисен*!“\n\n**Молба во љубов наместо наредба со власт.** Павле не му наредува на Филимон со својот апостолски авторитет, туку го моли од љубов — како „старец, а сега и затвореник за Исуса Христа“ — за своето чедо Онисим, кого го роди во оковите, испраќајќи му го назад „како своето сопствено срце“! А потоа доаѓа реченицата што ја сменила историјата: можеби накратко се разделил од тебе за да го примиш засекогаш, „**веќе не како роб, туку повеќе од роб — како возљубен брат**, особено за мене, а колку повеќе за тебе, и по тело и во Господа!“ Златоуст се восхитува: штом човекот ќе го прегрне својот некогашен роб како возљубен брат во Господа, ропството е победено во самиот корен!\n\n**„Стави го тоа на моја сметка!“ — жива икона на Христа на Крстот.** Погледнете го Христоликиот гест на Павле за долгот на Онисим: „**Ако ти направил некаква неправда или ти должи нешто, стави го тоа на моја сметка! Јас, Павле, напишав со своја рака: јас ќе ти платам!**“ Свети Теофилакт Охридски и Златоуст овде гледаат прекрасна икона на Христовото спасение: и ние бевме бегалци и должници, а Христос застана пред Отецот велејќи: „Прими ги како Моето срце — нивниот долг стави го на Моја сметка!“\n\n**Славниот крај на приказната во Црковното Предание.** Древното Предание сведочи дека Филимон направил и повеќе отколку што барал Павле: му простил и го ослободил Онисим, кој подоцна станал славен епископ и свет маченик на Православната Црква! Ова мало писмо нè потсетува дека пред Христа никој не е отпишан и дека во Црквата сите сме возљубени браќа и сестри во благодатта на нашиот Господ Исус Христос. Свети Јован Златоуст потсетува дека ова кратко писмо носи светлина доволна да ја исцели секоја човечка поделба и денес: кога наместо гордост и злопамтење избираме простување, почит и вистинска братска љубов во Христа, ние стануваме живи сведоци на Неговото спасително милосрдие.\n\n**Како да се живее.** Простувањето и помирувањето никогаш не се само убави теории. Како Павле меѓу Филимон и Онисим, повикани сме да бидеме миротворци, а како Филимон — великодушно да простуваме зашто на Христос Му го должиме сопствениот живот.\n\n**Пример од секојдневието.** Замисли некој навистина да ти згрешил — ти ја изневерил довербата или ти останал должен — а сега се враќа искрено покајан и променет. Секој човечки инстинкт сака засекогаш да му го држи минатото пред нос. Посланието до Филимон те повикува на нешто христолико: сети се колку Христос ти простил на твоја сметка, пушти ја горчината и прими го тој човек назад како брат или сестра во Господа."
+      },
+      "think": {
+        "en": "Is there someone whose past mistake you are still holding against them, and how does remembering that Christ put your own debt “on His account” help you forgive?",
+        "mk": "Дали има некој чија мината грешка сè уште му ја држиш на сметка, и како свеста дека Христос го зел твојот долг „на Своја сметка“ ти помага да простиш?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "St John Chrysostom, Homilies on Philemon (NPNF 1st series, vol. 13; New Advent).",
+      "Blessed Theophylact of Ohrid, Explanation of the Epistle to Philemon (paraphrased).",
+      "St Ignatius of Antioch, Epistle to the Ephesians (mentioning Bishop Onesimus, paraphrased).",
+      "St Justin Popović, Commentary on the Epistles of St Paul (paraphrased).",
+      "The Divine Liturgy of St John Chrysostom; the Orthodox Synaxarion (Feasts of St Philemon and St Onesimus)."
+    ],
+    "mk": [
+      "Св. Јован Златоуст, Беседи на Посланието до Филимон.",
+      "Блажениот Теофилакт Охридски, Толкување на Посланието до Филимон (парафразирано).",
+      "Св. Игнатиј Богоносец, Послание до Ефесјаните (за епископот Онисим, парафразирано).",
+      "Св. Јустин Поповиќ, Толкување на посланијата на Св. апостол Павле (парафразирано).",
+      "Божествена Литургија на Св. Јован Златоуст; Православен Синаксар (празници на Св. Филимон и Св. Онисим)."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}

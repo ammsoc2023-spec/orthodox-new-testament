@@ -1,0 +1,1079 @@
+{
+  "book": {
+    "code": "1TI",
+    "order": 15,
+    "name": {
+      "en": "1 Timothy",
+      "mk": "1 Тимотеј"
+    },
+    "chapters": 6
+  },
+  "intro": {
+    "en": "**First Timothy** is the first of the three “Pastoral Epistles” (1 Timothy, 2 Timothy, and Titus), written by St Paul around AD 63–65 after his first Roman imprisonment. Paul had left his young spiritual son Timothy in Ephesus to guide a large, vibrant church that was facing false teachers, disorderly worship, and confusion about leadership and money. Reading like a seasoned bishop’s handbook to a younger pastor, the letter is rich with practical Orthodox wisdom: praying for all people and rulers, the character of bishops and deacons, the Church as “the pillar and ground of the truth” (3:15), the goodness of God’s creation, caring for widows and elders, contentment over greed, and guarding the apostolic deposit of faith. St John Chrysostom’s eighteen Homilies on First Timothy are the main guide for this commentary.",
+    "mk": "**Првото послание до Тимотеј** е првото од трите „Пастирски посланија“ (1 Тимотеј, 2 Тимотеј и Тит), напишано од Св. апостол Павле околу 63–65 година по неговото прво римско затвореништво. Павле го оставил своето младо духовно чедо Тимотеј во Ефес да води голема црква која се соочувала со лажни учители, нереди во богослужбата и забуна околу водството и парите. Напишано како прирачник од искусен епископ до помлад пастир, посланието е полно со практична православна мудрост: молитва за сите луѓе и власти, особини на епископите и ѓаконите, Црквата како „столб и тврдина на вистината“ (3,15), добрината на Божјото создание, грижа за вдовиците и презвитерите, задоволство наместо среброљубие и чување на доверената вера. Главен водич за овој коментар се осумнаесетте Беседи на Првото послание до Тимотеј од Св. Јован Златоуст."
+  },
+  "sections": [
+    {
+      "id": "1TI-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 11
+      },
+      "reference": {
+        "en": "1 Timothy 1:1–11",
+        "mk": "1 Тимотеј 1,1–11"
+      },
+      "heading": {
+        "en": "Warning Against False Doctrine",
+        "mk": "Опомена против лажните учења"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Paul, an apostle of Jesus Christ according to the commandment of God our Savior and the Lord Jesus Christ our hope,",
+          "mk": "Павле, апостол на Исус Христос, по повелба на Бога нашиот Спасител и Господ Исус Христос, нашата надеж,"
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "to Timothy, my true child in faith: Grace, mercy, and peace from God our Father and Christ Jesus our Lord.",
+          "mk": "до Тимотеј, вистинското чедо по вера. Благодат, милост и мир од Бог Отецот наш и Христос Исус нашиот Господ!"
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "As I urged you when I was going into Macedonia, stay at Ephesus that you might command certain men not to teach a different doctrine,",
+          "mk": "Како што на тргнување за Македонија те молев да останеш во Ефес да им заповедаш на некои да не проповедаат друго учење,"
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "and not to pay attention to myths and endless genealogies, which cause disputes rather than God’s stewardship, which is in faith.",
+          "mk": "и да не се занимаваат со басни и бескрајни родословија, кои повеќе предизвикуваат расправии, отколку Божјо устројство во верата."
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "But the goal of this command is love from a pure heart, a good conscience, and sincere faith,",
+          "mk": "А целта на оваа заповед е: љубов од чисто срце, добра совест и нелицемерна вера."
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "from which things some, having missed the mark, have turned away to vain talking,",
+          "mk": "Некои, откако не ги постигнаа тие работи, се оддадоа во празнословија,"
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "desiring to be teachers of the law, though they understand neither what they say nor about what they strongly affirm.",
+          "mk": "и сакаат да бидат учители по Законот, но не разбираат ни што зборуваат, ниту што тврдат."
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "But we know that the law is good if a person uses it lawfully,",
+          "mk": "А ние знеме дека Законот е добар, ако некој законски го применува."
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "as knowing this, that law is not made for a righteous person, but for the lawless and insubordinate, for the ungodly and sinners, for the unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,",
+          "mk": "Знаејќи дека Законот не е установен за праведник, туку за беззаконици и непокорници, за нечестиви и за грешници, за неправедни и осквернители, за таткоубијци и мајкоубијци, за човекоубијци,"
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "for the sexually immoral, for homosexuals, for slave-traders, for liars, for perjurers, and for any other thing contrary to the sound doctrine,",
+          "mk": "за блудници, за мажеложници, трговци со робје, клетвопрестапници, скотоложници, лажливци, и за сѐ друго, што е спротивно на здравата наука,"
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "en": "according to the Good News of the glory of the blessed God, which was committed to my trust.",
+          "mk": "според славното Евангелие на блажениот Бог, кое ми е мене доверено."
+        }
+      ],
+      "commentary": {
+        "en": "**Guarding the truth in Ephesus.** Paul writes as a spiritual father to Timothy, his “true son in the faith”, whom he has left in Ephesus to guide a bustling, influential church. Notice Paul’s greeting: “Grace, mercy, and peace” — adding “mercy” to his usual greeting because pastoral leadership needs extra mercy every single day. Timothy’s first task is urgent: stop self-appointed teachers from pushing “fables and endless genealogies” — speculative myths and hair-splitting debates that stir up arguments instead of building real faith.\n\n**The real aim of Christian teaching.** How do you tell healthy teaching from toxic religious talk? Paul gives a crystal-clear test: “Now the purpose of the commandment is love from a pure heart, from a good conscience, and from sincere faith.” Notice that! True Orthodox theology is never about winning arguments or showing off how clever you are. If someone’s obsession with religion makes them harsh, proud, and quarrelsome, they have wandered into “idle talk” and missed the whole point.\n\n**Using the Law rightly.** Those false teachers wanted to sound impressive as “teachers of the law”, yet they did not understand what God’s Law is for. “But we know that the law is good if one uses it lawfully.” The Law is like a mirror or a boundary fence: it exposes sin and restrains destructive behaviour — violence, lying, exploitation, immorality — so that people see their need for healing. It was never meant to be a club for self-righteous people to beat others with, nor a substitute for “the glorious gospel of the blessed God”.\n\n**The Fathers on love and sound doctrine.** In his second Homily on First Timothy, St John Chrysostom explains that faith, a good conscience, and a pure heart are the soil out of which genuine love grows — you cannot separate right belief (orthodoxy) from right living (orthopraxy). Blessed Theophylact of Ohrid adds that God’s Law acts like a doctor’s diagnosis: it names the disease honestly so that the patient runs to Christ the Physician.\n\n**A father passing the torch to a young bishop.** With First Timothy we enter the \"Pastoral Epistles\" (1–2 Timothy and Titus)—warm, hands-on letters written by an aging St Paul to his dearest spiritual sons now overseeing churches. Notice the tender opening: \"To Timothy, my true child in the faith: Grace, *mercy*, and peace from God the Father and Christ Jesus our Lord.\" St John Chrysostom notes that in his letters to churches Paul writes \"grace and peace,\" yet to individual pastors he adds **mercy**—because spiritual leaders carry heavy burdens and need God's tender mercy every single day! Paul left Timothy in the great city of Ephesus specifically to stop certain teachers from spreading \"different doctrine\" and getting tangled in \"myths and endless genealogies\" that only breed empty arguments instead of godly stewardship by faith.\n\n**The true goal of every Christian teaching: pure love.** Right away, Paul gives us one of the clearest measuring sticks in the entire New Testament for testing any sermon, book, or theology class: \"**The aim of our charge is love that issues from a pure heart and a good conscience and a sincere faith.**\" St John Chrysostom and St Theophylact of Ochrid love those three roots of genuine love: a *pure heart* (free from selfish manipulation), a *good conscience* (honest, repentant living), and a *sincere [unhypocritical] faith* (trusting Christ without play-acting). Whenever religious discussions turn into angry ego-battles or pointless speculation, they have wandered off the road—even if the speakers pretend to be \"teachers of the law\" without understanding what they are talking about!\n\n**How the Mosaic Law is meant to be used.** Paul clarifies: \"Now we know that the law is good, if one uses it lawfully.\" Just as a healthy person does not need handcuffs to keep from robbing a bank, the Law's strict penalties were laid down not to burden the righteous who already walk in love, but to restrain and wake up the lawless—murderers, the sexually immoral, kidnappers (literally \"enslavers\" or human traffickers—a striking condemnation of the slave trade!), liars, and perjurers—everything contrary to \"**sound [healthy] doctrine**.\" Notice that medical word Paul loves throughout the Pastoral Epistles: *hygiainouse*—\"healthy, healing\" teaching!\n\n**Sound doctrine as spiritual medicine.** In Orthodox theology, dogma is never dry academic hair-splitting; it is *healthy medicine* that cures the soul and produces love from a pure heart, anchored in \"the gospel of the glory of the blessed God\" entrusted to the Church.\n\n**Testing every teaching by its spiritual fruit.** St Basil the Great reminds us that whenever we encounter a new religious controversy or online debate, we can apply Paul's simple test immediately: does this conversation build love from a pure heart, a clean conscience, and sincere faith in Christ, or does it feed ego and endless bickering?\n\n**Living it.** In the Orthodox Church, theology is always connected to prayer and repentance. St Evagrius famously taught that a true theologian is one who prays truly. Before arguing about a theological point online or with friends, check your heart against verse 5: is this coming from love, a clean conscience, and sincere faith?\n\n**Everyday example.** Spend ten minutes in Christian comment sections on social media and you will see exactly what Paul warned Timothy about: endless bickering over minor theories, people flexing big words, and almost zero love. Next time you read Scripture or learn about the Orthodox faith, ask yourself: does this make me love God and my neighbour more genuinely, or is it just feeding my ego?",
+        "mk": "**Чување на вистината во Ефес.** Павле пишува како духовен отец до Тимотеј, своето вистинско чедо во верата, кого го оставил во Ефес да ја води големата и влијателна црква. Забележи го поздравот: благодат, милост и мир — Павле ја додава „милоста“, зашто на пастирската служба секој ден ѝ е потребна особена Божја милост. Првата задача на Тимотеј е итна: да ги запре самонаречените учители кои шират басни и бескрајни родословија што раѓаат расправии наместо вистинско духовно изградување.\n\n**Вистинската цел на христијанското учење.** Како да разликуваш здраво учење од празно верско дрдорење? Павле дава кристално јасен критериум: целта на заповедта е љубов од чисто срце, добра совест и нелицемерна вера. Вистинското православно богословие никогаш не служи за победување во расправии или за фалење со памет. Ако нечија опсесија со верата го прави суров, горд и кавгаџија, тој застранил во празнословие и ја промашил целта.\n\n**Правилна употреба на Законот.** Лажните учители сакале да изгледаат важни како учители на Законот, а не разбирале за што служи Божјиот Закон. Законот е добар ако се употребува правилно: тој е како огледало и заштитна ограда што го разоткрива гревот и ги запира разорните дела — насилството, лагата, неморалот — за човекот да ја види својата потреба од исцеление. Законот никогаш не бил стап за самоправедните, туку патоказ кон славното Евангелие на блажениот Бог.\n\n**Светите Отци за љубовта и здравото учење.** Во втората Беседа на Првото послание до Тимотеј, Св. Јован Златоуст објаснува дека верата, добрата совест и чистото срце се почвата од која расте вистинската љубов — не можеш да го одвоиш правото верување од правиот живот. Блажениот Теофилакт Охридски додава дека Законот е како лекарска дијагноза: ја именува болеста искрено за болниот да побрза кај Лекарот Христос.\n\n**Духовен отец што му го предава факелот на млад епископ.** Со Првото послание до Тимотеј влегуваме во Пастирските посланија — топли, практични писма од остарениот Свети Павле до неговите најблиски духовни синови кои водат цркви. Забележете го нежниот поздрав: „До Тимотеј, моето вистинско чедо во верата: благодат, *милост* и мир од Бога, нашиот Отец, и од Христа Исуса, нашиот Господ.“ Свети Јован Златоуст забележува дека во писмата до црквите Павле пишува „благодат и мир“, но на пастирите им додава **милост** — зашто духовните водачи носат тежок товар и секој ден им треба Божјата милост! Павле го оставил Тимотеј во Ефес за да спречи некои луѓе да шират туѓи учења, басни и бескрајни родословија што раѓаат само празни расправии.\n\n**Вистинската цел на секое христијанско учење: чиста љубов.** Павле веднаш дава златно мерило за секоја проповед и богословски разговор: „**Целта на заповедта е љубов од чисто срце, добра совест и нелицемерна вера.**“ Златоуст и Свети Теофилакт Охридски ги истакнуваат трите корена на љубовта: *чисто срце*, *добра совест* и *нелицемерна вера*. Секогаш кога верските разговори се претвораат во суетни расправии, тие скршнале од вистинскиот пат!\n\n**Правилната употреба на Законот.** Павле појаснува дека „Законот е добар, ако некој го употребува законски“ — тој не е поставен против праведникот што живее во љубов, туку да ги заузда беззакониците, насилниците, неморалните, трговците со луѓе и лажливците, сè што е спротивно на „**здравото учење**“. Забележете го овој лекарски збор што Павле го сака: *здраво, исцелително* учење!\n\n**Здравото учење како духовен лек за душата.** Во Православието догмата никогаш не е сува теорија, туку здрав лек што го лекува срцето и нè води во љубов, мир и верност кон славното Евангелие на блажениот Бог.\n\n**Проверка на секое учење по неговиот духовен плод.** Свети Василиј Велики потсетува дека секогаш кога ќе се сретнеме со некоја верска расправа или ново учење, веднаш можеме да го примениме Павловото едноставно мерило: дали оваа поука гради љубов од чисто срце, добра совест и нелицемерна вера во Христа, или храни суета и празни препирки? Зашто вистинското православно учење секогаш ја исцелува душата, го смирува срцето и го насочува човекот кон благодарна љубов кон Бога и ближниот. Со таква трезвеност и пастирска будност, Тимотеј — а со него и секој верник — ја чува чистотата на Евангелието среде светот.\n\n**Како да се живее.** Во Православната Црква богословието секогаш е поврзано со молитвата и покајанието. Пред да се впуштиш во верска расправа на интернет или со пријатели, провери го срцето според петтиот стих: дали ова доаѓа од љубов, чиста совест и искрена вера?\n\n**Пример од секојдневието.** Помини десет минути во верски коментари на социјалните мрежи и ќе го видиш токму она за кое Павле го предупредил Тимотеј: бескрајни кавги, покажување знаење и речиси никаква љубов. Следниот пат кога учиш за православната вера, прашај се: дали ова ме прави да Го љубам Бога и ближниот поискрено, или само ми го храни егото?"
+      },
+      "think": {
+        "en": "When you talk about faith with others, how can you tell the difference between guarding the truth in love and falling into “idle talk”?",
+        "mk": "Кога зборуваш за верата со другите, како можеш да направиш разлика меѓу чувањето на вистината во љубов и паѓањето во празнословие?"
+      }
+    },
+    {
+      "id": "1TI-1-12",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 12
+      },
+      "end": {
+        "c": 1,
+        "v": 20
+      },
+      "reference": {
+        "en": "1 Timothy 1:12–20",
+        "mk": "1 Тимотеј 1,12–20"
+      },
+      "heading": {
+        "en": "Glory to God for His Mercy",
+        "mk": "Благодарност за Божјото милосрдие"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 12,
+          "en": "I thank him who enabled me, Christ Jesus our Lord, because he counted me faithful, appointing me to service,",
+          "mk": "Му благодарам на Христос Исус, нашиот Господ, Кој ми даде сили, зашто сметаше дека заслужувам доверба, кога мене ме постави на служба,"
+        },
+        {
+          "c": 1,
+          "v": 13,
+          "en": "although I used to be a blasphemer, a persecutor, and insolent. However, I obtained mercy because I did it ignorantly in unbelief.",
+          "mk": "мене, кој порано бев хулител, гонител и насилник; но ме помилува, бидејќи тоа го правев без да знам, во неверие."
+        },
+        {
+          "c": 1,
+          "v": 14,
+          "en": "The grace of our Lord abounded exceedingly with faith and love which is in Christ Jesus.",
+          "mk": "Но заедно со верата и љубовта во Христос Исус изобилуваше и благодатта на нашиот Господ."
+        },
+        {
+          "c": 1,
+          "v": 15,
+          "en": "The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.",
+          "mk": "Верен е тој збор и достоен е сосема да се прифати: Христос Исус дојде во светот да ги спаси грешниците, меѓу кои сум прв јас."
+        },
+        {
+          "c": 1,
+          "v": 16,
+          "en": "However, for this cause I obtained mercy, that in me first, Jesus Christ might display all his patience for an example of those who were going to believe in him for eternal life.",
+          "mk": "Па затоа бев помилуван, за да ја покаже Исус Христос прво на мене сета долготрпеливост, како пример на оние кои ќе поверуваат во Него за живот вечен."
+        },
+        {
+          "c": 1,
+          "v": 17,
+          "en": "Now to the King eternal, immortal, invisible, to God who alone is wise, be honor and glory forever and ever. Amen.",
+          "mk": "А на Царот на вековите, на Нераспадливиот, Невидливиот, Единствен Премудар Бог – нека е чест и слава во сите векови. Амин!"
+        },
+        {
+          "c": 1,
+          "v": 18,
+          "en": "I commit this instruction to you, my child Timothy, according to the prophecies which were given to you before, that by them you may wage the good warfare,",
+          "mk": "Чедо Тимотеј, оваа заповед ти ја предавам според пророштвата кои прво тебе те посочија да се бориш како добар војник потпирајќи се на нив,"
+        },
+        {
+          "c": 1,
+          "v": 19,
+          "en": "holding faith and a good conscience, which some having thrust away made a shipwreck concerning the faith,",
+          "mk": "имајќи вера и добра совест, која некои ја отфрлија и претрпеа бродолом во верата;"
+        },
+        {
+          "c": 1,
+          "v": 20,
+          "en": "of whom are Hymenaeus and Alexander, whom I delivered to Satan that they might be taught not to blaspheme.",
+          "mk": "меѓу нив се Именеј и Александар, што ги предадов на сатаната за да се научат да не хулат."
+        }
+      ],
+      "commentary": {
+        "en": "**The persecutor turned apostle.** Mentioning the Gospel makes Paul burst into personal gratitude. He never forgets what he used to be: “formerly a blasphemer, a persecutor, and an insolent man.” He had hunted down Christians and stood approvingly at the stoning of St Stephen. Yet Christ did not crush him; instead, “the grace of our Lord was exceedingly abundant, with faith and love which are in Christ Jesus.” No past is too dark for Christ to redeem.\n\n**Chief of sinners.** Here is one of the most treasured sentences in Orthodox prayer: “This is a faithful saying and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.” Notice Paul uses the present tense — not “I was”, but “I am chief.” The closer a saint draws to God’s blinding light, the more honestly they see their own weakness and their total dependence on mercy. Paul calls himself a living “pattern” for everyone who thinks they have messed up too badly to come back to God: if Christ saved Paul, nobody is beyond hope. That awe spills straight into doxology: “Now to the King eternal, immortal, invisible, to God who alone is wise, be honor and glory forever and ever. Amen.”\n\n**Faith and a good conscience.** Turning back to Timothy, Paul urges him to “wage the good warfare, having faith and a good conscience.” Those two always travel together. When people ignore their conscience and excuse sin, their faith soon suffers “shipwreck” — as happened to Hymenaeus and Alexander, whom Paul had to put under church discipline (“delivered to Satan”, meaning temporarily excluded from Communion) not out of cruelty, but “that they may learn not to blaspheme” and repent.\n\n**The Fathers on humility and mercy.** In his third and fourth Homilies on First Timothy, St John Chrysostom marvels that Paul, after years of miracles and suffering for Christ, still calls himself the chief of sinners — proving that true humility grows deeper, not smaller, as we mature in faith. St Nikolai Velimirovich adds that a clean conscience is like a ship’s rudder: break the rudder, and even strong sails will drive you onto the rocks.\n\n**A persecutor transformed into a living billboard of mercy.** Mentioning the glorious Gospel entrusted to him melts Paul's heart into spontaneous thanksgiving: \"I thank Him who has given me strength, Christ Jesus our Lord, because He judged me faithful, appointing me to His service, though formerly I was a blasphemer, persecutor, and insolent opponent.\" Notice how honestly Paul names his dark past without making excuses—and yet adds, \"I received mercy because I had acted ignorantly in unbelief, and the grace of our Lord overflowed for me with the faith and love that are in Christ Jesus.\" St John Chrysostom notes the tender wisdom here: Paul had sinned terribly, yet not out of cold, cynical malice against a truth he knew; he had been blinded by misguided zeal, and the moment Christ's light shone on him, he surrendered completely!\n\n**\"Christ Jesus came into the world to save sinners, of whom I am the foremost.\"** Here sits one of the most treasured verses in all of Orthodox worship—repeated by every Orthodox believer in the Pre-Communion Prayers right before approaching the Holy Chalice! Look at the verb tense Paul uses: he does not say \"I *used to be* the chief of sinners thirty years ago\"; he says \"of whom I *am* the foremost [first]!\" St John Chrysostom and St Isaac the Syrian point out this unmistakable mark of genuine sainthood: the closer a soul draws to the radiant holiness of God, the more deeply it feels its own need for mercy—not in gloomy despair, but in astonished gratitude! And *why* did Christ show such boundless patience to Paul? \"So that in me, as the foremost, Jesus Christ might display His perfect patience as an example to those who were to believe in Him for eternal life.\" In other words, if Christ could forgive, heal, and transform a violent persecutor like Paul, *nobody* on earth ever has a right to say, \"I am too broken for God to save!\"\n\n**A burst of royal praise—and guarding a good conscience.** Overwhelmed by grace, Paul erupts into a magnificent doxology: \"To the King of the ages, immortal, invisible, the only God, be honour and glory forever and ever. Amen.\" Then he hands Timothy his solemn charge: \"wage the good warfare, holding *faith and a good conscience*.\" Why does Paul link those two together? Because \"by rejecting this [a good conscience], some have made shipwreck of their faith\"—naming Hymenaeus and Alexander! St Theophylact of Ochrid explains a profound spiritual truth: heresy and unbelief very often begin not in the intellect, but in a damaged conscience! When someone ignores the quiet voice of conscience and persists in hidden sin or pride, their faith eventually crashes onto the rocks like a ship without a rudder. Even Paul's stern discipline (\"handed over to Satan\"—meaning temporary exclusion from Eucharistic communion) has a purely healing goal: \"that they may learn not to blaspheme\" and return in repentance!\n\n**Living it.** Right before receiving Holy Communion in every Orthodox Divine Liturgy, the whole congregation prays aloud with St John Chrysostom’s pre-Communion prayer, borrowing Paul’s exact words from verse 15: confessing that Christ came into the world to save sinners, of whom I am first. We approach the Chalice not because we are flawless, but because we are sick and Christ is our Healer.\n\n**Everyday example.** Maybe there is something in your past — a habit, a lie, a betrayal, or a season where you pushed God away — that makes you feel disqualified from being a serious Orthodox Christian. Paul’s own story destroys that lie. God did not wait for Paul to fix himself; He met him with mercy and turned his life into a testimony of hope. Go to confession, receive His mercy, and start fresh.",
+        "mk": "**Гонителот станал апостол.** Споменувањето на Евангелието го поттикнува Павле на длабока лична благодарност. Тој никогаш не заборава каков бил порано: хулител, гонител и насилник. Ги гонел христијаните и го одобрувал каменувањето на Св. Стефан. Но Христос не го уништил; напротив, благодатта на нашиот Господ се покажала преизобилна со вера и љубов во Христос Исус. Ниедно минато не е премногу темно за Христос да го исцели.\n\n**Прв меѓу грешниците.** Овде стои една од најскапоцените реченици во православната молитва: верно е словото и достојно за секакво примање, дека Христос Исус дојде во светот да ги спаси грешниците, меѓу кои прв сум јас. Забележи дека Павле вели „сум“, а не „бев“. Колку поблиску светителот му се доближува на Божјата светлина, толку поискрено ја гледа сопствената слабост и потреба од милост. Павле се нарекува себеси пример за секого што мисли дека премногу згрешил за да се врати кај Бога: ако Христос го спасил Павле, никој не е без надеж. Таа восхит веднаш преминува во славословие кон вечниот, бесмртен и невидлив Цар.\n\n**Вера и добра совест.** Враќајќи се кон Тимотеј, Павле го поттикнува да војува во добрата војна, имајќи вера и добра совест. Тие две секогаш одат заедно. Кога човекот ја замолкнува совеста и го оправдува гревот, неговата вера набрзо доживува бродолом — како кај Именеј и Александар, кои Павле морал да ги стави под црковна дисциплина, не од суровост, туку за да се научат да не хулат и да се покајат.\n\n**Светите Отци за смирението и милоста.** Во третата и четвртата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст се восхитува што Павле, по толку чуда и страдања за Христос, сè уште се нарекува прв меѓу грешниците — доказ дека вистинското смирение расте со духовната зрелост. Св. Николај Велимировиќ додава дека чистата совест е како кормило на брод: ако го скршиш кормилото, и најсилните едра ќе те одведат на карпи.\n\n**Прогонител преобразен во жив сведок на Божјата милост.** Спомнувањето на славното Евангелие веднаш го топи срцето на Павле во благодарност: „Му благодарам на Оној Кој ми даде сила, на Христа Исуса, нашиот Господ, што ме сметаше за верен и ме постави на служба, мене, кој порано бев хулител, гонител и насилник; но бев помилуван, зашто го правев тоа од незнаење, во неверство, а благодатта на нашиот Господ преизобилуваше со вера и љубов во Христа Исуса.“ Свети Јован Златоуст ја истакнува искреноста на Павле: тој не го крие своето темно минато, туку ја велича преголемата Христова милост што го исцелила.\n\n**„Христос Исус дојде во светот да ги спаси грешниците, меѓу кои прв сум јас.“** Овој стих секој православен христијанин го повторува во молитвите пред Света Причест! Забележете дека Павле не вели „порано *бев* прв“, туку „прв *сум* јас“! Свети Јован Златоуст и Свети Исаак Сирин објаснуваат дека ова е сигурниот знак на вистинската светост: колку поблиску душата стои до Божјата светлина, толку подлабоко ја чувствува потребата од милост — не со очај, туку со радосна благодарност! И зошто Христос покажал толкаво долготрпение кон Павле? За да стане жив пример за сите идни верници — за никој никогаш да не помисли дека е премногу грешен за Божјата прошка!\n\n**Славословие кон Царот на вековите и чување на добрата совест.** Понесен од благодатта, Павле извикува: „А на Царот на вековите, Нераспадливиот, Невидливиот, Единствениот Бог, нека Му е чест и слава во вечни векови. Амин.“ Потоа го храбри Тимотеј да ја води добрата борба, „имајќи *вера и добра совест*, која некои ја отфрлија и претрпеа бродолом во верата“. Свети Теофилакт Охридски ја открива длабоката вистина: отпаѓањето од верата често почнува кога човекот го замолчува гласот на својата совест и останува во непокајан грев; без чиста совест, верата се разбива како брод без кормило.\n\n**Исцелителната цел на црковната дисциплина.** Дури и строгата мерка кон Именеј и Александар (привремено одвојување од црковното заедништво) нема за цел уништување, туку „да се научат да не хулат“ и преку покајание повторно да се вратат во спасителната прегратка на Христа.\n\n**Смирение што раѓа непобедлива надеж.** Свети Јован Лествичник истакнува дека вистинското смирение никогаш не го турка човекот во очај, туку во уште подлабока доверба во Христа. Кога како Павле искрено ги признаваме своите слабости и постојано ја чуваме својата совест чиста преку покајание и исповед, бродот на нашата вера плови сигурно низ сите бури на животот, а нашето срце постојано Му вознесува слава на Нераспадливиот Цар на вековите за Неговата неизмерна милост.\n\n**Како да се живее.** Непосредно пред Светата Причест на секоја православна Литургија, сите верници ја читаат молитвата „Верувам, Господи, и исповедам...“ со токму овие Павлови зборови од 15-тиот стих: дека Христос дојде да ги спаси грешниците, од кои прв сум јас. Кон Путирот пристапуваме не затоа што сме совршени, туку затоа што сме болни, а Христос е нашиот Лекар.\n\n**Пример од секојдневието.** Можеби во твоето минато има нешто — некоја навика, лага или период кога си се оддалечил од Бога — поради што чувствуваш дека веќе не вредиш за вистински православен живот. Приказната на Павле ја разбива таа лага. Бог не чекал Павле сам да се поправи; Го пресретнал со милост и му го преобразил животот. Оди на исповед, прими ја Неговата милост и почни одново."
+      },
+      "think": {
+        "en": "Why do we repeat Paul’s words “of whom I am chief” right before receiving Holy Communion, and how does that protect us from both pride and despair?",
+        "mk": "Зошто ги повторуваме Павловите зборови „меѓу кои прв сум јас“ непосредно пред Светата Причест, и како тоа нè чува и од гордост и од очај?"
+      }
+    },
+    {
+      "id": "1TI-2-1",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 1
+      },
+      "end": {
+        "c": 2,
+        "v": 7
+      },
+      "reference": {
+        "en": "1 Timothy 2:1–7",
+        "mk": "1 Тимотеј 2,1–7"
+      },
+      "heading": {
+        "en": "Pray for All People",
+        "mk": "Молитва за сите луѓе"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "en": "I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men,",
+          "mk": "Молам, пред сѐ, да се прават просби, молитви, молби и благодаренија за сите луѓе:"
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "en": "for kings and all who are in high places, that we may lead a tranquil and quiet life in all godliness and reverence.",
+          "mk": "за царевите и за сите што се на власт, та да поживееме тих и мирен живот во потполна побожност и достоинство."
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "en": "For this is good and acceptable in the sight of God our Savior,",
+          "mk": "Тоа е добро и угодно пред нашиот Спасител Бог,"
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "en": "who desires all people to be saved and come to full knowledge of the truth.",
+          "mk": "Кој сака сите луѓе да се спасат и да ја познаат вистината."
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "en": "For there is one God and one mediator between God and men, the man Christ Jesus,",
+          "mk": "Зашто еден е Бог и еден е Посредник меѓу Бога и луѓето – Човекот Христос Исус,"
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "en": "who gave himself as a ransom for all, the testimony at the proper time,",
+          "mk": "Кој се даде Себе како откуп за сите – а тоа се посведочи во свое време;"
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "en": "to which I was appointed a preacher and an apostle—I am telling the truth in Christ, not lying—a teacher of the Gentiles in faith and truth.",
+          "mk": "па затоа сум поставен како проповедник и апостол – зборувам вистина во Христос, не лажам – како учител на незнабошците во верата и вистината."
+        }
+      ],
+      "commentary": {
+        "en": "**Prayer for everyone — even hostile rulers.** Paul now turns to public worship in the church. His first priority is startlingly wide: “that supplications, prayers, intercessions, and giving of thanks be made for all men, for kings and all who are in authority, that we may lead a quiet and peaceable life in all godliness and reverence.” Remember who was Roman emperor when Paul wrote this: Nero, a cruel tyrant who would soon execute Paul himself! Praying for leaders does not mean approving everything they do; it means asking God to restrain evil, grant wisdom, and preserve peace so the Church can worship and serve freely.\n\n**God’s universal desire to save.** Why should Christians pray for every human being on earth? Because that is God’s own heart: He “desires all men to be saved and to come to the knowledge of the truth.” Orthodox theology takes this verse with complete seriousness. God does not create anyone to be condemned; His love reaches out to every person, while still respecting human freedom to say yes or no.\n\n**One God and one Mediator.** “For there is one God and one Mediator between God and men, the Man Christ Jesus, who gave Himself a ransom for all.” Because Christ is fully God and fully human, He alone bridges the gap between heaven and earth by offering His own life on the Cross. Sometimes people ask: if Christ is the one Mediator, why do Orthodox Christians ask the Mother of God and the saints to pray for us? Notice the context of the whole passage! In verse 1 Paul literally commands us to make “intercessions... for all men”. Asking the saints — or your friend at church — to pray for you never replaces Christ’s unique mediation as Saviour; it is simply the family of Christ obeying verse 1 together in Him.\n\n**The Fathers on praying for all.** In his sixth and seventh Homilies on First Timothy, St John Chrysostom says that when you pray for all humanity — including pagans and difficult rulers — your heart expands to resemble God’s own love, and hatred cannot survive inside someone who genuinely prays for their enemies. Blessed Theophylact of Ohrid explains that Christ is the sole Mediator of redemption because He unites divine and human nature in His own Person.\n\n**Praying for everyone—even hostile emperors like Nero!** Look at what Paul places *first of all* in public church worship: \"First of all, then, I urge that supplications, prayers, intercessions, and thanksgivings be made for *all people*, for kings and all who are in high positions, that we may lead a peaceful and quiet life, godly and dignified in every way.\" Remember who sat on the Roman throne when Paul wrote those words: the unstable, pagan Emperor Nero! Yet Paul commands the Church to pray not only for fellow Christians or friendly politicians, but for *all* rulers and *all* human beings! St John Chrysostom explains that this is why, in every single Orthodox Divine Liturgy, the Great Litany prays \"for the peace of the whole world,\" \"for civil authorities,\" and \"for all people.\" Praying for everyone—even those we disagree with or fear—purifies our hearts from hatred and invites God to bless society with peace so the Gospel can flourish freely!\n\n**God desires *all people* to be saved.** Why should the Church pray so broadly for every human being on earth? Paul gives a breathtaking theological foundation: \"This is good, and it is pleasing in the sight of God our Saviour, who **desires all people to be saved and to come to the knowledge of the truth**.\" St John of Damascus, St John Chrysostom, and St Maximus the Confessor point to this verse as the rock-solid pillar of Orthodox soteriology: God's antecedent will is universal salvation! He never created a single human soul to be damned, nor does He withhold His love from anyone; He sincerely longs for every person to freely embrace His truth and life.\n\n**One God, one Mediator—Jesus Christ, fully God and fully Man.** Paul anchors that universal love in the mystery of the Incarnation: \"For there is one God, and there is **one mediator between God and men, the man Christ Jesus**, who gave Himself as a ransom for all.\" St Cyril of Alexandria and St John Chrysostom explain *why* Christ alone is the unique Mediator: a true bridge must touch both banks of the river! Because Jesus Christ is eternally true God and truly became Man, He unites divinity and humanity in His own Person, bridging the chasm of sin and death by giving Himself as a ransom for *all*! Does calling Christ the \"one Mediator\" contradict Orthodox Christians asking the Theotokos and the saints to pray for us? Not at all! Just as Paul himself asked the Corinthians and Thessalonians to pray for him, the saints are not rival redeemers—they are living members of Christ's Body interceding *through* the one Mediator, Jesus Christ!\n\n**Apostle to the nations without embarrassment.** Paul closes by reaffirming his own calling as preacher, apostle, and teacher of the Gentiles in faith and truth—proving that God's saving heart reaches across every border on earth.\n\n**Living it.** In the Great Litany at the start of every Orthodox Divine Liturgy, we obey 1 Timothy 2:1–2 almost word for word: praying for the peace of the whole world, for this city and country, for those in civil authority, for travellers, the sick, and all people.\n\n**Everyday example.** It is very easy to scroll past political news in Australia or Macedonia and just get angry or cynical about leaders. Paul gives you a higher weapon: pray for them by name, that God would give them wisdom and integrity and keep our communities at peace. And pray for the people at uni or work who do not yet know Christ, because God desires their salvation too.",
+        "mk": "**Молитва за сите — дури и за непријателски владетели.** Павле преминува кон јавната богослужба на Црквата. Неговиот прв приоритет е изненадувачки широк: да се вознесуваат молби, молитви, прозби и благодарења за сите луѓе, за царевите и за сите што се на власт, за да живееме тивок и мирен живот во секаква побожност и чесност. Сети се кој бил римски цар тогаш: Нерон, суров тиранин што наскоро ќе го погуби самиот Павле! Молитвата за властите не значи дека одобруваш сè што прават, туку дека Го молиш Бога да го ограничи злото, да им даде мудрост и да го чува мирот.\n\n**Божјата желба сите да се спасат.** Зошто христијаните треба да се молат за секој човек на земјата? Затоа што такво е Божјото срце: Тој сака сите луѓе да се спасат и да ја познаат вистината. Православното богословие го сфаќа овој стих со целосна сериозност: Бог не создал никого за погибел; Неговата љубов се протега кон секој човек, почитувајќи ја човечката слобода.\n\n**Еден Бог и еден Посредник.** Зашто еден е Бог, и еден е Посредникот меѓу Бога и луѓето — Човекот Христос Исус, Кој Себеси се даде како откуп за сите. Бидејќи Христос е целосно Бог и целосно човек, само Тој ја премостува бездната меѓу небото и земјата преку Крстот. Понекогаш луѓето прашуваат: ако Христос е единствениот Посредник, зошто православните се молат на Богородица и на светиите? Погледни го контекстот! Во првиот стих Павле ни заповеда да принесуваме молитви и застапништва за сите луѓе. Да ги замолиш светиите или пријателот в црква да се молат за тебе никогаш не го заменува Христовото единствено спасително посредништво; тоа е едноставно живото семејство Христово кое заедно се моли во Него.\n\n**Светите Отци за молитвата за сите.** Во шестата и седмата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст вели дека кога се молиш за целото човештво — вклучително и за тешките владетели — срцето ти се шири за да заличи на Божјата љубов, и омразата не може да опстане во оној што искрено се моли за своите непријатели. Блажениот Теофилакт Охридски објаснува дека Христос е единствениот Посредник на искупувањето зашто во Својата Личност ги соединува божествената и човечката природа.\n\n**Молитва за сите луѓе — дури и за непријателските владетели!** Погледнете што Павле става *пред сè* во црковното богослужение: „Пред сè, молам да се прават прозби, молитви, моленија и благодаренија за *сите луѓе*, за царевите и за сите што се на власт, за да живееме тивок и мирен живот во сета побожност и чесност.“ Во времето кога Павле ги пишувал овие зборови, на римскиот престол седел паганскиот император Нерон! Сепак, Павле заповеда Црквата да се моли за сите владетели и за сите луѓе. Свети Јован Златоуст потсетува дека токму затоа на секоја православна Света Литургија Великата ектенија се моли „за мирот на целиот свет“ и за сите луѓе — зашто молитвата за сите го чисти срцето од омраза!\n\n**Бог сака *сите луѓе* да се спасат.** Зошто Црквата се моли за секој човек? Павле дава величествен богословски темел: „Тоа е добро и угодно пред нашиот Спасител Бог, Кој **сака сите луѓе да се спасат и да дојдат до познание на вистината**.“ Свети Јован Дамаскин, Златоуст и Свети Максим Исповедник го истакнуваат овој стих како непоколеблив столб на православното учење: Бог никогаш не создал ниту една душа за погибел, туку искрено сака секој човек слободно да ја прими Неговата љубов и вистина!\n\n**Еден Бог и еден Посредник — Богочовекот Исус Христос.** „Зашто еден е Бог, и **еден е Посредникот меѓу Бога и луѓето — Човекот Христос Исус**, Кој се даде Себеси како откуп за сите.“ Свети Кирил Александриски објаснува *зошто* Христос е единствениот Посредник: вистинскиот мост мора да ги допира двата брега! Бидејќи Исус Христос е вистински Бог и вистински Човек, Тој во Својата Личност ги соединува божественото и човечкото, давајќи се Себеси како откуп за сите! А кога православните христијани ги молат Пресвета Богородица и светиите да се молат за нас, тие не се соперници на Христа, туку живи членови на Неговото Тело кои се молат *преку* единствениот Посредник — исто како што самиот Павле ги молел верниците да се молат за него.\n\n**Широкото срце на апостолот на народите.** Свети Теофилакт Охридски потсетува дека оваа поука нè чува од тесноградост и непријателство: кога секојдневно се молиме за мирот на светот, за властите и за сите луѓе, нашето срце почнува да чука во ист ритам со спасителната љубов на нашиот Господ.\n\n**Литургиската ширина на православното срце.** Свети Силуан Атонски и Светите Отци нè учат дека оној што го има Светиот Дух се моли за целиот свет со солзи и сочувство. Кога се молиме за сите луѓе — и за пријателите и за оние со кои не се согласуваме — ние стануваме соработници на единствениот Посредник Исус Христос, Кој се даде Себеси како откуп за сите и искрено сака секоја душа да го најде спасителниот пат на вистината и мирот.\n\n**Како да се живее.** На Големата ектенија на почетокот од секоја православна Литургија го исполнуваме овој текст речиси од збор до збор: се молиме за мир на целиот свет, за градот и земјата, за властите, за патниците, болните и сите луѓе.\n\n**Пример од секојдневието.** Многу е лесно да читаш политички вести од Австралија или Македонија и само да се нервираш или да станеш циничен. Павле ти дава посилно оружје: помоли се за нив, Бог да им даде мудрост и чесност и да го чува мирот во заедницата. И моли се за оние на факултет или на работа што сè уште не Го познаваат Христос, зашто Бог го сака и нивното спасение."
+      },
+      "think": {
+        "en": "Who is someone you disagree with — a leader, classmate, or public figure — whom you could honestly pray for today instead of just complaining about?",
+        "mk": "Кој е некој со кого не се согласуваш — политичар, колега или јавна личност — за кого би можел искрено да се помолиш денес наместо само да приговараш?"
+      }
+    },
+    {
+      "id": "1TI-2-8",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 8
+      },
+      "end": {
+        "c": 2,
+        "v": 15
+      },
+      "reference": {
+        "en": "1 Timothy 2:8–15",
+        "mk": "1 Тимотеј 2,8–15"
+      },
+      "heading": {
+        "en": "Men and Women in Worship",
+        "mk": "Мажите и жените во богослужбата"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 8,
+          "en": "I desire therefore that the men in every place pray, lifting up holy hands without anger and doubting.",
+          "mk": "Мажите сакам да се молат на секое место, кревајќи чисти раце без гнев и расправии."
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "en": "In the same way, that women also adorn themselves in decent clothing, with modesty and propriety, not with braided hair, gold, pearls, or expensive clothing,",
+          "mk": "Исто така и жените, облечени пристојно, со срамежливост и чесност да се украсуваат, не со плетенки, ни со злато, со бисери, или со скапоцени облеки,"
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "en": "but with good works, which is appropriate for women professing godliness.",
+          "mk": "туку со добри дела, како што им прилега на жени што ѝ се посветуваат на побожноста."
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "en": "Let a woman learn in quietness with full submission.",
+          "mk": "Жената нека прима поука во мир и потполна потчинетост."
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "en": "But I don’t permit a woman to teach, nor to exercise authority over a man, but to be in quietness.",
+          "mk": "На жената не ѝ допуштам да поучува, ниту да господари над мажот, туку да биде мирна."
+        },
+        {
+          "c": 2,
+          "v": 13,
+          "en": "For Adam was formed first, then Eve.",
+          "mk": "Бидејќи најпрвин беше создаден Адам, а потоа Ева;"
+        },
+        {
+          "c": 2,
+          "v": 14,
+          "en": "Adam wasn’t deceived, but the woman, being deceived, has fallen into disobedience;",
+          "mk": "и Адам не беше измамен, туку жената беше измамена и направи престап."
+        },
+        {
+          "c": 2,
+          "v": 15,
+          "en": "but she will be saved through her childbearing, if they continue in faith, love, and holiness with sobriety.",
+          "mk": "Но ќе се спаси преку раѓање деца, ако остане во верата, љубовта и во светоста со разборитост."
+        }
+      ],
+      "commentary": {
+        "en": "**Men praying with clean hearts.** Paul addresses specific disorders that had crept into the Ephesian assembly. First, he speaks to the men: “pray everywhere, lifting up holy hands, without wrath and doubting.” In the ancient world, men were often quick to turn public gatherings into arenas of rivalry, anger, and loud disputes. Paul says: you cannot lift your hands to God while your heart is boiling with resentment or cynicism. Make peace first, then pray.\n\n**True beauty vs showing off.** Next, Paul speaks to wealthy women in Ephesus who were turning church services into a fashion show with elaborate hairstyles, gold, pearls, and expensive outfits — intimidating poorer members of the parish. Paul does not say Christians must look scruffy; he calls for “modest apparel, with propriety and moderation”, reminding them that a Christian woman’s real beauty shines through “good works” and godliness, not designer price tags.\n\n**Order, humility, and the dignity of motherhood.** Verses 11–15 are among the most debated lines in the New Testament, so it helps to read them carefully within both their Ephesian context and Orthodox tradition. In Ephesus, false teachers were spreading wild myths (remember 1:4), and some uneducated new converts were disrupting worship by interrupting and asserting teaching authority. Notice that Paul explicitly insists women must “learn” — a radical dignity in an ancient world that often denied women religious education — while maintaining peaceful liturgical order and the apostolic pattern of ordained leadership. When he refers to Adam and Eve, he is reminding the whole church how easily deception enters when God’s order is overturned. And verse 15 (“she will be saved in childbearing if they continue in faith, love, and holiness, with self-control”) has two rich Orthodox layers: first, it honours ordinary family life and raising children in faith as a genuine path of holiness — countering the false teachers of 4:3 who despised marriage; second, many Church Fathers also heard an echo of “the Childbearing” par excellence: the birth of Christ through the Virgin Mary, the New Eve, through whom salvation entered the world for both women and men!\n\n**The Fathers on modesty and the New Eve.** In his eighth and ninth Homilies on First Timothy, St John Chrysostom stresses that Paul’s call to modest, unadorned dignity applies to men and women alike: we come to church to meet Christ, not to parade wealth or stir envy. He also notes that raising children in faith, love, and holiness is one of the highest callings in the Church. And from St Irenaeus onward, Orthodox tradition celebrates the Theotokos as the New Eve whose faithful obedience undid the deception of Eden.\n\n**Men praying with lifted hands and peaceful hearts.** Turning to how men and women gather in public worship, Paul speaks first to men—and notice what he diagnoses as men's biggest spiritual obstacle in church! \"I desire then that in every place the men should pray, lifting holy hands *without anger or quarrelling*.\" St John Chrysostom explains that lifting hands in prayer (the ancient *orans* posture still used by Orthodox priests at the altar!) symbolizes raising a pure life toward heaven—yet if a man carries hot anger, rivalry, or unresolved arguments into church, his prayers hit a wall! Before lifting your hands to God, make peace with your neighbour!\n\n**True beauty that never fades.** Next Paul speaks to wealthy women in cosmopolitan Ephesus—a city famous for extravagant hairpieces, gold jewellery, and status-displaying gowns! He urges women to adorn themselves \"in respectable apparel, with modesty and self-control, not with braided hair and gold or pearls or costly attire, but with what is proper for women who profess godliness—with *good works*.\" St John Chrysostom clarifies gently that Paul is not condemning cleanliness, grace, or joy in nice clothes; he is exposing the vanity of turning Sunday worship into a fashion runway that humiliates poorer parishioners and distracts hearts from Christ! True, unfading beauty is a radiant soul clothed in compassion, humility, and good deeds.\n\n**Order in worship, humility, and the dignity of motherhood.** The closing verses—where Paul instructs women in Ephesus to learn quietly with all submissiveness rather than usurping authoritative teaching office over men, citing Adam and Eve, and concluding that \"she will be saved through childbearing, if they continue in faith and love and holiness, with self-control\"—need careful, historically grounded reading! St John Chrysostom and St Theophylact of Ochrid note two crucial keys. First, in Ephesus certain false teachers were exploiting poorly instructed women to spread disruptive myths in church; Paul insists that women *must learn* (a revolutionary dignity in itself—remember how Jewish rabbis rarely taught women!) in an orderly, humble spirit, while preserving the apostolic pattern of male priesthood established by Christ. Second, how is a woman \"saved through childbearing\"? Surely not that unmarried women, monastic saints, or childless wives cannot be saved—the Orthodox Church venerates countless virgin martyrs and holy nuns! Rather, the Fathers offer two radiant meanings: first, **the** Childbearing (*tes teknogonias*—literally with the definite article!) points to the **New Eve, the Most Holy Theotokos**, who reversed Eve's disobedience by bearing Jesus Christ, the Saviour of all humanity! Second, for mothers raising families, the everyday sacrifices of nurturing children in faith, love, holiness, and self-control are not a \"distraction\" from spiritual life—they are a sacred, sanctifying path to God!\n\n**Worship that honours God with heart, mind, and humility.** St John Chrysostom summarizes this whole passage warmly: whether man or woman, young or old, we enter the church not to argue, show off, or compete for attention, but to stand in peace, modesty, and reverence before the living God. When men lay aside anger and quarrelling and women radiate the unfading beauty of mercy and good works, the entire congregation becomes a peaceful reflection of heaven on earth.\n\n**Living it.** Church is the one place in the world where status, wealth, and competition should drop away at the door. Men come without anger or ego; women come without the pressure to perform or flaunt luxury. Both come as brothers and sisters in Christ.\n\n**Everyday example.** Social media today pushes both young men and young women into toxic extremes — young men toward anger, flexing, and cynicism; young women toward obsessing over looks and luxury brands. Paul’s vision is refreshingly freeing: measure your worth by peace of heart, self-control, good works, and faithfulness to Christ.",
+        "mk": "**Мажите во молитва со чисто срце.** Павле се осврнува на конкретни нереди што се појавиле на богослужбите во Ефес. Најпрво им зборува на мажите: да се молат на секое место, подигајќи чисти раце без гнев и сомневање. Во античкиот свет мажите често ги претворале јавните собири во арена за ривалство, лутина и гласни расправии. Павле вели: не можеш да креваш раце кон Бога додека срцето ти врие од огорченост. Прво помири се, па моли се.\n\n**Вистинска убавина наспроти покажување.** Потоа Павле им се обраќа на богатите жени во Ефес кои ги претворале црковните собири во модна ревија со скапи фризури, злато, бисери и раскошна облека, посрамувајќи ги посиромашните верници. Павле не вели дека христијаните треба да бидат неуредни, туку повикува на пристојна облека, скромност и умереност, потсетувајќи дека вистинската убавина на христијанката свети преку добрите дела и побожноста, а не преку скапи етикети.\n\n**Ред, смирение и достоинство на мајчинството.** Стиховите 11–15 се меѓу најдискутираните во Новиот Завет, па важно е да се читаат внимателно во нивниот ефески контекст и во православното предание. Во Ефес лажни учители ширеле митови (1,4), а некои недоволно поучени вернички ја нарушувале богослужбата со прекинувања. Забележи дека Павле изрично бара жената да учи — големо достоинство во античкиот свет каде жените често немале пристап до учење — додека го чува мирниот литургиски ред и апостолското устројство на свештенството. А 15-тиот стих (дека ќе се спаси преку раѓање деца, ако остане во вера, љубов и светост со скромност) во православното толкување има две длабоки нивоа: прво, го воздигнува семејниот живот и воспитувањето деца во верата како вистински пат кон светоста (наспроти еретиците од 4,3 што го презирале бракот); второ, многу Свети Отци тука го слушаат и одгласот на Раѓањето Христово преку Пресвета Богородица, Новата Ева, преку која спасението влезе во светот за сите!\n\n**Светите Отци за скромноста и Новата Ева.** Во осмата и деветтата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст нагласува дека повикот на скромност и достоинство важи подеднакво за мажите и за жените: в црква доаѓаме да Го сретнеме Христос, а не да покажуваме богатство или да будиме завист. Од Св. Иринеј па наваму, Православната Црква ја слави Богородица како Нова Ева чие смирено послушание ја исцели измамата од Еден.\n\n**Мажите во молитва со чисти раце и мирно срце.** Преминувајќи кон редот на црковното богослужение, Павле најпрво им се обраќа на мажите: „Сакам мажите да се молат на секое место, кревајќи чисти раце *без гнев и без сомневање [расправии]*.“ Свети Јован Златоуст објаснува дека кревањето раце во молитва (древниот став што и денес го чува свештеникот пред светиот престол) означува чист живот подигнат кон небото — но ако човекот влезе во црква со гнев, лутина и кавги, неговата молитва е попречена! Пред да ги кренеш рацете кон Бога, помири се со ближниот!\n\n**Вистинската убавина што никогаш не венее.** Потоа Павле им зборува на жените во богатиот Ефес — град познат по раскошни украси и натпревар во облекување — да се украсуваат „со пристојна облека, со срамливост и целомудреност, не со плетенки, ни со злато, ни со бисери, ни со скапоцени алишта, туку со *добри дела*, како што им прилега на жени што исповедаат побожност“. Златоуст појаснува дека Павле не ја осудува уредноста, туку суетата што го претвора храмот во модна писта и ги посрамува посиромашните верници. Нераспадливата убавина е срцето украсено со милосрдие и добрина.\n\n**Ред во богослужението, смирение и достоинството на мајчинството.** Завршните зборови на поглавјето — каде што Павле ги повикува жените во Ефес да учат во тишина и смирение, спомнувајќи ги Адам и Ева, и вели дека „жената ќе се спаси преку раѓање деца, ако остане во вера, љубов и светост со целомудреност“ — бараат внимателно светоотечко разбирање. Свети Јован Златоуст и Свети Теофилакт Охридски истакнуваат два важни клуча. Прво, во Ефес лажните учители вовлекувале недоволно поучени жени во ширење смут во црквата; Павле инсистира жените *да учат* (што било огромно достоинство во антиката!) во мирен и уреден црковен поредок. Второ, „спасението преку раѓање деца“ никако не значи дека невенчаните жени или монахињите не се спасуваат! Светите Отци овде гледаат две светли значења: прво, **Раѓањето на Детето** — преку **Новата Ева, Пресвета Богородица**, Која со Својата послушност Го роди Спасителот Христос и ја исцели паднатата природа; и второ, за мајките, секојдневната жртва во воспитувањето на децата во вера, љубов и светост не е пречка за духовниот живот, туку благословен пат кон спасението.\n\n**Хармонија во домот Божји.** Така и мажите и жените, ослободени од гнев, суета и соперништво, заедно стојат пред Бога во кротост, почит и чиста молитва.\n\n**Богослужение што Го прославува Бога со смирение и чистота.** Свети Јован Златоуст ја сажима оваа поука со голема топлина: во храмот Божји не влегуваме за да се натпреваруваме, да се покажуваме или да носиме лутина во градите, туку да стоиме со мир, скромност и благоговение пред живиот Бог. Кога мажите го оставаат гневот и се молат со чисти срца, а жените блескаат со нераспадливата убавина на добрите дела и кротоста, целата парохија станува мирен одраз на небесното Царство.\n\n**Како да се живее.** Црквата е единственото место каде статусот, богатството и натпреварувањето треба да останат пред врата. Мажите доаѓаат без гнев и его, жените без притисок да се докажуваат со изглед или луксуз — сите како браќа и сестри во Христос.\n\n**Пример од секојдневието.** Социјалните мрежи денес ги туркаат младите во токсични крајности — момчињата кон гнев, покажување и цинизам, а девојките кон опсесија со изглед и скапи брендови. Визијата на Павле е ослободувачка: мери ја својата вредност според мирот во срцето, самоконтролата, добрите дела и верноста кон Христос."
+      },
+      "think": {
+        "en": "How can you bring a calmer, more humble heart — free from anger, ego, or trying to impress people — next time you walk into church?",
+        "mk": "Како можеш да донесеш посмирено и поскромно срце — без гнев, его или желба да импресионираш други — следниот пат кога ќе влезеш в црква?"
+      }
+    },
+    {
+      "id": "1TI-3-1",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 1
+      },
+      "end": {
+        "c": 3,
+        "v": 13
+      },
+      "reference": {
+        "en": "1 Timothy 3:1–13",
+        "mk": "1 Тимотеј 3,1–13"
+      },
+      "heading": {
+        "en": "Qualifications of Bishops and Deacons",
+        "mk": "Епископите и ѓаконите на Црквата"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 1,
+          "en": "This is a faithful saying: someone who seeks to be an overseer desires a good work.",
+          "mk": "Верно е словото: тежнее ли некој кон епископство, тој сака добра работа."
+        },
+        {
+          "c": 3,
+          "v": 2,
+          "en": "The overseer therefore must be without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching;",
+          "mk": "Епископот треба да е непорочен, маж само на една жена, разбран, разумен, уреден, гостољубив, способен да поучува;"
+        },
+        {
+          "c": 3,
+          "v": 3,
+          "en": "not a drinker, not violent, not greedy for money, but gentle, not quarrelsome, not covetous;",
+          "mk": "не пијаница, ни насилник, ни алчен, туку кроток, мирољубив и не среброљубив;"
+        },
+        {
+          "c": 3,
+          "v": 4,
+          "en": "one who rules his own house well, having children in subjection with all reverence;",
+          "mk": "својата куќа добро да ја управува и да ги држи чедата во послушност со сета сериозност."
+        },
+        {
+          "c": 3,
+          "v": 5,
+          "en": "(for how could someone who doesn’t know how to rule his own house take care of God’s assembly?)",
+          "mk": "Зашто, кој не умее да ја управува својата куќа, како тогаш ќе се грижи за Црквата Божја?"
+        },
+        {
+          "c": 3,
+          "v": 6,
+          "en": "not a new convert, lest being puffed up he fall into the same condemnation as the devil.",
+          "mk": "Да не е новопокрстен, за да не се возгордее и да падне под осуда, како ѓаволот."
+        },
+        {
+          "c": 3,
+          "v": 7,
+          "en": "Moreover he must have good testimony from those who are outside, to avoid falling into reproach and the snare of the devil.",
+          "mk": "Тој треба уште да има и добар углед кај надворешните за да не биде укоруван и да не падне во стапицата на ѓаволот."
+        },
+        {
+          "c": 3,
+          "v": 8,
+          "en": "Servants, in the same way, must be reverent, not double-tongued, not addicted to much wine, not greedy for money,",
+          "mk": "Ѓаконите, исто така, треба да бидат чесни, не дволични, да не се страсни за вино, ниту алчни за гнасна печалба;"
+        },
+        {
+          "c": 3,
+          "v": 9,
+          "en": "holding the mystery of the faith in a pure conscience.",
+          "mk": "да ја пазат тајната на верата со чиста совест."
+        },
+        {
+          "c": 3,
+          "v": 10,
+          "en": "Let them also first be tested; then let them serve if they are blameless.",
+          "mk": "И тие треба најнапред да бидат испитани, та после, ако се непорочни, да станат служители."
+        },
+        {
+          "c": 3,
+          "v": 11,
+          "en": "Their wives in the same way must be reverent, not slanderers, temperate, and faithful in all things.",
+          "mk": "Исто така и нивните жени треба да бидат чесни, да не се клеветнички, туку трезвени и верни во сѐ."
+        },
+        {
+          "c": 3,
+          "v": 12,
+          "en": "Let servants be husbands of one wife, ruling their children and their own houses well.",
+          "mk": "Ѓаконите треба да бидат мажи на една жена, добро да управуваат со децата свои и куќата своја."
+        },
+        {
+          "c": 3,
+          "v": 13,
+          "en": "For those who have served well gain for themselves a good standing and great boldness in the faith which is in Christ Jesus.",
+          "mk": "Зашто оние што служат добро како ѓакони, се здобиваат со угледна положба и голема смелост во верата што ја имаат во Исус Христос."
+        }
+      ],
+      "commentary": {
+        "en": "**Character of a bishop.** Paul now lays down the qualifications for ordained church leaders: bishops (episkopoi — overseers, and alongside them presbyters/priests) and deacons (diakonoi — servants). Look closely at the list for a bishop: “blameless, the husband of one wife, temperate, sober-minded, of good behavior, hospitable, able to teach; not given to wine, not violent, not greedy for money, but gentle, not quarrelsome, not covetous.” Almost every single requirement is about character, not charisma! He does not ask for a celebrity speaker or a slick manager. He asks for a mature, steady, generous man who leads his own home with love and respect — “not a novice, lest being puffed up with pride he fall into the same condemnation as the devil” — and who has a good reputation even among non-Christians outside the parish.\n\n**Character of a deacon.** Deacons — who in the early Church assisted at the Liturgy and managed practical charity for the poor and widows — are held to the same high integrity: “reverent, not double-tongued, not given to much wine, not greedy for money, holding the mystery of the faith with a pure conscience.” They must be “first be tested” before ordination. Notice verse 11 also mentions women (either deacons’ wives or women deacons/deaconesses, who served women in baptism and charity in the early Church) who must be equally reverent, sober, and faithful. Serving well in humble ministry brings “a good standing and great boldness in the faith which is in Christ Jesus.”\n\n**The Fathers on spiritual leadership.** In his tenth and eleventh Homilies on First Timothy, St John Chrysostom says that a church leader lives in a glass house: everyone watches his temper, his home, and how he handles money. That is why Paul forbids ordaining a brand-new convert (“not a novice”) — sudden promotion feeds pride, which was the exact downfall of the devil. Note also how Orthodox canon law has kept Paul’s “husband of one wife” principle for married priests and deacons (no remarriage after ordination), while bishops later came to be chosen from the monastic clergy so they could devote themselves wholly to their diocese.\n\n**A noble calling measured by character, not ego.** Chapter three lays out the enduring Orthodox blueprint for ordained ministry—bishops (*episkopoi*, overseers) and deacons (*diakonoi*, servants). Notice first that Paul calls aspiring to the office of bishop \"a noble task\"—not a trophy of power or a comfortable paycheck, as St John Chrysostom remarks, but a demanding work of sacrificial love! And look closely at Paul's list of qualifications for a bishop: almost every single item is about *moral character and proven relationships*, not flashy celebrity talent! He must be above reproach, \"the husband of one wife\" (faithful in marriage—and in later Orthodox practice, bishops are chosen from celibate monastics while married priests may marry only once before ordination), sober-minded, self-controlled, respectable, hospitable, able to teach, not a drunkard, not violent but gentle, not quarrelsome, and not a lover of money!\n\n**The family as the testing ground for parish leadership.** Paul adds a remarkably down-to-earth test: a bishop \"must manage his own household well, with all dignity keeping his children submissive, for if someone does not know how to manage his own household, how will he care for God's church?\" St John Chrysostom loves the practical honesty of that question: leadership in the Church is not a theatrical performance on Sunday morning; it begins with patience, fairness, and integrity at home! Paul also warns against ordaining a \"recent convert,\" lest sudden promotion puff him up with pride and drop him into the same condemnation as the devil, and adds that he must be \"well thought of by outsiders\" so the Gospel is never disgraced.\n\n**Deacons and deaconesses: tested servants of the altar and the poor.** Next Paul turns to deacons—whose ministry combines liturgical service at the altar with hands-on care for the sick, elderly, and poor. They too must be dignified, not double-tongued (gossiping or saying one thing to your face and another behind your back!), not addicted to wine, not greedy for dishonest gain, and holding \"the mystery of the faith with a clear conscience.\" Before serving, they must first be tested and proved blameless. And Paul immediately adds a word for \"the women likewise\"—which St John Chrysostom and St Theophylact of Ochrid understand as both the wives of deacons and the ancient order of church *deaconesses* who assisted in baptizing women and caring for sisters in need! They too must be dignified, not slanderers, sober-minded, and faithful in all things.\n\n**Why this chapter speaks to every Orthodox Christian.** Even if you are never ordained a bishop, priest, or deacon, St Basil the Great reminds us that every single virtue listed here—hospitality, gentleness, self-control, honesty, freedom from greed, and a clean conscience—is the portrait of a mature, Christ-like believer!\n\n**Living it.** Even if you are never ordained as a priest or deacon, this chapter is a portrait of mature Christian adulthood. Every trait Paul lists — self-control, hospitality, honesty with money, gentleness, keeping your word — is something every 18-year-old Orthodox Christian can start building right now.\n\n**Everyday example.** Our world promotes people for being loud, viral, or ruthless. God’s Kingdom looks for the opposite: someone who is gentle, keeps their promises, treats their family well, does not gossip (“not double-tongued”), and does not worship money. Whether you lead a youth group, a uni society, or a team at work, lead with Paul’s checklist, not the world’s.",
+        "mk": "**Особини на епископот.** Павле ги изложува условите за ракоположените црковни пастири: епископите и ѓаконите. Погледни внимателно во списокот за епископот: да биде непорочен, маж на една жена, трезвен, разумен, пристоен, гостољубив, способен да поучува, не пијаница, не насилен, не среброљубив, туку кроток, мирољубив и нелаком. Речиси секој услов се однесува на карактерот, а не на надворешната харизма! Павле не бара славен говорник ни вешт менаџер, туку зрел, стабилен и великодушен човек кој добро управува со својот дом, не е новопокрстен за да не се возгордее и да падне во истата осуда како ѓаволот, и има добро сведоштво дури и меѓу оние надвор од Црквата.\n\n**Особини на ѓаконот.** Од ѓаконите — кои во раната Црква помагале на Литургијата и се грижеле за сиромашните и вдовиците — се бара истата чесност: да бидат чесни, не двојазични, не наклонети кон многу вино, не лакоми за нечесна добивка, чувајќи ја тајната на верата со чиста совест. Пред ракополагањето мора прво да бидат испитани. Во 11-тиот стих се споменуваат и жените (сопругите на ѓаконите или ѓаконисите од раната Црква), од кои се бара истата трезвеност и верност. Добрата и смирена служба носи достоен углед и голема смелост во верата во Христос Исус.\n\n**Светите Отци за духовното раководство.** Во десеттата и единаесеттата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст вели дека црковниот пастир живее пред очите на сите: секој го набљудува неговиот карактер, неговиот дом и неговиот однос кон парите. Затоа Павле забранува ракополагање на новообратен верник — ненадејното воздигнување ја храни гордоста, која била самиот пад на ѓаволот. Православното канонско предание го зачувало Павловото правило „маж на една жена“ за женетите свештеници и ѓакони, додека епископите подоцна почнале да се избираат од монаштвото за целосно да ѝ се посветат на епархијата.\n\n**Благородна служба што се мери по карактерот, а не по егото.** Третото поглавје го поставува трајниот православен образец за свештеничката служба — епископите и ѓаконите. Павле вели дека оној што сака епископство, „добро дело сака“ — не положба на моќ и гордост, забележува Свети Јован Златоуст, туку тешко дело на жртвена љубов! Погледнете го списокот услови за епископ: речиси сите се однесуваат на *моралниот карактер и здравите односи* — непорочен, маж на една жена, трезвен, целомудрен, уреден, гостољубив, способен да поучува, не пијаница, не тепач, туку кроток, мирољубив и не среброљубив!\n\n**Семејството како испит за црковното водство.** Павле додава многу животен испит: епископот мора „добро да управува со својот дом и да има послушни деца со сета чесност; зашто ако некој не знае да управува со својот дом, како ќе се грижи за Божјата Црква?“ Златоуст ја пофалува оваа искреност: духовното водство не е глума в недела, туку започнува со трпение и чесност во домот! Павле предупредува и да не се ракополага новообратен верник за да не се возгордее и да не падне во ѓаволска осуда, а водачот треба да има и добро сведоштво од надворешните за да не се срами Евангелието.\n\n**Ѓаконите и жените служителки: испробани работници на олтарот и милосрдието.** Потоа Павле зборува за ѓаконите, чија служба ги спојува богослужението и грижата за сиромашните и болните: да бидат чесни, не двојазични, не предадени на вино, не лакоми за нечесна добивка, чувајќи ја „тајната на верата со чиста совест“. Прво нека бидат испитани, па потоа да служат! А веднаш додава поука и за „жените“ — што Златоуст и Свети Теофилакт Охридски го однесуваат и на сопругите на ѓаконите и на древниот ред на црковни *ѓакониси* — да бидат чесни, не клеветнички, трезвени и верни во сè.\n\n**Огледало за секој православен христијанин.** Свети Василиј Велики потсетува дека иако не сме сите ракоположени свештенослужители, секоја добродетел набројана овде — гостољубивост, кротост, трезвеност, чесност и чиста совест — е жив портрет на секој зрел верник во Христа.\n\n**Молитва и поддршка за духовните пастири.** Бидејќи мерилата што ги поставува Павле се толку високи, Свети Григориј Богослов потсетува колку им се потребни нашите молитви на епископите, свештениците и ѓаконите. Кога целата заедница се моли за своите пастири и сите заедно се трудат во трезвеност, гостољубивост, кротост и чиста совест, Божјиот дом цути во мир и верност кон Христа.\n\n**Како да се живее.** Дури и никогаш да не станеш свештеник или ѓакон, ова поглавје е портрет на зрел христијанин. Секоја особина што ја набројува Павле — самоконтрола, гостољубивост, чесност со пари, кротост, држење на зборот — е нешто што секој осумнаесетгодишен православен христијанин може да го гради уште денес.\n\n**Пример од секојдневието.** Светот ги воздигнува оние што се гласни, вирални или безмилосни. Божјото Царство бара спротивно: човек што е кроток, си го држи зборот, го почитува семејството, не озборува („не двојазичен“) и не им робува на парите. Без разлика дали водиш младинска група, студентски клуб или тим на работа, води според Павловиот список, а не според светскиот."
+      },
+      "think": {
+        "en": "Looking at Paul’s character list in chapter 3 — gentle, sober-minded, hospitable, honest, not greedy — which one trait do you most want God to grow in you this year?",
+        "mk": "Гледајќи го Павловиот список на особини во 3-то поглавје — кроток, трезвен, гостољубив, чесен, нелаком — која една особина најмногу сакаш Бог да ја развие во тебе оваа година?"
+      }
+    },
+    {
+      "id": "1TI-3-14",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 14
+      },
+      "end": {
+        "c": 3,
+        "v": 16
+      },
+      "reference": {
+        "en": "1 Timothy 3:14–16",
+        "mk": "1 Тимотеј 3,14–16"
+      },
+      "heading": {
+        "en": "The Pillar and Ground of the Truth",
+        "mk": "Столб и тврдина на вистината"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 14,
+          "en": "These things I write to you, hoping to come to you shortly,",
+          "mk": "А ова ти го пишувам со надеж дека скоро ќе дојдам кај тебе."
+        },
+        {
+          "c": 3,
+          "v": 15,
+          "en": "but if I wait long, that you may know how men ought to behave themselves in God’s house, which is the assembly of the living God, the pillar and ground of the truth.",
+          "mk": "А, ако случајно се позабавам, да знаеш како треба да се однесуваат во Божјиот дом, кој е Црква на живиот Бог, столб и потпора на вистината."
+        },
+        {
+          "c": 3,
+          "v": 16,
+          "en": "Without controversy, the mystery of godliness is great: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory.",
+          "mk": "А, несомнено, голема е тајната на побожноста. Бог, Кој се јави во тело, беше оправдан во Духот, виден од ангелите, проповедан на народите, веруван во светот, вознесен во слава."
+        }
+      ],
+      "commentary": {
+        "en": "**The Church as pillar and ground of the truth.** Paul pauses to explain the whole purpose of his letter: “I write so that you may know how you ought to conduct yourself in the house of God, which is the church of the living God, the pillar and ground of the truth.” Stop and read those words again! Paul does not say a book alone, or private opinion, is the pillar and ground of the truth — he says the **Church of the living God** is. Why? Because the Church is Christ’s own living Body, indwelt by the Holy Spirit, which wrote the New Testament, recognised its canon, and faithfully hands down the truth from generation to generation. A pillar holds a roof up so everyone can see it; a foundation (ground) keeps it unshakeable in a storm.\n\n**An early Christian hymn.** Paul immediately breaks into what scholars and Fathers recognise as a six-line liturgical hymn sung by the very first Christians: “And without controversy great is the mystery of godliness: God was manifested in the flesh, Justified in the Spirit, Seen by angels, Preached among the Gentiles, Believed on in the world, Received up in glory.” Look at that whole Gospel compressed into six rhythmic lines: the Incarnation (“God was manifested in the flesh”), Christ’s baptism and resurrection vindicated by the Holy Spirit, the awe of the angels at His birth and Ascension, the mission to all nations, the faith of the Church across the earth, and Christ enthroned in glory at the Father’s right hand.\n\n**The Fathers on the Church and the Mystery.** In his eleventh Homily on First Timothy, St John Chrysostom reflects on the wonder of verse 16: the unapproachable God became flesh, walked among us, and lifted our human nature up into heavenly glory. That is why the Church is called the “house of God” — not bricks and mortar, but the living communion of believers united to Christ. St Justin Popović adds that because Christ is the Truth Himself, the Church — as His Body — is naturally the living pillar that holds Him up before the world.\n\n**The Church: living household, pillar, and foundation of the truth.** Paul explains why he has taken such care to write down these instructions about prayer and leadership, even though he hopes to visit Timothy soon: \"so that you may know how one ought to behave in the household of God, which is **the church of the living God, a pillar and buttress [ground] of the truth**.\" Pause and savour that thunderous Orthodox confession! Notice what Paul calls \"the pillar and ground of the truth\"—*the Church of the living God*! St John Chrysostom and St Irenaeus explain what this means: the Christian Faith is not a loose collection of private individual guesses; God entrusted His truth to a real, visible, living family—His household, the Orthodox Church—which holds the truth high like a sturdy marble pillar so the whole world can see it, and anchors it firmly like bedrock so storms of heresy can never sweep it away! And notice it is the Church of the *living* God: unlike the dead silver statue of Artemis inside Ephesus's famous marble temple just down the street, the Church houses the living, breathing presence of the Holy Trinity!\n\n**The ancient six-line hymn of the Great Mystery.** Immediately Paul quotes one of the earliest liturgical hymns of Christianity to tell us *what* the truth is that the Church upholds! \"Great indeed, we confess, is the mystery of godliness:\nHe was manifested in the flesh,\nvindicated by the Spirit,\nseen by angels,\nproclaimed among the nations,\nbelieved on in the world,\ntaken up in glory.\"\n\nSt Cyril of Alexandria, St John Chrysostom, and St Theophylact of Ochrid marvel at how these six rhythmic lines capture the entire story of salvation! First, \"**manifested in the flesh**\"—the eternal God stepped visibly into real human flesh and blood in the Incarnation! Second, \"**vindicated [justified] by the Spirit**\"—proved righteous and divine through the Spirit at His Baptism, miracles, and above all His glorious Resurrection! Third, \"**seen by angels**\"—heavenly hosts gazed in wonder at their Creator in a manger, ministered to Him in the wilderness, announced His Resurrection at the empty tomb, and welcomed Him at the Ascension! Fourth, \"**proclaimed among the nations**\"—no longer confined to one corner of the earth, the Gospel raced out to every people! Fifth, \"**believed on in the world**\"—hearts across the Roman Empire and beyond surrendered to the crucified and risen King! Sixth, \"**taken up in glory**\"—Christ ascended bodily in triumph to the Father's right hand!\n\n**Truth is a Person held inside a living family.** Notice the harmony of these three verses: the Church is the pillar of truth, and the truth she proclaims is not an abstract philosophy—it is Jesus Christ Himself, God manifested in the flesh, worshipped in the Divine Liturgy and lived out in daily holiness.\n\n**Living it.** Whenever you feel unsure about what is true in a confusing, noisy world, remember you do not have to invent Christianity from scratch on your own. You belong to “the house of God, which is the church of the living God” — two thousand years of saints, councils, liturgy, and Scripture holding the truth steady.\n\n**Everyday example.** Think of a massive bridge or cathedral: the stones hold together because they rest on a deep foundation. When uni classes, friends, or online videos pull you in ten different directions about who God is or how to live, stay anchored in the Church’s worship, Creed, and sacramental life. You are standing on solid rock.",
+        "mk": "**Црквата како столб и тврдина на вистината.** Павле застанува за да ја објасни целта на целото послание: пишува за Тимотеј да знае како треба да се однесува во Божјиот дом, кој е Црквата на живиот Бог, столб и тврдина на вистината. Застани и прочитај го тоа повторно! Павле не вели дека само некое приватно мислење е столб и тврдина на вистината — тој вели дека **Црквата на живиот Бог** е тоа. Зошто? Затоа што Црквата е живото Тело Христово, водено од Светиот Дух, кое го напиша Новиот Завет, го потврди неговиот канон и верно ја пренесува вистината од поколение на поколение. Столбот ја држи вистината високо за сите да ја видат, а тврдината ја чува непоколеблива во секоја бура.\n\n**Ранохристијанска химна.** Павле веднаш преминува во шест кратки литургиски стихови што ги пееле првите христијани: и навистина, голема е тајната на побожноста — Бог се јави во тело, се оправда во Духот, им се покажа на ангелите, се проповеда на народите, се поверува во светот, се вознесе во слава. Целото Евангелие е собрано во шест ритмички реда: Воплотувањето, оправдувањето во Светиот Дух, восхитот на ангелите, мисијата меѓу сите народи, верата низ целиот свет и Христовото Вознесение во слава.\n\n**Светите Отци за Црквата и Тајната.** Во единаесеттата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст размислува за чудото од 16-тиот стих: непристапниот Бог стана тело, одеше меѓу нас и ја воздигна нашата човечка природа во небесна слава. Затоа Црквата се нарекува „дом Божји“ — не само ѕидови, туку жива заедница на верниците соединети со Христос. Св. Јустин Поповиќ додава дека бидејќи Христос е самата Вистина, Црквата како Негово Тело е живиот столб што Го воздигнува пред светот.\n\n**Црквата: жив дом Божји, столб и тврдина на вистината.** Павле објаснува зошто ги запишал овие упатства за молитвата и црковниот ред, иако се надева наскоро да дојде: „за да знаеш како треба да се постапува во Божјиот дом, кој е **Црквата на живиот Бог, столб и тврдина на вистината**.“ Застанете со восхит пред оваа темелна православна вистина! Свети Јован Златоуст и Свети Иринеј објаснуваат: христијанската вера не е збир од осамени приватни мислења; Бог ја доверил Својата вистина на едно живо, видливо семејство — Својот дом, Православната Црква — која ја крева вистината високо како цврст столб за целиот свет да ја види, и ја држи непоколебливо како тврдина против секоја бура на ереси! За разлика од мртвиот идол на Артемида во славниот ефески храм, Црквата е дом на *живиот* Бог!\n\n**Древната шестостишна химна за Великата Тајна.** Веднаш потоа Павле наведува една од најстарите богослужбени химни на Црквата, откривајќи *која* е вистината што ја чува Црквата: „И навистина, голема е тајната на побожноста: Бог се јави во тело, се оправда во Духот, им се покажа на ангелите, се проповеда меѓу народите, се поверува во светот, се вознесе во слава!“\n\nСвети Кирил Александриски, Златоуст и Свети Теофилакт Охридски се восхитуваат колку целосно овие шест редови ја опфаќаат целата историја на спасението! Прво, **Бог се јави во тело** — вечниот Син Божји прими вистинска човечка природа во Воплотувањето! Второ, **се оправда во Духот** — потврден како праведен и божествен преку Светиот Дух во Крштението, чудата и славното Воскресение! Трето, **им се покажа на ангелите** — небесните војски со восхит Му служеа во Витлеем, во пустината, кај празниот гроб и на Вознесението! Четврто, **се проповеда меѓу народите** — Евангелието тргна кон сите краеви на земјата! Петто, **се поверува во светот** — безброј срца Го прифатија распнатиот и воскреснат Цар! Шесто, **се вознесе во слава** — Христос телесно се вознесе оддесно на Отецот!\n\n**Вистината е Личност чувана во живо семејство.** Овие стихови нè потсетуваат дека вистината што ја чува Православната Црква не е студена теорија, туку самиот Господ Исус Христос — Бог Кој се јави во тело, Кому Му се поклонуваме на секоја Света Литургија и Кој нè осветува во секојдневниот живот.\n\n**Како да се живее.** Секогаш кога ќе се почувствуваш несигурен за тоа што е вистина во еден збунет и бучен свет, сети се дека не мораш сам од нула да го измислуваш христијанството. Припаѓаш на домот на живиот Бог — две илјади години светии, собори, Литургија и Свето Писмо што ја чуваат вистината цврста.\n\n**Пример од секојдневието.** Помисли на голем мост или соборен храм: камењата стојат цврсто зашто почиваат на длабок темел. Кога предавањата, пријателите или видеата на интернет те влечат на десет различни страни за тоа кој е Бог и како да живееш, остани вкотвен во богослужбата, Символот на верата и Светите Тајни на Црквата. Стоиш на цврста карпа."
+      },
+      "think": {
+        "en": "What does it mean to you personally that the Church is called “the house of God” and “the pillar and ground of the truth” rather than just a Sunday club?",
+        "mk": "Што значи лично за тебе тоа што Црквата е наречена „дом Божји“ и „столб и тврдина на вистината“, а не само неделен клуб?"
+      }
+    },
+    {
+      "id": "1TI-4-1",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 1
+      },
+      "end": {
+        "c": 4,
+        "v": 5
+      },
+      "reference": {
+        "en": "1 Timothy 4:1–5",
+        "mk": "1 Тимотеј 4,1–5"
+      },
+      "heading": {
+        "en": "Every Creature of God Is Good",
+        "mk": "Сè што е создадено од Бога е добро"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 1,
+          "en": "But the Spirit says expressly that in later times some will fall away from the faith, paying attention to seducing spirits and doctrines of demons,",
+          "mk": "А Духот јасно зборува дека во последните времиња некои ќе отстапат од верата, слушајќи измамнички духови и злодуховски учења,"
+        },
+        {
+          "c": 4,
+          "v": 2,
+          "en": "through the hypocrisy of men who speak lies, branded in their own conscience as with a hot iron,",
+          "mk": "преку лицемерството на оние што зборуваат лага и имаат догорена совест;"
+        },
+        {
+          "c": 4,
+          "v": 3,
+          "en": "forbidding marriage and commanding to abstain from foods which God created to be received with thanksgiving by those who believe and know the truth.",
+          "mk": "кои забрануваат да се стапува во брак и наметнуваат воздржување од јадења што ги создал Бог, за да бидат употребувани од оние кои веруваат и ја познаваат вистината."
+        },
+        {
+          "c": 4,
+          "v": 4,
+          "en": "For every creature of God is good, and nothing is to be rejected if it is received with thanksgiving.",
+          "mk": "Зашто, секое нешто создадено од Бога е добро и ништо не е за отфрлање, ако се прима со благодарност,"
+        },
+        {
+          "c": 4,
+          "v": 5,
+          "en": "For it is sanctified through the word of God and prayer.",
+          "mk": "бидејќи се осветува преку словото Божјо и со молитва."
+        }
+      ],
+      "commentary": {
+        "en": "**Fake asceticism and seared consciences.** Paul warns Timothy that false teachers will arise claiming to be ultra-spiritual by “forbidding to marry, and commanding to abstain from foods which God created to be received with thanksgiving.” These were early Gnostic-style ideas that treated the physical body, marriage, and food as dirty or evil. Notice how harsh Paul is: he calls this “doctrines of demons” coming from people whose conscience has been “seared with a hot iron” — burned numb so they can no longer feel what is true and good.\n\n**Creation blessed by thanksgiving.** Paul answers with a joyful Orthodox vision of the material world: “For every creature of God is good, and nothing is to be refused if it is received with thanksgiving; for it is sanctified by the word of God and prayer.” God created food, marriage, and the human body, and called them “very good” (Genesis 1:31). Wait — someone might ask: if every food is good, why do Orthodox Christians fast from meat and dairy on Wednesdays, Fridays, and during Great Lent? There is a massive difference between Orthodox fasting and the heresy Paul condemns! The heretics forbade foods because they believed matter is evil. Orthodox Christians fast precisely because food is good — we offer a good gift back to God for a season to train our self-control, sharpen our prayer, and share with the poor, and then we feast with joy and thanksgiving on Sundays and Pascha!\n\n**The Fathers on fasting vs despising creation.** In his twelfth Homily on First Timothy, St John Chrysostom makes this exact distinction: we do not fast because meat or marriage is impure, for both are God’s good gifts; we fast to humble the passions and master our appetites. In fact, ancient Orthodox canons explicitly forbid clergy or laity from abstaining from meat, wine, or marriage out of disgust for God’s creation.\n\n**Unmasking fake, creation-hating \"spirituality.\"** Chapter four opens with a solemn warning from the Holy Spirit: in later times some will depart from the faith by devoting themselves to deceitful spirits and teachings of demons, spread by hypocrites whose consciences have been \"seared\" (branded numb, like dead scar tissue that can no longer feel heat or pain!). And what strange rules were these false teachers pushing? \"Forbidding marriage and requiring abstinence from foods that God created to be received with thanksgiving by those who believe and know the truth!\" St John Chrysostom notes the irony: people often imagine heresy always looks wild and permissive, yet here a dangerous demonic error arrives wearing a super-strict, \"extra-spiritual\" mask that treats marriage and good food as dirty!\n\n**Every creature of God is good—blessed by word and prayer.** Paul demolishes that gloom with one of the most joyful, creation-affirming sentences in the Bible: \"**For everything created by God is good, and nothing is to be rejected if it is received with thanksgiving, for it is made holy by the word of God and prayer.**\" St Basil the Great and St John of Damascus treasure this verse! In Orthodox theology, God's material creation—food, wine, marriage, human bodies, sunshine, music—is fundamentally *good*, crafted by a loving Father! That is why Orthodox Christians bless their meals with prayer before eating, bless water at Theophany, bless bread, wine, and oil at Great Vespers, and bless marriage as a Holy Mystery!\n\n**The crystal-clear difference between Orthodox fasting and fake asceticism.** Why, then, do Orthodox Christians fast during Lent and honour monastic celibacy? St John Chrysostom answers with razor clarity: we *never* abstain from meat or marriage because we think they are evil! Monastic celibacy is a free, joyful gift of undivided love for Christ—never a condemnation of holy matrimony—and Orthodox fasting is temporary, thankful self-discipline that helps us appreciate God's gifts even more deeply on feast days! Whenever asceticism makes someone despise creation or look down on married people, it has drifted from the Gospel; when it fills the heart with gratitude, humility, and blessing, it honours the Creator.\n\n**Gratitude that turns ordinary gifts into blessings.** St Theophylact of Ochrid reminds us that praying before meals and thanking God for family, friendship, and good food is not a small ritual—it is our joyful Orthodox confession that the Creator loves His world and sanctifies every good gift received with a humble, thankful heart.\n\n**Living it.** Making the sign of the cross and saying a short prayer before meals (“Christ our God, bless the food and drink of Your servants...”) is how Orthodox Christians live verse 5 every single day. Prayer turns eating from mere consumption into thanksgiving.\n\n**Everyday example.** Whether you are eating a quick lunch between lectures or sitting down to a huge family feast after Liturgy, take three seconds to cross yourself and thank God. Never feel guilty about enjoying good food, laughter, or a healthy relationship — God made them good. Just keep them in their proper place, received with gratitude and self-control.",
+        "mk": "**Лажен аскетизам и изгорена совест.** Павле го предупредува Тимотеј дека ќе се појават лажни учители кои ќе се претставуваат како особено „духовни“, забранувајќи брак и храна што Бог ја создал за да се прима со благодарност. Тоа биле рани гностички идеи што ги сметале материјалниот свет, телото и бракот за нечисти или зли. Павле е многу остар: ги нарекува „демонски учења“ на луѓе чија совест е изгорена со вжештено железо — отрпната да не ја чувствува вистината.\n\n**Создавањето осветено со благодарност.** Павле одговара со радосно православно видување на светот: секое Божјо создание е добро и ништо не е за отфрлање кога се прима со благодарност, зашто се осветува преку Божјото слово и молитвата. Некој можеби ќе праша: ако секоја храна е добра, зошто православните постат во среда, петок и за време на Великиот пост? Разликата е огромна! Еретиците забранувале храна затоа што ја сметале материјата за зла. Православните постат токму затоа што храната е добра — привремено се воздржуваме за да ја вежбаме самоконтролата, да ја изостриме молитвата и да споделиме со сиромашните, а потоа со радост и благодарност празнуваме во неделите и на Велигден!\n\n**Светите Отци за постот и созданието.** Во дванаесеттата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст ја прави токму оваа разлика: не постиме затоа што месото или бракот се нечисти — и двете се добри Божји дарови — туку за да ги скротиме страстите и да завладееме со своите желби. Старите православни канони дури забрануваат воздржување од храна или брак од гнасење кон Божјото создание.\n\n**Разобличување на лажната „духовност“ што го презира созданието.** Четвртото поглавје започнува со сериозно предупредување од Светиот Дух: во подоцнежните времиња некои ќе отстапат од верата, следејќи измамливи духови и демонски учења, преку лицемери со „жигосана совест“ — отрпната како лузна што веќе не чувствува болка! И какви правила наметнувале тие лажни учители? „Забрануваат женење и наложуваат воздржување од јадења што Бог ги создал за да ги земаат со благодарност верните и оние што ја познале вистината!“ Свети Јован Златоуст ја истакнува иронијата: ереста не доаѓа секогаш како разврат — понекогаш доаѓа облечена во мрачна, престрога маска што ги прогласува бракот и добрата храна за нечисти!\n\n**Секое Божјо создание е добро — осветено со слово и молитва.** Павле ја разбива таа мрачна заблуда со една од најрадосните реченици во Библијата: „**Зашто секое Божјо создание е добро, и ништо не е за отфрлање ако се прима со благодарност, бидејќи се осветува преку Божјото слово и молитвата.**“ Свети Василиј Велики и Свети Јован Дамаскин го истакнуваат овој темел на Православието: материјалниот свет — храната, бракот, човечкото тело, убавината на природата — е добар дар од љубезниот Создател! Затоа православните христијани се молат пред секој оброк и ги осветуваат водата, лебот, виното и бракот во Црквата!\n\n**Јасната разлика меѓу православниот пост и лажниот аскетизам.** Зошто тогаш Црквата пости и го почитува монаштвото? Златоуст одговара јасно: ние никогаш не се воздржуваме од храна или брак затоа што ги сметаме за зли! Монаштвото е слободен дар на љубов кон Христа без осудување на светиот брак, а православниот пост е привремена, благодарна вежба за слобода од страстите.\n\n**Благодарност што го претвора секој дар во благослов.** Свети Теофилакт Охридски потсетува дека молитвата и благодарноста пред трпезата не се само стар обичај, туку свесно признание дека сè добро доаѓа од раката на Отецот, претворајќи го и наједноставниот оброк во мала прослава на Божјата добрина. Кога ја примаме Божјата творба со чисто срце, воздржаност и искрена благодарност, ние го прославуваме Создателот и остануваме слободни од секаква мрачна, лажна духовност.\n\n**Како да се живее.** Прекрстувањето и кратката молитва пред јадење се начинот на кој православните секој ден го живеат петтиот стих. Молитвата го претвора оброкот од обично јадење во благодарење.\n\n**Пример од секојдневието.** Било да јадеш брз ручек меѓу предавања или да седиш на семејна трпеза по Литургија, одвој три секунди да се прекрстиш и да Му заблагодариш на Бога. Немој да чувствуваш вина што уживаш во добра храна, смеа или здраво пријателство — Бог ги создал добри, само чувај ги на нивното право место со благодарност и умереност."
+      },
+      "think": {
+        "en": "How does remembering that “every creature of God is good” change the way you approach both fasting days and ordinary meals with gratitude?",
+        "mk": "Како свеста дека „секое Божјо создание е добро“ го менува начинот на кој им пристапуваш и на посните денови и на обичните оброци со благодарност?"
+      }
+    },
+    {
+      "id": "1TI-4-6",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 6
+      },
+      "end": {
+        "c": 4,
+        "v": 16
+      },
+      "reference": {
+        "en": "1 Timothy 4:6–16",
+        "mk": "1 Тимотеј 4,6–16"
+      },
+      "heading": {
+        "en": "A Good Minister of Jesus Christ",
+        "mk": "Добриот служител на Исус Христос"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 6,
+          "en": "If you instruct the brothers of these things, you will be a good servant of Christ Jesus, nourished in the words of the faith and of the good doctrine which you have followed.",
+          "mk": "Ова советувај им го на браќата и ќе бидеш добар служител на Исус Христос, хранет со зборовите на верата и на доброто учење што си го примил."
+        },
+        {
+          "c": 4,
+          "v": 7,
+          "en": "But refuse profane and old wives’ fables. Exercise yourself toward godliness.",
+          "mk": "Од нечисти и од бапски приказни бегај, а обучувај се во побожност;"
+        },
+        {
+          "c": 4,
+          "v": 8,
+          "en": "For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now and of that which is to come.",
+          "mk": "зашто телесното обучување е малку корисно, а побожноста е полезна за сѐ, бидејќи во себе има ветување за сегашниот и за идниот живот."
+        },
+        {
+          "c": 4,
+          "v": 9,
+          "en": "This saying is faithful and worthy of all acceptance.",
+          "mk": "Тие зборови се верни и достојни да бидат целосно прифатени."
+        },
+        {
+          "c": 4,
+          "v": 10,
+          "en": "For to this end we both labor and suffer reproach, because we have set our trust in the living God, who is the Savior of all men, especially of those who believe.",
+          "mk": "Затоа и се трудиме и се бориме, зашто се надеваме на живиот Бог, Кој е Спасител на сите луѓе, а посебно на оние кои веруваат."
+        },
+        {
+          "c": 4,
+          "v": 11,
+          "en": "Command and teach these things.",
+          "mk": "Ова препорачувај го и поучувај!"
+        },
+        {
+          "c": 4,
+          "v": 12,
+          "en": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+          "mk": "Никој нека не ја презира твојата младост, туку на верните да им служиш како пример во слово, поведение, љубов, дух, вера и чистота!"
+        },
+        {
+          "c": 4,
+          "v": 13,
+          "en": "Until I come, pay attention to reading, to exhortation, and to teaching.",
+          "mk": "Додека дојдам, занимавај се со читање на Писмото, со утешување и со поучување!"
+        },
+        {
+          "c": 4,
+          "v": 14,
+          "en": "Don’t neglect the gift that is in you, which was given to you by prophecy with the laying on of the hands of the elders.",
+          "mk": "Не занемарувај ја дарбата што е во тебе, и која ти беше дадена по пророштво заедно со полагање раце врз тебе од свештенството!"
+        },
+        {
+          "c": 4,
+          "v": 15,
+          "en": "Be diligent in these things. Give yourself wholly to them, that your progress may be revealed to all.",
+          "mk": "Грижи се за тоа, на тоа предади се, та успехот твој да им стане јасен на сите!"
+        },
+        {
+          "c": 4,
+          "v": 16,
+          "en": "Pay attention to yourself and to your teaching. Continue in these things, for in doing this you will save both yourself and those who hear you.",
+          "mk": "Пази на себе и на учењето; биди истраен во тоа, зашто, ако постапуваш така, ќе се спасиш и себе самиот и оние што те слушаат."
+        }
+      ],
+      "commentary": {
+        "en": "**Training the soul, not just the body.** Paul tells Timothy to brush aside silly religious myths (“profane and old wives’ fables”) and “exercise yourself toward godliness.” The Greek word for “exercise” here is gymnasia — the exact word behind our English word “gym”! Paul respects physical training (“For bodily exercise profits a little”), yet points out its limit: fitness only lasts for this life, whereas “godliness is profitable for all things, having promise of the life that now is and of that which is to come.” Just as athletes train daily with sweat and discipline, Christians train their souls through prayer, fasting, Scripture, and love.\n\n**Do not let anyone look down on your youth.** Timothy was probably in his early thirties — considered quite young for leading a major church with older presbyters. Paul’s famous advice speaks directly to every 18-year-old too: “Let no one despise your youth, but be an example to the believers in word, in conduct, in love, in spirit, in faith, in purity.” Notice how Timothy is supposed to earn respect — not by shouting louder, demanding titles, or acting defensive, but by quiet integrity in speech, behaviour, love, faith, and purity. And he is to stay anchored in “reading” (public reading of Scripture in worship), “exhortation”, and “doctrine”.\n\n**Fan the gift into flame.** Paul reminds Timothy of his ordination: “Do not neglect the gift that is in you, which was given to you by prophecy with the laying on of the hands of the eldership.” Here we see the clear biblical root of the Orthodox sacrament of Holy Orders (ordination through the laying on of hands). Paul closes with a sobering reminder: “Take heed to yourself and to the doctrine. Continue in them, for in doing this you will save both yourself and those who hear you.” You cannot pour water out of an empty cup; watch your own soul first, and your life will bless everyone around you.\n\n**The Fathers on spiritual training and youth.** In his twelfth and thirteenth Homilies on First Timothy, St John Chrysostom notes that real maturity is measured by character, not grey hair: a young person who governs their tongue, guards their purity, and loves genuinely commands deeper respect than an older person who does not. St Nikolai Velimirovich compares the soul to a muscle that weakens if neglected and grows strong through steady daily spiritual exercise.\n\n**Training the soul with the discipline of an athlete.** Paul now gives young Timothy a rich coaching manual for being \"a good servant of Christ Jesus.\" First, nourish yourself continuously on \"the words of the faith and of the good doctrine that you have followed,\" and refuse to waste time on \"irreverent, silly myths.\" Then comes a classic athletic metaphor: \"**Train yourself for godliness; for while bodily training is of some value, godliness is of value in every way, as it holds promise for the present life and also for the life to come.**\" Notice the Greek verb for *train*—*gymnaze*, the very root of our word *gymnasium*! St John Chrysostom notes Paul's healthy balance: Paul does *not* say physical exercise or taking care of your body is useless (\"it is of some value\"!), yet an athlete who trains only muscles will watch strength fade with age, whereas training the soul in prayer, fasting, Scripture, humility, and mercy builds eternal vitality that blesses *both* this life right now and the life to come!\n\n**\"Let no one despise you for your youth.\"** Timothy was relatively young (probably in his thirties, considered young for a senior bishop in the ancient world!) and apparently felt intimidated by older, louder troublemakers in Ephesus. Listen to Paul's unforgettable advice: \"**Let no one despise you for your youth, but set the believers an example in speech, in conduct, in love, in faith, in purity.**\" Notice how Paul does *not* tell Timothy to demand respect by shouting louder or flexing his title! St John Chrysostom points out that you earn genuine respect at any age—whether you are 18 or 80!—through five unmistakable mirrors of Christ: clean, gracious *speech*; consistent *conduct*; selfless *love*; steady *faith*; and transparent *purity*.\n\n**Devoting oneself to Scripture, worship, and the grace of ordination.** Until Paul arrives, Timothy is to devote himself to \"the public reading of Scripture, to exhortation, to teaching\"—showing the exact liturgical rhythm of early Orthodox worship, where Scripture is read aloud and then preached! And Paul adds a vital reminder about the sacrament of Holy Orders: \"Do not neglect the gift (*charisma*) you have, which was given you by prophecy when the council of elders [presbytery] laid their hands on you.\" St Theophylact of Ochrid explains that spiritual grace—whether received in baptism, Chrismation, or ordination—is never a passive trophy; it must be practiced, immersed in, and tended diligently so everyone can see steady spiritual progress!\n\n**Watch yourself and your teaching.** Paul's closing charge to Timothy is equally vital for every Christian: \"Keep a close watch on yourself and on the teaching. Persist in this, for by so doing you will save both yourself and your hearers.\" Orthodoxy is never merely right words without right living, nor good intentions without sound truth—both life and doctrine walk together in Christ!\n\n**Steadfast progress visible to all.** St Basil the Great reminds us that spiritual training is never about overnight perfection, but about steady, joyful consistency—immersing ourselves in prayer, Scripture, and humble service so that our love for Christ deepens year by year and quietly encourages everyone around us.\n\n**Living it.** Every Orthodox Christian has received a real gift of the Holy Spirit at Chrismation — “the seal of the gift of the Holy Spirit”. Like Timothy, do not leave that gift sitting unopened in a drawer; train it daily through small, faithful habits of prayer, Scripture reading, and Confession.\n\n**Everyday example.** Plenty of 18-year-olds spend five hours a week at the gym tracking macros and lifting weights, yet spend zero minutes training their soul. Going to the gym is genuinely good — Paul says so! — but match it with a “spiritual gym” routine: ten minutes of morning and evening prayer, a chapter of Scripture, and guarding your speech and purity at uni or work. People will respect your faith when they see it lived with quiet steadiness.",
+        "mk": "**Вежбање на душата, не само на телото.** Павле му вели на Тимотеј да ги отфрла празните басни и да се вежба во побожност. Грчкиот збор за „вежба“ овде е истиот збор од кој доаѓа „гимнастика“! Павле го почитува телесното вежбање — телесната вежба е корисна за малку — но укажува на нејзината граница: физичката кондиција трае само во овој живот, додека побожноста е корисна за сè, зашто има ветување и за сегашниот и за идниот живот. Како што спортистите тренираат секој ден со пот и дисциплина, така христијаните ја вежбаат душата преку молитва, пост, Свето Писмо и љубов.\n\n**Никој да не ја презира твојата младост.** Тимотеј бил релативно млад за да води толку важна црква. Познатиот совет на Павле зборува директно и до секој осумнаесетгодишник: никој да не ја презира твојата младост, туку биди им пример на верните во збор, во живот, во љубов, во дух, во вера и во чистота. Забележи како се стекнува почит — не со викање или барање статус, туку со тивка доследност во зборовите, однесувањето, љубовта, верата и чистотата.\n\n**Не занемарувај го дарот во себе.** Павле го потсетува Тимотеј на неговото ракополагање: не занемарувај ја благодатната дарба во себе, дадена преку пророштво со полагање раце од свештенството. Тука го гледаме јасниот библиски корен на Светата Тајна Свештенство. Павле завршува со трезвена поука: внимавај на себеси и на учењето, зашто правејќи така ќе се спасиш и себеси и оние што те слушаат. Не можеш да налееш вода од празна чаша; чувај ја прво својата душа, па твојот живот ќе ги благослови и другите.\n\n**Светите Отци за духовното вежбање и младоста.** Во дванаесеттата и тринаесеттата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст забележува дека вистинската зрелост се мери со карактерот, а не со белите влакна: млад човек што си го чува јазикот, чистотата и искрено љуби заслужува длабока почит. Св. Николај Велимировиќ ја споредува душата со мускул што слабее ако се занемари, а зајакнува со секојдневна духовна вежба.\n\n**Вежбање на душата со дисциплина на спортист.** Павле му дава на младиот Тимотеј топол прирачник како да биде „добар служител на Исуса Христа“: постојано храни се со зборовите на верата и доброто учење, а отфрлај ги празните и нечисти басни. Потоа следува силна спортска слика: „**Вежбај се во побожноста! Зашто телесното вежбање е корисно за малку, а побожноста е корисна за сè, бидејќи има ветување за сегашниот и за идниот живот.**“ Свети Јован Златоуст ја забележува здравата рамнотежа на Павле: тој не вели дека грижата за телото е бескорисна, туку потсетува дека телесната сила со годините минува, додека вежбањето на душата во молитва, пост, Свето Писмо, смирение и милосрдие носи вечна животна сила и за овој и за вечниот живот!\n\n**„Никој да не те презира поради твојата младост.“** Тимотеј бил релативно млад за епископ на голем град како Ефес и веројатно чувствувал притисок од постари и погласни критичари. Слушнете го незаборавниот совет на Павле: „**Никој да не те презира поради твојата младост, туку биди им пример на верниците во збор, во живот, во љубов, во дух, во вера, во чистота!**“ Златоуст забележува дека Павле не му вели на Тимотеј да бара почит со викање или со титула; вистинската почит на секоја возраст се стекнува со жив пример на Христа во говорот, однесувањето, љубовта, верата и чистотата!\n\n**Посветеност на Писмото, поуката и благодатта на ракополагањето.** Додека да дојде Павле, Тимотеј треба да се посвети на „читањето [јавното читање на Писмото на богослужението], утешувањето и поучувањето“, и да не го занемарува благодатниот дар (*харизма*) што го примил преку пророштво и полагање раце од свештенството. Свети Теофилакт Охридски потсетува дека секој Божји дар — од крштението, миропомазанието или ракополагањето — мора ревносно да се негува за да носи видлив духовен плод!\n\n**Пази на себеси и на учењето.** Павле завршува со вечна порака: „Пази на себеси и на учењето; истрај во тоа, зашто правејќи го тоа, ќе се спасиш и себеси и оние што те слушаат.“\n\n**Живот и вистина што одат рака под рака.** Свети Василиј Велики потсетува дека зборовите без личен пример се празни, а добрите намери без вистинска вера лесно застрануваат; кога младите и старите верници секојдневно се вежбаат во побожност, нивниот живот станува тивка, но моќна проповед што ги спасува и нив и нивните ближни. Затоа секој ден, без оглед на возраста, сме повикани да го разгоруваме благодатниот дар во нас преку читање на Светото Писмо, искрена молитва и чист живот во љубовта Христова.\n\n**Како да се живее.** Секој православен христијанин примил вистински дар на Светиот Дух на Миропомазанието — „печат на дарот на Светиот Дух“. Како Тимотеј, не оставај го тој дар неотворен; вежбај го секој ден преку мали, верни навики на молитва, читање Писмо и исповед.\n\n**Пример од секојдневието.** Многу осумнаесетгодишници минуваат по пет часа неделно в теретана, а нула минути вежбајќи ја душата. Теретаната е добра — и Павле го вели тоа! — но додај ѝ и „духовен тренинг“: десет минути утринска и вечерна молитва, поглавје од Светото Писмо и чување на зборот и чистотата. Луѓето ќе ја почитуваат твојата вера кога ќе ја видат живеена со тивка стабилност."
+      },
+      "think": {
+        "en": "If you treated your spiritual life with the same consistency people bring to the gym or exam prep, what would your daily “spiritual training” look like?",
+        "mk": "Ако на духовниот живот му пристапуваш со истата доследност како на теретана или подготовка за испити, како би изгледал твојот секојдневен „духовен тренинг“?"
+      }
+    },
+    {
+      "id": "1TI-5-1",
+      "chapter": 5,
+      "start": {
+        "c": 5,
+        "v": 1
+      },
+      "end": {
+        "c": 5,
+        "v": 16
+      },
+      "reference": {
+        "en": "1 Timothy 5:1–16",
+        "mk": "1 Тимотеј 5,1–16"
+      },
+      "heading": {
+        "en": "Caring for the Church Family and Widows",
+        "mk": "Грижа за црковното семејство и вдовиците"
+      },
+      "verses": [
+        {
+          "c": 5,
+          "v": 1,
+          "en": "Don’t rebuke an older man, but exhort him as a father; the younger men as brothers;",
+          "mk": "Не укорувај старец, туку почитувај го како да ти е татко; помладите, пак, како да ти се браќа;"
+        },
+        {
+          "c": 5,
+          "v": 2,
+          "en": "the elder women as mothers; the younger as sisters, in all purity.",
+          "mk": "Постарите жени – како мајки, младите – како сестри, со сета чистота."
+        },
+        {
+          "c": 5,
+          "v": 3,
+          "en": "Honor widows who are widows indeed.",
+          "mk": "Вдовиците почитувај ги, но вистинските вдовици."
+        },
+        {
+          "c": 5,
+          "v": 4,
+          "en": "But if any widow has children or grandchildren, let them learn first to show piety toward their own family and to repay their parents, for this is acceptable in the sight of God.",
+          "mk": "Ако, пак, некоја вдовица има деца или внуци, тие најнапред нека се научат да го почитуваат својот дом и со тоа да им возвратат со дар на родителите свои, бидејќи тоа е добро и угодно за Бога."
+        },
+        {
+          "c": 5,
+          "v": 5,
+          "en": "Now she who is a widow indeed and desolate, has her hope set on God and continues in petitions and prayers night and day.",
+          "mk": "А онаа што е вистинска вдовица и останала сама, таа се надева на Бога и пребива во молитви и молења дење и ноќе."
+        },
+        {
+          "c": 5,
+          "v": 6,
+          "en": "But she who gives herself to pleasure is dead while she lives.",
+          "mk": "Но онаа, пак, што живее распуштено, таа умрела уште додека е жива."
+        },
+        {
+          "c": 5,
+          "v": 7,
+          "en": "Also command these things, that they may be without reproach.",
+          "mk": "Порачувај им го уште и тоа, да бидат беспорочни."
+        },
+        {
+          "c": 5,
+          "v": 8,
+          "en": "But if anyone doesn’t provide for his own, and especially his own household, he has denied the faith and is worse than an unbeliever.",
+          "mk": "Ако некој не се грижи за своите, а особено за своите домашни, тој се одрекол од верата и полош е од безверник."
+        },
+        {
+          "c": 5,
+          "v": 9,
+          "en": "Let no one be enrolled as a widow under sixty years old, having been the wife of one man,",
+          "mk": "Во попис да се запише само таква вдовица која не е помлада од шеесет години, и ако имала само еден маж,"
+        },
+        {
+          "c": 5,
+          "v": 10,
+          "en": "being approved by good works, if she has brought up children, if she has been hospitable to strangers, if she has washed the saints’ feet, if she has relieved the afflicted, and if she has diligently followed every good work.",
+          "mk": "и има сведоштва за добри дела; отхранила деца, била гостољубива, миела нозе на светии; ако им помагала на пострадани и на секое добро дело усрдно се посветувала."
+        },
+        {
+          "c": 5,
+          "v": 11,
+          "en": "But refuse younger widows, for when they have grown wanton against Christ, they desire to marry,",
+          "mk": "А помлади вдовици не примај, зашто кога страстите ќе ги одвратат од Христа, ќе посакаат да се мажат."
+        },
+        {
+          "c": 5,
+          "v": 12,
+          "en": "having condemnation, because they have rejected their first pledge.",
+          "mk": "Тие заслужуваат осуда, зашто ја отфрлиле порано дадената верност."
+        },
+        {
+          "c": 5,
+          "v": 13,
+          "en": "Besides, they also learn to be idle, going about from house to house. Not only idle, but also gossips and busybodies, saying things which they ought not.",
+          "mk": "Освен тоа, шетајќи од куќа до куќа, навикнуваат да бидат безработни; и не само безработни, туку се и јазичарки, љубопитни и зборуваат што не прилега."
+        },
+        {
+          "c": 5,
+          "v": 14,
+          "en": "I desire therefore that the younger widows marry, bear children, rule the household, and give no occasion to the adversary for insulting.",
+          "mk": "Заради тоа, сакам помладите вдовици да се мажат, да раѓаат деца, да бидат домаќинки и да не му даваат никаков повод на противникот за хулење;"
+        },
+        {
+          "c": 5,
+          "v": 15,
+          "en": "For already some have turned away after Satan.",
+          "mk": "зашто некои веќе скршнаа по сатаната."
+        },
+        {
+          "c": 5,
+          "v": 16,
+          "en": "If any man or woman who believes has widows, let them relieve them, and don’t let the assembly be burdened, that it might relieve those who are widows indeed.",
+          "mk": "Ако некој верник или верничка има во куќата вдовици, нека се грижи за нив, за да не се товари Црквата, па да може да пригледува вистински вдовици."
+        }
+      ],
+      "commentary": {
+        "en": "**Treating the parish like family.** How should a young leader — or any young Christian — speak to different generations in the church? Paul gives a warm, unforgettable rule: “Do not rebuke an older man, but exhort him as a father, younger men as brothers, older women as mothers, younger women as sisters, with all purity.” Notice the tone: respect for elders, brotherly warmth toward peers, and complete purity and honour toward young women. The Church is not a corporation or a debate club; it is a family.\n\n**Honouring parents and caring for real need.** In the ancient Roman world, there was no Centrelink, no aged pension, and no welfare safety net. A widow with no family faced real destitution, so the early Church kept an official list of widows it financially supported. Paul sets clear, wise boundaries. First, families must step up and care for their own elderly parents and grandparents: “let them first learn to show piety at home and to repay their parents; for this is good and acceptable before God.” Then Paul speaks with stunning force: “if anyone does not provide for his own, and especially for those of his household, he has denied the faith and is worse than an unbeliever.” Faith that ignores your own family is fake faith.\n\n**Wise charity.** For the church’s official roll of enrolled widows (women over sixty who had lived faithfully, shown hospitality, and now devoted themselves to prayer and service in the parish), Paul asks for careful discernment. Younger widows should not take a lifelong vow of celibacy impulsively if they might later want to remarry, nor should church charity accidentally encourage idleness or gossiping from house to house. By having families care for their own relatives, the parish preserves its limited resources “that it may relieve those who are really widows” — women who truly have no one else.\n\n**The Fathers on respecting elders and family duty.** In his fourteenth and fifteenth Homilies on First Timothy, St John Chrysostom underlines Paul’s gentleness: even when an older person is wrong, a younger person should appeal to them with respect, as to a father or mother, never with arrogance. He also praises the “order of widows” as a hidden powerhouse of prayer in the parish — older women whose night-and-day intercessions carried the whole church.\n\n**Seeing the entire parish as one loving extended family.** Chapter five opens with one of the warmest, most practical rules for parish relationships in the entire New Testament: \"Do not rebuke an older man harshly, but encourage him as you would a *father*, younger men as *brothers*, older women as *mothers*, younger women as *sisters*, in all purity.\" St John Chrysostom loves how this single sentence transforms church life! When a young priest—or any Christian!—disagrees with an elder, he never speaks with cocky disrespect; he appeals to them with the gentle warmth you would show your own dad or mom! And treating peers of the opposite sex as *brothers and sisters in all purity* protects friendships from awkwardness, manipulation, or temptation, filling the Church with wholesome family trust.\n\n**Caring for parents and grandparents—our first school of godliness.** Next Paul lays out the early Church's remarkably organized ministry of caring for destitute widows—and draws a crisp, wise distinction between widows who have living family and \"widows who are truly widows\" (alone in the world with no relatives to support them). If a widow has children or grandchildren, Paul says plainly: \"Let them first learn to show godliness to their own household and to make some return to their parents, for this is pleasing in the sight of God.\" In fact, he speaks with startling bluntness: \"If anyone does not provide for his relatives, and especially for members of his household, he has denied the faith and is worse than an unbeliever!\" St Basil the Great notes that you cannot claim to love God in church on Sunday while neglecting your aging parents or grandparents at home! Caring for family first also frees the parish's limited charity funds to rescue widows who truly have no one else in the world.\n\n**Wise, dignified charity—not enabling idleness.** Look at the portrait of a true church-enrolled widow (age sixty or older, known for hospitality, washing the feet of the saints, caring for the afflicted, and continuing in prayers night and day): she was not a passive welfare recipient, but a revered elder sister serving the parish in prayer and mercy! Meanwhile, Paul advises younger widows to remarry, build homes, and stay purposefully engaged rather than drifting into idleness and becoming gossips and busybodies going from house to house. St Theophylact of Ochrid admires Paul's balance of warm compassion and clear-eyed realism: genuine Christian charity always protects human dignity, honours family responsibility, and directs mercy where the need is deepest!\n\n**Building a parish where every generation is treasured.** St John Chrysostom remarks how deeply counter-cultural this chapter feels in any age that sidelines the elderly or treats church like an impersonal crowd. When younger believers honour elders as fathers and mothers, when adult children gladly care for their own aging parents and grandparents, and when the parish rallies around lonely widows with dignity and love, the Church truly shines as God's own warm household.\n\n**Living it.** Look around your parish on Sunday morning: those babas and dedovci who light candles, bake prosphora, and pray quietly at the back are spiritual fathers and mothers to you. Greet them warmly, carry their bags, ask how they are, and honour your own parents and grandparents at home before anything else.\n\n**Everyday example.** It is easy at 18 to be impatient with older relatives or treat them like they are out of touch, while also feeling awkward around elderly people at church. Paul flips that attitude upside down: honour your parents and grandparents practically — call them, help with jobs around the house, listen to their stories — and treat young women and men at church with genuine respect and purity as sisters and brothers.",
+        "mk": "**Однос кон парохијата како кон семејство.** Како треба млад човек да им се обраќа на различните поколенија в црква? Павле дава топло и незаборавно правило: постар човек не укорувај го остро, туку советувај го како татко; помладите како браќа; постарите жени како мајки; помладите како сестри, со сета чистота. Црквата не е корпорација ни дебатен клуб; таа е семејство.\n\n**Почит кон родителите и грижа за вистинската нужда.** Во античкиот свет немало пензии ни социјална помош, па вдовиците без семејство се соочувале со вистинска сиромаштија, и раната Црква имала посебен список на вдовици што ги издржувала. Павле поставува мудри граници. Прво, семејствата мора да се грижат за своите остарени родители и баби и дедовци: да се учат на побожност кон својот дом и да им возвраќаат на родителите, зашто тоа е угодно пред Бога. А ако некој не се грижи за своите, особено за домашните, се одрекол од верата и е полош од неверник. Верата што го занемарува сопственото семејство е лажна вера.\n\n**Мудро милосрдие.** За официјалниот ред на црковни вдовици (жени над шеесет години со проверен живот на гостољубивост и добри дела, посветени на молитва и служба во парохијата), Павле бара внимателно расудување. Помладите вдовици не треба избрзано да даваат доживотни завети, ниту црковната помош треба да поттикнува мрзеливост или озборување. Кога семејствата се грижат за своите, Црквата ги чува средствата за да им помогне на оние што се навистина сами.\n\n**Светите Отци за почитта кон постарите.** Во четиринаесеттата и петнаесеттата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст ја нагласува Павловата кротост: дури и кога постар човек греши, помладиот треба да му се обрати со почит, како на татко или мајка, никогаш со надменост. Тој го фали и редот на вдовиците како скриена молитвена сила во парохијата.\n\n**Парохијата како едно големо, љубовно семејство.** Петтото поглавје започнува со едно од најтоплите правила за меѓучовечките односи во Црквата: „Старец не укорувај остро, туку советувај го како *татко*, помладите како *браќа*, старите жени како *мајки*, младите како *сестри*, со сета чистота.“ Свети Јован Златоуст објаснува како оваа реченица го преобразува црковниот живот: кон постарите се обраќаме со синовска почит и нежност, а кон врсниците како кон вистински браќа и сестри во сета чистота, градејќи атмосфера на доверба и топлина.\n\n**Грижата за родителите и бабите и дедовците — прва школа на побожност.** Потоа Павле ја уредува грижата на раната Црква за сиромашните вдовици, правејќи мудра разлика меѓу вдовици што имаат семејство и „вистински вдовици“ кои останале сосема сами. Ако една вдовица има деца или внуци, „тие најпрво нека се учат да покажуваат побожност кон својот дом и да им возвраќаат на родителите, зашто тоа е угодно пред Бога“. Павле дури зборува многу отворено: „Ако некој не се грижи за своите, а особено за домашните, тој се одрекол од верата и е полош од неверник!“ Свети Василиј Велики потсетува дека не можеш да велиш дека Го љубиш Бога в недела ако ги запоставуваш своите остарени родители дома! Кога семејствата си ја исполнуваат својата должност, црковната помош може целосно да ги поддржи оние што навистина немаат никого.\n\n**Мудро милосрдие со достоинство и ред.** Вистинската црковна вдовица (над шеесет години, позната по гостољубивост, добри дела, грижа за страдалните и непрестајна молитва дење и ноќе) била почитувана духовна служителка на парохијата! А на помладите вдовици Павле им советува да основаат дом и да живеат исполнето, наместо да паднат во безделничење и озборување од куќа во куќа.\n\n**Љубов што ги почитува семејството и човечкото достоинство.** Свети Теофилакт Охридски ја пофалува оваа Павлова рамнотежа на нежно сочувство и трезвена мудрост: вистинското православно милосрдие секогаш ги чува почитта кон постарите, семејната одговорност и живата помош за најранливите.\n\n**Парохија каде што секоја генерација е почитувана и сакана.** Свети Јован Златоуст забележува колку е драгоцена оваа поука во свет кој често ги заборава старите и осамените. Кога младите им се обраќаат на постарите со топлина како кон татковци и мајки, кога децата и внуците со радост се грижат за своите родители и баби и дедовци, а парохијата со љубов и достоинство ги поддржува вдовиците што немаат никого, Црквата навистина блеска како топол Божји дом.\n\n**Како да се живее.** Погледни околу себе в црква в недела наутро: бабите и дедовците што палат свеќи, месат просфори и тивко се молат се духовни мајки и татковци за тебе. Поздрави ги топло, прашај ги како се, и над сè почитувај ги своите родители и баби и дедовци дома.\n\n**Пример од секојдневието.** На осумнаесет години лесно е да бидеш нестрплив со постарите роднини или да мислиш дека не те разбираат. Павле го превртува тој став: покажи ја верата практично дома — јави им се на баба и дедо, помогни со работите по дома, ислушај ги — и однесувај се кон врсниците в црква со искрена почит и чистота како кон браќа и сестри."
+      },
+      "think": {
+        "en": "What is one concrete way you can “show piety at home” by honouring your parents, grandparents, or an elderly parishioner this week?",
+        "mk": "Кој е еден конкретен начин на кој оваа недела можеш да покажеш „побожност кон својот дом“, почитувајќи ги своите родители, баба и дедо, или некој постар парохијанин?"
+      }
+    },
+    {
+      "id": "1TI-5-17",
+      "chapter": 5,
+      "start": {
+        "c": 5,
+        "v": 17
+      },
+      "end": {
+        "c": 5,
+        "v": 25
+      },
+      "reference": {
+        "en": "1 Timothy 5:17–25",
+        "mk": "1 Тимотеј 5,17–25"
+      },
+      "heading": {
+        "en": "Honouring Elders and Wise Discernment",
+        "mk": "Почит кон презвитерите и мудро расудување"
+      },
+      "verses": [
+        {
+          "c": 5,
+          "v": 17,
+          "en": "Let the elders who rule well be counted worthy of double honor, especially those who labor in the word and in teaching.",
+          "mk": "А презвитерите, што добро ја извршуваат својата управителска служба, нека се удостојуваат со двојна почит; а најмногу, пак, оние кои се трудат во словото и во поуката."
+        },
+        {
+          "c": 5,
+          "v": 18,
+          "en": "For the Scripture says, “You shall not muzzle the ox when it treads out the grain.” And, “The laborer is worthy of his wages.”",
+          "mk": "Зашто Писмото вели: „Не заврзувај уста на вол кој врши“, и: „Работникот ја заслужува својата плата.“"
+        },
+        {
+          "c": 5,
+          "v": 19,
+          "en": "Don’t receive an accusation against an elder except at the word of two or three witnesses.",
+          "mk": "Обвинение против презвитери не прифаќај, освен пред двајца или тројца сведоци."
+        },
+        {
+          "c": 5,
+          "v": 20,
+          "en": "Those who sin, reprove in the sight of all, that the rest also may be in fear.",
+          "mk": "А оние што грешат, искарај ги пред сите, па и другите да имаат страв."
+        },
+        {
+          "c": 5,
+          "v": 21,
+          "en": "I command you in the sight of God, and the Lord Jesus Christ, and the chosen angels, that you observe these things without prejudice, doing nothing by partiality.",
+          "mk": "Те заколнувам пред Бога, пред Господ Исус Христос и пред избраните ангели да го пазиш ова без предрасуда и ништо да не правиш по пристрасност."
+        },
+        {
+          "c": 5,
+          "v": 22,
+          "en": "Lay hands hastily on no one. Don’t be a participant in other people’s sins. Keep yourself pure.",
+          "mk": "Раце на никого не полагај пребрзо, ниту, пак, на туѓи гревови да стануваш соучесник! Пази се себе чист!"
+        },
+        {
+          "c": 5,
+          "v": 23,
+          "en": "Be no longer a drinker of water only, but use a little wine for your stomach’s sake and your frequent infirmities.",
+          "mk": "Не пиј веќе само вода, но употребувај по малку и вино, поради стомакот и честите боледувања!"
+        },
+        {
+          "c": 5,
+          "v": 24,
+          "en": "Some men’s sins are evident, preceding them to judgment, and some also follow later.",
+          "mk": "Гревовите на некои луѓе се јасни и однапред ги водат на суд, а на некои по нив одат."
+        },
+        {
+          "c": 5,
+          "v": 25,
+          "en": "In the same way also there are good works that are obvious, and those that are otherwise can’t be hidden.",
+          "mk": "Исто така и добрите дела се јасни; а оние што не се такви, не можат да се сокријат."
+        }
+      ],
+      "commentary": {
+        "en": "**Supporting faithful priests.** Paul turns to the presbyters (elders/priests) who shepherd the parish: “Let the elders who rule well be counted worthy of double honor, especially those who labor in the word and doctrine.” In context, “double honor” means both deep respect and fair financial support — which Paul backs up with Scripture: “You shall not muzzle an ox while it treads out the grain” and “The laborer is worthy of his wages.” Priests who pour their lives into preaching, hearing confessions, visiting the sick, and celebrating the Liturgy deserve to be cared for properly by the community they serve.\n\n**Fair justice — no gossip, no favouritism.** Parish life can get messy when rumours fly about a priest. Paul lays down two balanced rules of justice. First, protect leaders from malicious gossip: “Do not receive an accusation against an elder except from two or three witnesses.” Second, never cover up real, proven sin: “Those who are sinning rebuke in the presence of all, that the rest also may fear.” And do all of it “without prejudice, doing nothing with partiality.” Neither witch-hunts nor cover-ups belong in Christ’s Church.\n\n**Don’t rush, and take care of your health.** Paul warns Timothy: “Do not lay hands on anyone hastily” — do not rush someone into ordination before truly testing their character, because time always reveals what is hidden beneath the surface (“Some men’s sins are clearly evident... and those that are otherwise cannot be hidden”). And tucked right in the middle is one of the most human, affectionate verses in the whole Bible: “No longer drink only water, but use a little wine for your stomach’s sake and your frequent infirmities.” Timothy had been practising strict asceticism (drinking only water) despite stomach trouble, and Paul tells him like a caring father: look after your body, use moderation, and do not destroy your health in the name of zeal!\n\n**The Fathers on fair judgment and moderation.** In his sixteenth Homily on First Timothy, St John Chrysostom stresses that hasty ordinations harm the whole Church, and that Paul’s advice about a little wine proves two things: Timothy’s genuine ascetic self-control, and the Church’s refusal to equate extreme self-harm with holiness. The Desert Fathers taught the same royal path of discretion (diakrisis) — avoiding both indulgence and reckless extremes.\n\n**Honouring faithful priests and pastors generously.** Paul now guides Timothy on how to honour and oversee the presbyters (priests/elders) of Ephesus. \"Let the elders who rule well be considered worthy of double honour, especially those who labour in preaching and teaching.\" St John Chrysostom explains that \"double honour\" includes both deep spiritual respect and fair, generous material support—quoting both Deuteronomy (\"You shall not muzzle an ox when it treads out the grain\") and Jesus' own words from Luke's Gospel (\"The labourer deserves his wages\"—an astonishingly early witness to the Gospel of Luke already being cited alongside the Old Testament as Scripture!).\n\n**Fair justice—protecting against gossip while refusing favouritism.** Because spiritual leaders are often easy targets for envious rumours, Paul lays down a rock-solid rule of fairness: \"Do not admit a charge against an elder except on the evidence of two or three witnesses.\" No whispering campaigns, no anonymous slander! Yet if a leader genuinely persists in serious sin and the facts are clearly established, he is not above accountability either—he must be rebuked openly so the whole community learns reverent awe! And Paul seals this rule with one of the most solemn oaths in Scripture—charging Timothy \"in the presence of God and of Christ Jesus and of the elect angels\" to apply these standards **without prejudging, doing nothing from partiality**! St John Chrysostom notes how cleanly this rules out both witch-hunts and cover-ups: every person in the Church deserves transparent, impartial truth.\n\n**Careful ordination—and caring for your own health.** Next Paul warns Timothy: \"Do not be hasty in the laying on of hands, nor take part in the sins of others; keep yourself pure.\" Ordaining someone too quickly without testing their character harms both the candidate and the flock! Then, right in the middle of solemn pastoral rules, Paul slips in one of the warmest, most human fatherly asides in the whole Bible: \"No longer drink only water, but use a little wine for the sake of your stomach and your frequent ailments!\" St John Chrysostom laughs warmly at this verse: Timothy was so strictly ascetic he drank nothing but water even when his stomach was suffering, and Paul gently reminds him that Orthodox moderation cares wisely for the body God gave us!\n\n**Time reveals the truth.** Paul closes with calm wisdom: some people's sins—and some people's good deeds—are obvious right away, while others come to light only later, yet nothing stays hidden forever before God. Therefore, stay patient, fair, discerning, and pure.\n\n**Patience, fairness, and healthy balance in parish leadership.** St John Chrysostom adds that these closing instructions protect the Church from two opposite dangers: gullible gossip that destroys good pastors, and careless haste that puts untested people into sacred office. Paired with Paul's fatherly concern for Timothy's stomach, the passage reminds us that Orthodox wisdom always honours both justice and tender human care.\n\n**Living it.** Support your parish financially and respectfully, refuse to pass along unverified parish gossip, and remember that caring sensibly for your physical health — sleep, food, rest — is part of being a faithful Christian, not a failure of spirituality.\n\n**Everyday example.** Rumours travel at lightning speed in any tight-knit community, including churches and uni groups. Before repeating a negative story about a priest, friend, or teacher, apply verse 19: do I actually know this firsthand, or am I passing on gossip? And if you are pushing yourself to exhaustion with study or overly harsh self-imposed rules, hear Paul’s fatherly common sense: take care of your health so you can serve God for the long haul.",
+        "mk": "**Поддршка за верните свештеници.** Павле се осврнува на презвитерите (свештениците) што ја водат парохијата: оние што добро управуваат заслужуваат двојна чест, особено оние што се трудат во словото и поучувањето. Во контекстот, „двојна чест“ значи и длабока почит и достојна материјална поддршка, што Павле го поткрепува со Светото Писмо: работникот ја заслужува својата плата. Свештениците што го вложуваат животот во богослужбите, исповедите, посетите на болни и поуката заслужуваат заедницата чесно да се грижи за нив.\n\n**Праведен суд — без озборување и без пристрасност.** Кога низ парохијата кружат гласини, лесно настанува штета. Павле поставува две урамнотежени правила. Прво, заштити ги пастирите од злонамерни клевети: не примај обвинение против презвитер без двајца или тројца сведоци. Второ, никогаш не прикривај вистински, докажан грев: оние што грешат, изобличи ги пред сите — и сè прави без предрасуди и пристрасност. Во Христовата Црква нема место ни за клевети, ни за прикривање.\n\n**Не брзај и чувај го здравјето.** Павле го предупредува Тимотеј да не полага раце избрзано врз никого — да не брза со ракополагање пред добро да го испита карактерот на човекот, зашто времето секогаш го открива скриеното. А токму во средината стои еден од најтоплите, најчовечки стихови во Библијата: не пиј веќе само вода, туку употребувај и малку вино заради желудникот и честите слабости. Тимотеј живеел строго подвижнички и покрај стомачните тегоби, па Павле татковски му вели: чувај го своето тело и биди умерен!\n\n**Светите Отци за праведното расудување и умереноста.** Во шеснаесеттата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст нагласува дека избрзаните ракополагања ѝ штетат на целата Црква, а советот за малку вино покажува дека Црквата никогаш не го поистоветува уништувањето на здравјето со светост. Пустинските отци го нарекувале ова „царски пат“ на расудување — далеку и од распуштеност и од неразумни крајности.\n\n**Почитување и поддршка за верните свештеници.** Павле го поучува Тимотеј како да се однесува кон презвитерите (свештениците) во Ефес: „Презвитерите што добро управуваат нека се удостојат со двојна чест, а особено оние што се трудат во словото и поуката.“ Свети Јован Златоуст објаснува дека „двојната чест“ значи и длабока почит и чесна материјална поддршка, наведувајќи го и Стариот завет и Христовите зборови од Евангелието: „Работникот ја заслужува својата плата.“\n\n**Праведен суд — без озборувања и без пристрасност.** Бидејќи духовните водачи често се цел на завидливи гласини, Павле поставува цврсто правило: „Против презвитер не примај обвинение, освен пред двајца или тројца сведоци.“ Никакви тајни клевети! Но ако некој навистина упорно греши и вината е јасно докажана, треба јавно да се укори за да има страв Божји кај сите. Павле го запечатува ова со свечен завет пред Бога, Христа Исуса и избраните ангели: сè да се суди **без предрасуди и без пристрасност**! Златоуст истакнува дека ова спречува и неправедни напади и прикривање гревови.\n\n**Внимателно ракополагање — и мудра грижа за здравјето.** Павле го предупредува Тимотеј: „Раце на никого не полагај брзо, ниту учествувај во туѓи гревови; чувај се себеси чист.“ Брзоплетото ракополагање без проверка на карактерот ѝ штети на целата Црква! А потоа, среде сериозните правила, Павле додава еден топол, татковски совет: „Не пиј веќе само вода, туку употребувај по малку вино заради желудникот и твоите чести болести!“ Златоуст со насмевка забележува дека Тимотеј бил толку строг подвижник што пиел само вода и покрај болките, па Павле нежно го потсетува на православната умереност и разумна грижа за телото!\n\n**Времето ја открива вистината.** Некои гревови и добри дела се гледаат веднаш, а други излегуваат на видело подоцна — но ништо не останува скриено пред Бога.\n\n**Смирена разборитост во црковниот живот.** Свети Теофилакт Охридски потсетува дека оваа комбинација од праведност, трпение, чесност и телесна умереност ја чува Црквата здрава и го штити пастирот од брзи грешки и духовна исцрпеност. Свети Василиј Велики додава дека овие поуки ја чуваат Црквата од две крајности: од неправедното озборување што ги ранува добрите пастири, и од избрзаното ракополагање без проверка. Така правдата, трпението и разумната грижа за здравјето одат заедно во животот на Црквата. Кога парохијата ги почитува своите верни пастири и суди чесно без предрасуди, Божјиот мир и ред цветаат во секој дом.\n\n**Како да се живее.** Поддржувај ја својата парохија чесно и со почит, одбиј да пренесуваш непроверени црковни гласини, и запомни дека разумната грижа за сопственото здравје — сон, храна, одмор — е дел од верниот христијански живот.\n\n**Пример од секојдневието.** Гласините патуваат со брзина на светлината во секоја блиска заедница, вклучително и во црквите и на факултет. Пред да повториш негативна приказна за свештеник, пријател или професор, примени го 19-тиот стих: дали навистина го знам ова од прва рака, или само пренесувам озборување? А ако се исцрпуваш до крајност со учење или престроги правила, послушај го татковскиот разум на Павле: чувај го здравјето за да Му служиш на Бога на долги патеки."
+      },
+      "think": {
+        "en": "How do you usually react when you hear gossip about someone at church or uni, and what would change if you insisted on fairness and firsthand truth?",
+        "mk": "Како обично реагираш кога ќе чуеш озборување за некого в црква или на факултет, и што би се сменило ако инсистираш на чесност и проверена вистина?"
+      }
+    },
+    {
+      "id": "1TI-6-1",
+      "chapter": 6,
+      "start": {
+        "c": 6,
+        "v": 1
+      },
+      "end": {
+        "c": 6,
+        "v": 10
+      },
+      "reference": {
+        "en": "1 Timothy 6:1–10",
+        "mk": "1 Тимотеј 6,1–10"
+      },
+      "heading": {
+        "en": "Contentment and the Danger of Greed",
+        "mk": "Задоволство и опасноста од среброљубието"
+      },
+      "verses": [
+        {
+          "c": 6,
+          "v": 1,
+          "en": "Let as many as are bondservants under the yoke count their own masters worthy of all honor, that the name of God and the doctrine not be blasphemed.",
+          "mk": "Оние, кои се наоѓаат под јарем, робовите, господарите свои нека ги сметаат како достојни за секаква почест, за да не се хули името Божјо и учењето."
+        },
+        {
+          "c": 6,
+          "v": 2,
+          "en": "Those who have believing masters, let them not despise them because they are brothers, but rather let them serve them, because those who partake of the benefit are believing and beloved. Teach and exhort these things.",
+          "mk": "Оние, пак, кои имаат господари што поверувале, нека не презираат зашто се верници; туку со поголема усрдност да служат, бидејќи тие што ги добиваат нивните услуги се верни и возљубени. Така поучувај и советувај!"
+        },
+        {
+          "c": 6,
+          "v": 3,
+          "en": "If anyone teaches a different doctrine and doesn’t consent to sound words, the words of our Lord Jesus Christ, and to the doctrine which is according to godliness,",
+          "mk": "Кој поучува инаку и не оди по здравите зборови на нашиот Господ Исус Христос и според учењето за благочесноста,"
+        },
+        {
+          "c": 6,
+          "v": 4,
+          "en": "he is conceited, knowing nothing, but obsessed with arguments, disputes, and word battles, from which come envy, strife, insulting, evil suspicions,",
+          "mk": "тој е помрачен од горделивоста. Не знае ништо и е болен од празни препирки и распрашувања, од кои произлегуваат зависта, карањето, хулењето, лошите мисли;"
+        },
+        {
+          "c": 6,
+          "v": 5,
+          "en": "constant friction of people of corrupt minds and destitute of the truth, who suppose that godliness is a means of gain. Withdraw yourself from such.",
+          "mk": "залудни препирки меѓу луѓето што имаат изопачен ум, лишени се од вистината; тие мислат дека побожноста служи за трговија. Бегај од такви!"
+        },
+        {
+          "c": 6,
+          "v": 6,
+          "en": "But godliness with contentment is great gain.",
+          "mk": "А голема печалба е, навистина, да биде човек благочестив и задоволен со себе."
+        },
+        {
+          "c": 6,
+          "v": 7,
+          "en": "For we brought nothing into the world, and we certainly can’t carry anything out.",
+          "mk": "Бидејќи ништо не сме донеле на светов, јасно е дека не можеме и ништо да однесеме."
+        },
+        {
+          "c": 6,
+          "v": 8,
+          "en": "But having food and clothing, we will be content with that.",
+          "mk": "Но кога имаме храна и облекло, со тоа да бидеме задоволни."
+        },
+        {
+          "c": 6,
+          "v": 9,
+          "en": "But those who are determined to be rich fall into a temptation, a snare, and many foolish and harmful lusts, such as drown men in ruin and destruction.",
+          "mk": "А оние што сакаат да се збогатуваат, паѓаат во искушение, во стапици и во многу неразумни и штетни страсти, што го потопуваат човекот во пропаст и погибел."
+        },
+        {
+          "c": 6,
+          "v": 10,
+          "en": "For the love of money is a root of all kinds of evil. Some have been led astray from the faith in their greed, and have pierced themselves through with many sorrows.",
+          "mk": "Зашто коренот на сите зла е среброљубието, на што некои му се предадоа, се отклонија од верата и си навлекоа многу маки."
+        }
+      ],
+      "commentary": {
+        "en": "**Honouring Christ in hard work.** Paul briefly addresses Christian servants (slaves in the Roman Empire, where roughly a third of the population was enslaved), urging them to work with integrity so that “the name of God and His doctrine may not be blasphemed”, and reminding those with Christian masters not to exploit their shared faith as an excuse for laziness. As in Philemon, the Gospel quietly transforms master and servant into “believers and beloved” brothers, planting the seed that would eventually dismantle slavery from within.\n\n**Religion as a money-making scam.** Paul returns to the false teachers in Ephesus and exposes their ugly motive: they are “obsessed with disputes and arguments over words, from which come envy, strife, reviling, evil suspicions”, and worst of all, they “suppose that godliness is a means of gain.” Using faith to get rich, famous, or powerful is as old as the first century — and still rampant today. Paul’s instruction is blunt: stay away from them.\n\n**The secret of contentment.** Then Paul flips their slogan upside down with one of the wisest lines in Scripture: “Now godliness with contentment is great gain. For we brought nothing into this world, and it is certain we can carry nothing out. And having food and clothing, with these we shall be content.” Look closely at verse 10 too, because people constantly misquote it! Paul does NOT say money is the root of all evil; he says “the love of money is a root of all kinds of evil, for which some have strayed from the faith in their greediness, and pierced themselves through with many sorrows.” Money itself is a neutral tool — it can feed your family and help the poor. It is the **love** of money, the hunger for “just a bit more”, that traps the soul like a snare and drowns people in anxiety and compromise.\n\n**The Fathers on greed and contentment.** In his seventeenth Homily on First Timothy, St John Chrysostom observes that nobody is truly rich just because they own a lot; the truly rich person is the one who needs little and gives freely, while the greedy billionaire is actually a beggar who never has enough. St Nikolai Velimirovich adds that a shroud has no pockets — we enter the world empty-handed and leave it empty-handed, carrying with us only the love and good deeds we gave away.\n\n**Honouring Christ's name in daily labour.** Chapter six opens by urging Christian servants to treat their masters with integrity—especially when both belong to Christ—so that \"the name of God and the teaching may not be reviled.\" St John Chrysostom notes Paul's enduring principle for every workplace: Christians never use faith as an excuse to slack off or act disrespectfully; instead, our honesty and diligence make the Gospel look attractive even to sceptical outsiders.\n\n**Exposing religion turned into a money-making scam.** Immediately Paul turns his spotlight on teachers who reject the \"sound [healthy] words of our Lord Jesus Christ\" and indulge an unhealthy craving for controversies and word-battles—producing envy, dissension, slander, evil suspicions, and constant friction! Why do such people stir up drama? Paul names their hidden motive plainly: they are \"imagining that godliness is a means of gain\"—treating Christianity like a business hustle! St John Chrysostom warns that turning spiritual things into a cash grab is one of the oldest diseases in religion.\n\n**The true secret of great gain: godliness with contentment.** Paul flips their slogan right around into one of the wisest proverbs ever written: \"**But godliness with contentment is great gain, for we brought nothing into the world, and we cannot take anything out of the world. But if we have food and clothing, with these we will be content.**\" St Basil the Great and St John Chrysostom treasure this liberating realism! A baby arrives in the hospital with empty fists, and a billionaire leaves this earth with empty fists—no moving truck follows a hearse! Once you truly grasp that, greed loses its spell over your soul, and simple gratitude for daily bread and shelter brings a peace that money can never buy.\n\n**Why the *love* of money—not money itself—is a root of all kinds of evils.** Notice Paul's exact words (so often misquoted!): he does *not* say money itself is evil—money is just a neutral tool that can feed the hungry, support a family, or build a church! What destroys the soul is \"**the love of money**\" (*philargyria*, greed): \"it is through this craving that some have wandered away from the faith and pierced themselves with many pangs!\" St Theophylact of Ochrid compares greed to grabbing a thorny branch with bare hands—the tighter you clutch it, the deeper it pierces your own heart with anxiety, suspicion, envy, and spiritual blindness! True wealth is a heart free from craving and rich in love for God.\n\n**Choosing gratitude over restless craving.** St John Chrysostom reminds us that a person who is grateful for daily bread and clothing is richer than an anxious millionaire who never has enough. When we honour Christ through honest work, refuse petty quarrels, and guard our hearts from the love of money, godliness with contentment becomes a quiet fortress of peace that no economic storm can ever shake. Such peaceful contentment honours Christ and sets our hearts truly free.\n\n**Living it.** Orthodox Christians practise contentment actively through almsgiving (giving to the poor and to the Church) and fasting. When you intentionally give away part of what you earn, you break money’s grip on your heart and remind yourself who really provides for you.\n\n**Everyday example.** At 18, it is easy to feel constant pressure about money — chasing side-hustles, comparing cars, clothes, or holiday photos on Instagram, and thinking you will finally be happy once you hit a certain bank balance. Paul bursts that bubble: if you cannot be grateful and content with food, clothes, and God’s love today, ten times the salary will not cure your restlessness. Work hard, be responsible, and refuse to let greed own your soul.",
+        "mk": "**Почитување на Христос во секојдневната работа.** Павле кратко им се обраќа на слугите и робовите во Римското Царство, поттикнувајќи ги да работат чесно за да не се хули Божјото име, а оние со христијански господари да не ја злоупотребуваат заедничката вера како изговор за мрзеливост. Евангелието тивко ги претвора и господарот и слугата во возљубени браќа во Христос.\n\n**Верата како извор за заработка.** Павле повторно ги разоткрива лажните учители во Ефес: тие се горди, опседнати со препирки и кавги од кои произлегуваат завист, раздор и лоши сомнежи, а најлошо од сè — мислат дека побожноста е средство за печалба. Користењето на верата за пари, слава или моќ е старо колку и првиот век, а Павле советува јасно: тргај се од такви луѓе.\n\n**Тајната на задоволството.** Павле веднаш го превртува нивниот слоган: голема добивка е побожноста со задоволство. Зашто ништо не сме донеле на светов, а јасно е дека ништо не можеме ни да изнесеме; па кога имаме храна и облека, со тоа да бидеме задоволни. Погледни го внимателно и 10-тиот стих, зашто луѓето често погрешно го цитираат! Павле НЕ вели дека парите се корен на секое зло, туку дека **среброљубието** (љубовта кон парите) е корен на секое зло. Парите сами по себе се неутрално средство — можат да го нахранат семејството и да им помогнат на сиромашните. Токму лакомоста и желбата за „уште малку“ ја фаќаат душата во замка и ја прободуваат со многу маки.\n\n**Светите Отци за среброљубието и задоволството.** Во седумнаесеттата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст забележува дека вистински богат не е оној што поседува многу, туку оној на кого му треба малку и слободно дарува, додека лакомиот богаташ е всушност просјак на кого никогаш не му е доста. Св. Николај Велимировиќ додава дека саванот нема џебови — влегуваме во светот со празни раце и си одиме со празни раце, носејќи со себе само љубов и добри дела.\n\n**Прославување на Христовото име во секојдневната работа.** Шестото поглавје започнува со поука христијаните во својата служба да постапуваат чесно и со почит, „за да не се хули Божјото име и учењето“. Свети Јован Златоуст потсетува дека христијанинот никогаш не ја користи верата како изговор за мрзливост; напротив, нашата чесност и трудољубивост го прават Евангелието светло и привлечно пред секого.\n\n**Разобличување на верата претворена во заработка.** Веднаш потоа Павле ги разоткрива учителите што не се држат за „здравите зборови на нашиот Господ Исус Христос“, туку боледуваат од празни расправии и препирки од кои се раѓаат завист, кавги, хули и лоши сомнежи! Зошто го прават тоа? Павле го открива нивниот скриен мотив: тие „мислат дека побожноста е средство за печалба“! Златоуст предупредува дека претворањето на верата во бизнис е една од најстарите духовни болести.\n\n**Вистинската тајна на големата добивка: побожност со задоволност.** Павле ја превртува нивната мисла во една од најмудрите изреки во Писмото: „**А побожноста со задоволност е голема добивка! Зашто ништо не донесовме на светот, па јасно е дека ништо не можеме ни да изнесеме; туку, имајќи храна и облека, со тоа да бидеме задоволни.**“ Свети Василиј Велики и Златоуст ја истакнуваат оваа ослободувачка вистина: човекот доаѓа на свет со празни раце и заминува со празни раце! Кога срцето ќе го разбере ова, алчноста ја губи својата моќ, а благодарноста носи мир што ниедно богатство не може да го купи.\n\n**Зошто *љубовта* кон парите — а не самите пари — е корен на секое зло.** Забележете ги точните зборови на Павле: тој не вели дека парите сами по себе се зло, туку дека „**среброљубието [љубовта кон парите] е корен на сите зла**“! Преку таа незаситна желба некои застранија од верата и „сами себе се прободоа со многу болки“! Свети Теофилакт Охридски ја споредува алчноста со стискање трње со голи раце — колку посилно го држиш, толку подлабоко ти го ранува срцето со грижи, завист и духовно слепило.\n\n**Слободата на срцето што му верува на Бога.** Вистинското богатство не е полната сметка, туку мирната, благодарна душа ослободена од ропството на лакомоста и подготвена со радост да споделува со ближните. Свети Јован Златоуст потсетува дека човекот што е благодарен за секојдневниот леб и облека е побогат од вознемирениот богаташ кому никогаш не му е доста. Кога чесно работиме, бегаме од празни расправии и го чуваме срцето од среброљубие, побожноста со задоволност станува тивка тврдина на мир што ниту една животна бура не може да ја разниша.\n\n**Како да се живее.** Православните христијани го вежбаат задоволството преку милостиња и пост. Кога свесно одвојуваш дел од она што го заработуваш за сиромашните и за Црквата, ја кршиш власта на парите врз своето срце.\n\n**Пример од секојдневието.** На осумнаесет години лесно е да чувствуваш постојан притисок околу парите — да споредуваш коли, облека или патувања на Инстаграм и да мислиш дека ќе бидеш среќен дури кога ќе достигне одредена сума на сметката. Павле ја разбива таа илузија: ако не можеш да бидеш благодарен и задоволен со храна, облека и Божјата љубов денес, ни десеткратно поголема плата нема да ти го смири немирот. Работи чесно, биди одговорен, но не дозволувај лакомоста да ти завладее со душата."
+      },
+      "think": {
+        "en": "Where do you feel the strongest pull toward wanting “just a bit more” right now, and how could gratitude or generosity break that pull this week?",
+        "mk": "Каде во моментов најсилно чувствуваш желба за „уште малку“, и како благодарноста или великодушноста би можеле да ја скршат таа привлечност оваа недела?"
+      }
+    },
+    {
+      "id": "1TI-6-11",
+      "chapter": 6,
+      "start": {
+        "c": 6,
+        "v": 11
+      },
+      "end": {
+        "c": 6,
+        "v": 21
+      },
+      "reference": {
+        "en": "1 Timothy 6:11–21",
+        "mk": "1 Тимотеј 6,11–21"
+      },
+      "heading": {
+        "en": "Fight the Good Fight of Faith",
+        "mk": "Бори се во добриот подвиг на верата"
+      },
+      "verses": [
+        {
+          "c": 6,
+          "v": 11,
+          "en": "But you, man of God, flee these things, and follow after righteousness, godliness, faith, love, perseverance, and gentleness.",
+          "mk": "Но ти, човеку Божји, бегај од ова и стреми се кон праведноста, побожноста, верата, љубовта, трпеливоста и кротоста!"
+        },
+        {
+          "c": 6,
+          "v": 12,
+          "en": "Fight the good fight of faith. Take hold of the eternal life to which you were called, and you confessed the good confession in the sight of many witnesses.",
+          "mk": "Бори се со добриот подвиг на верата; освој го вечниот живот за кој си и повикан и си дал добра потврда пред многу сведоци."
+        },
+        {
+          "c": 6,
+          "v": 13,
+          "en": "I command you before God who gives life to all things, and before Christ Jesus who before Pontius Pilate testified the good confession,",
+          "mk": "Ти заповедам пред Бога, Кој сѐ оживотворува, и пред Христос Исус, Кој ја посведочи добрата исповед пред Понтиј Пилат,"
+        },
+        {
+          "c": 6,
+          "v": 14,
+          "en": "that you keep the commandment without spot, blameless until the appearing of our Lord Jesus Christ,",
+          "mk": "да ја запазиш заповедта чиста и беспрекорна сѐ до доаѓањето на нашиот Господ Исус Христос,"
+        },
+        {
+          "c": 6,
+          "v": 15,
+          "en": "which at the right time he will show, who is the blessed and only Ruler, the King of kings and Lord of lords.",
+          "mk": "кое, кога ќе му дојде времето, ќе Го открие блажениот и единствен Владетел, Цар над царевите и Господар над господарите,"
+        },
+        {
+          "c": 6,
+          "v": 16,
+          "en": "He alone has immortality, dwelling in unapproachable light, whom no man has seen nor can see, to whom be honor and eternal power. Amen.",
+          "mk": "Кој е единствен бесмртен и живее во непристапна светлина, Кого никој од луѓето не Го видел, ниту може да Го види. Нему нека Му е чест и сила во сите векови. Амин!"
+        },
+        {
+          "c": 6,
+          "v": 17,
+          "en": "Charge those who are rich in this present age that they not be arrogant, nor have their hope set on the uncertainty of riches, but on the living God, who richly provides us with everything to enjoy;",
+          "mk": "Заповедај им на богатите од овој свет да не се гордеат, ниту да се надеват во непостојаното богатство, туку на живиот Бог, Кој ни дава за наслада сѐ во изобилие;"
+        },
+        {
+          "c": 6,
+          "v": 18,
+          "en": "that they do good, that they be rich in good works, that they be ready to distribute, willing to share;",
+          "mk": "нека прават добро, нека се збогатуваат со добри дела, да бидат штедри и сочувствителни."
+        },
+        {
+          "c": 6,
+          "v": 19,
+          "en": "laying up in store for themselves a good foundation against the time to come, that they may lay hold of eternal life.",
+          "mk": "И на таков начин да си собираат сокровиште – добра основа за иднината, за да постигнат живот вечен."
+        },
+        {
+          "c": 6,
+          "v": 20,
+          "en": "Timothy, guard that which is committed to you, turning away from the empty chatter and oppositions of what is falsely called knowledge,",
+          "mk": "О Тимотеје, пази го она што ти е предадено и бегај од нечисти и празни разговори и од расправии на лажната наука,"
+        },
+        {
+          "c": 6,
+          "v": 21,
+          "en": "which some profess, and thus have wandered from the faith. Grace be with you. Amen.",
+          "mk": "на која некои ѝ се предадоа и се отклонија од верата. Благодатта нека биде со тебе. Амин."
+        }
+      ],
+      "commentary": {
+        "en": "**Flee, pursue, fight.** After warning against greed, Paul gives Timothy — and every young Christian — an unforgettable three-verb battle plan. First, **flee** (“flee these things” — do not flirt with greed, pride, or toxic arguments; walk away!). Second, **pursue** (“pursue righteousness, godliness, faith, love, patience, gentleness”). Third, **fight**: “Fight the good fight of faith, lay hold on eternal life, to which you were also called and have confessed the good confession in the presence of many witnesses.” Eternal life is not something you wait to start after you die; you “lay hold on” it right now through faithful struggle.\n\n**The King of kings.** Paul charges Timothy in the presence of God and of Christ Jesus, “who witnessed the good confession before Pontius Pilate” — reminding Timothy that following Christ may one day cost him his life too, just as it cost Christ. And then Paul lifts his eyes to heaven in breathtaking worship: “He who is the blessed and only Potentate, the King of kings and Lord of lords, who alone has immortality, dwelling in unapproachable light, whom no man has seen or can see, to whom be honor and everlasting power. Amen.” This is pure Orthodox apophatic theology: God’s essence is beyond all human sight and comprehension, yet in Christ that unapproachable Light has come close to save us.\n\n**Advice to the wealthy.** Paul does not condemn people who happen to have wealth; instead he gives them a noble calling: “not to be haughty, nor to trust in uncertain riches but in the living God, who gives us richly all things to enjoy.” Money is “uncertain” — markets crash, jobs vanish, health changes overnight. Real security comes from using what you have to “be rich in good works, ready to give, willing to share”, storing up treasure that no recession can touch.\n\n**Guard the deposit.** Paul’s final cry to Timothy is urgent and tender: “O Timothy! Guard what was committed to your trust, avoiding the profane and idle babblings and contradictions of what is falsely called knowledge.” The apostolic faith is a sacred treasure (“the deposit”) entrusted to each generation — not to be altered to fit passing fashions, but guarded faithfully and handed on whole.\n\n**The Fathers on guarding the faith and unapproachable light.** In his eighteenth Homily on First Timothy, St John Chrysostom says that “the deposit” is the whole faith received from the apostles: you do not own it to edit as you please; you are its faithful steward. On verse 16, St Gregory Palamas explains that while God’s essence remains forever “unapproachable light”, God freely shares His uncreated grace and light with those who purify their hearts — as the apostles saw on Mount Tabor.\n\n**Flee, pursue, fight—the three-beat rhythm of a \"man of God.\"** Turning directly to Timothy with one of the highest Old Testament titles ever given to Moses and Elijah—\"But as for you, **O man of God**!\"—Paul gives a brisk, three-part battle plan that every Orthodox Christian can memorize for life! First, **flee** these things (greed, envy, and empty quarrels—do not stand around negotiating with temptation; run!). Second, **pursue** righteousness, godliness, faith, love, steadfastness, and gentleness (holiness is not merely avoiding bad things, but eagerly chasing Christ-like virtues!). Third, **fight the good fight of the faith; take hold of the eternal life to which you were called**, remembering the good confession made in the presence of many witnesses—just as Jesus Himself testified to the truth before Pontius Pilate!\n\n**The breathtaking hymn to the King of kings in unapproachable light.** Charging Timothy to keep the commandment unstained until the appearing of our Lord Jesus Christ, Paul breaks into one of the most majestic doxologies in all of Scripture: \"He who is the blessed and only Sovereign, **the King of kings and Lord of lords**, who alone has immortality, **who dwells in unapproachable light**, whom no one has ever seen or can see. To Him be honour and eternal dominion. Amen.\" St Gregory of Nyssa, St John of Damascus, and St Gregory Palamas treasure that phrase—\"dwells in unapproachable light\"! In Orthodox theology, God's inner *essence* remains forever beyond created sight and comprehension, yet in His love He pours out His radiant uncreated *grace* to illumine and unite us to Himself!\n\n**Wise, generous counsel for the wealthy.** Notice that Paul does not tell rich Christians to feel ashamed for having resources, nor does he flatter them! He gives them four crystal-clear instructions: do not be haughty; do not set your hopes on \"the uncertainty of riches\" (which can vanish overnight!), but on God who richly provides us with everything to enjoy; **be rich in good works, generous and ready to share**; and thus store up a solid treasure for the coming age, taking hold of \"that which is truly life!\" St John Chrysostom notes how liberating this is: money becomes a true blessing the moment we stop trusting it and start sharing it!\n\n**Guard the sacred deposit!** Paul's final words to Timothy ring across twenty centuries as the very motto of the Orthodox Church: \"**O Timothy, guard the deposit entrusted to you.** Avoid the irreverent babble and contradictions of what is falsely called 'knowledge' [*gnosis*], for by professing it some have swerved from the faith. Grace be with you.\" St Vincent of Lerins and St John Chrysostom explain that \"the deposit\" (*paratheke*) is the priceless, unchanging apostolic Faith—not our private invention to edit or update, but a sacred jewel entrusted to our care to hand on pure and radiant to the next generation.\n\n**Steadfast loyalty until Christ appears.** St Basil the Great reminds us that fleeing greed, pursuing love and gentleness, sharing generously with those in need, and guarding the apostolic deposit are not separate tasks—they are one single, joyful life of devotion to the King of kings who dwells in unapproachable light and sustains every faithful believer with His grace. Holding fast to this sacred deposit, we fight the good fight with joy.\n\n**Living it.** At Baptism, every Orthodox Christian (or their godparent) makes “the good confession in the presence of many witnesses” — renouncing Satan, uniting to Christ, and reciting the Nicene Creed. Every Sunday when we sing the Creed together, we renew that confession and “guard what was committed to our trust”.\n\n**Everyday example.** Every generation has its own version of “what is falsely called knowledge” — trendy philosophies, cynical podcasts, or half-baked claims that try to make the Christian faith look foolish. You do not need to panic or argue with every hot take. Remember your three verbs: flee what corrupts your heart, pursue love and gentleness, and fight the good fight of faith with steady courage.",
+        "mk": "**Бегај, стреми се, бори се.** По предупредувањето против лакомоста, Павле му дава на Тимотеј — и на секој млад христијанин — незаборавен план во три глагола. Прво, **бегај** од злото (не флертувај со алчноста, гордоста и празните кавги). Второ, **стреми се** кон праведност, побожност, вера, љубов, трпение и кротост. Трето, **бори се** во добриот подвиг на верата и држи се за вечниот живот, на кој си повикан и за кој си го исповедал доброто исповедање пред многу сведоци. Вечниот живот не почнува дури по смртта; за него се фаќаме уште сега преку верна борба.\n\n**Царот на царевите.** Павле го заколнува Тимотеј пред Бога и пред Христос Исус, Кој посведочил добро исповедање пред Понтиј Пилат — потсетувајќи дека следењето на Христос може да бара и жртва. Потоа Павле го крева погледот кон небото во величествено славословие кон блажениот и единствен Владетел, Цар на царевите и Господар на господарите, Кој единствен има бесмртност и живее во непристапна светлина. Тоа е чисто православно богословие: Божјата суштина е над секој човечки разум, но во Христос таа непристапна Светлина ни се приближи за да нè спаси.\n\n**Совет за богатите.** Павле не ги осудува оние што имаат материјални средства, туку им дава благороден повик: да не се возгордуваат и да не се надеваат на несигурното богатство, туку на живиот Бог, Кој ни дава сè изобилно за уживање. Парите се несигурни; вистинската сигурност е да се богатиш во добри дела, да бидеш дарежлив и подготвен да споделиш.\n\n**Чувај го довереното.** Последниот повик до Тимотеј е итен и топол: о Тимотеј, чувај го она што ти е доверено и клони се од празнословија и противречности на лажно нареченото знаење. Апостолската вера е свето богатство доверено на секое поколение — не за да го менуваме според модата, туку верно да го чуваме и предадеме цело.\n\n**Светите Отци за чувањето на верата и непристапната светлина.** Во осумнаесеттата Беседа на Првото послание до Тимотеј, Св. Јован Златоуст вели дека „довереното“ е целата вера примена од апостолите: не сме нејзини сопственици за да ја преправаме, туку нејзини верни чувари. За 16-тиот стих, Св. Григориј Палама објаснува дека иако Божјата суштина останува засекогаш непристапна светлина, Бог слободно ни ја дарува Својата несоздадена благодат и светлина кога го очистуваме срцето — како што апостолите ја виделе на гората Тавор.\n\n**Бегај, стреми се, бори се — трите чекори на „Божјиот човек“.** Обраќајќи му се на Тимотеј со возвишената старозаветна титула на Мојсеј и Илија — „А ти, **човеку Божји**!“ — Павле дава јасен план за целиот живот! Прво, **бегај** од алчноста, зависта и празните расправии — не преговарај со искушението! Второ, **стреми се** кон праведност, побожност, вера, љубов, трпение и кротост — светоста не е само избегнување на злото, туку активно градење на доброто! Трето, **бори се со добриот подвиг на верата, држи се за вечниот живот** на кој си повикан, помнејќи го доброто исповедање пред многу сведоци — како што и самиот Исус сведочеше за вистината пред Понтиј Пилат!\n\n**Величествена химна за Царот на царевите во непристапна светлина.** Заколнувајќи го Тимотеј да ја запази заповедта чиста и непорочна до јавувањето на нашиот Господ Исус Христос, Павле извикува едно од највозвишените славословија во Писмото: „Блажениот и единствен Владетел, **Цар на царевите и Господар на господарите**, Кој единствен има бесмртност и **живее во непристапна светлина**, Кого никој од луѓето не Го видел ниту може да Го види; Нему чест и вечна власт. Амин.“ Свети Григориј Ниски, Свети Јован Дамаскин и Свети Григориј Палама го сакаат овој стих: Божјата суштина останува засекогаш недостижна за создадениот ум, но преку Својата несоздадена благодат Бог нè просветлува и соединува со Себе!\n\n**Мудар совет за богатите.** Павле им дава четири јасни поуки на богатите во овој свет: да не се возгордеат; да не се надеваат на „несигурното богатство“, туку на живиот Бог Кој ни дава сè во изобилство; **да прават добро, да се богатат со добри дела, да бидат дарежливи и подготвени да споделуваат** — собирајќи си цврст темел за идниот живот за да го достигнат вистинскиот вечен живот! Свети Јован Златоуст забележува дека богатството станува вистински благослов во мигот кога престануваме да му робуваме и почнуваме да го споделуваме!\n\n**Чувај го светиот залог!** Последните зборови до Тимотеј одекнуваат низ вековите како гесло на Православната Црква: „**О Тимотеј, чувај го она што ти е доверено [залогот]**, одвраќајќи се од нечисти празнословија и расправии на лажно нареченото знаење [*гноса*], со кое некои се зафатија и застранија од верата. Благодатта нека биде со тебе!“\n\n**Верност што ја предава верата чиста на идните генерации.** Свети Теофилакт Охридски потсетува дека апостолската вера не е наша лична сопственост за да ја менуваме по мода, туку бесценет Божји залог што го чуваме со благодарност, молитва и чист живот за да им го предадеме неповреден на оние што доаѓаат по нас. Свети Василиј Велики потсетува дека бегањето од алчноста, стремежот кон љубов и кротост, дарежливото споделување со сиромашните и чувањето на апостолскиот залог не се одвоени задачи — туку еден единствен, радосен живот на верност кон Царот на царевите, Кој живее во непристапна светлина и нè крепи со Својата вечна благодат.\n\n**Како да се живее.** На Крштевањето секој православен христијанин (или неговиот кум) го дава „доброто исповедање пред многу сведоци“, одрекувајќи се од сатаната, соединувајќи се со Христос и читајќи го Символот на верата. Секоја недела кога го пееме Символот, го обновуваме тоа исповедање.\n\n**Пример од секојдневието.** Секое поколение има своја верзија на „лажно нареченото знаење“ — модерни идеологии, цинични подкасти или површни тврдења што се обидуваат да ја исмеат верата. Не мораш да паничиш ни да се расправаш со секој коментар. Запомни ги трите глагола: бегај од она што го расипува срцето, стреми се кон љубов и кротост, и бори се во добриот подвиг на верата со мирна храброст."
+      },
+      "think": {
+        "en": "What is one habit or influence you need to “flee”, and one virtue from verse 11 you want to actively “pursue” this week?",
+        "mk": "Која е една навика или влијание од кое треба да „бегаш“, и која една добродетел од 11-тиот стих сакаш активно да ја „следиш“ оваа недела?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "St John Chrysostom, Homilies on First Timothy (NPNF 1st series, vol. 13; New Advent).",
+      "Blessed Theophylact of Ohrid, Explanation of the First Epistle to Timothy (paraphrased).",
+      "St Gregory Palamas, Triads and homilies (on the unapproachable light and grace, paraphrased).",
+      "St Nikolai Velimirovich, Homilies and Prologue from Ohrid (paraphrased).",
+      "St Justin Popović, Commentary on the Epistles of St Paul (paraphrased).",
+      "The Sayings of the Desert Fathers (Apophthegmata Patrum).",
+      "The Divine Liturgy of St John Chrysostom; the Orthodox service of Baptism and Chrismation."
+    ],
+    "mk": [
+      "Св. Јован Златоуст, Беседи на Првото послание до Тимотеј.",
+      "Блажениот Теофилакт Охридски, Толкување на Првото послание до Тимотеј (парафразирано).",
+      "Св. Григориј Палама, Триади и беседи (за непристапната светлина и благодатта, парафразирано).",
+      "Св. Николај Велимировиќ, Охридски пролог и беседи (парафразирано).",
+      "Св. Јустин Поповиќ, Толкување на посланијата на Св. апостол Павле (парафразирано).",
+      "Изреки на пустинските отци (Патерик).",
+      "Божествена Литургија на Св. Јован Златоуст; чинот на Крштевањето и Миропомазанието."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}

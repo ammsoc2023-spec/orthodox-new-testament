@@ -1,0 +1,749 @@
+{
+  "book": {
+    "code": "2TI",
+    "order": 16,
+    "name": {
+      "en": "2 Timothy",
+      "mk": "2 Тимотеј"
+    },
+    "chapters": 4
+  },
+  "intro": {
+    "en": "**Second Timothy** is St Paul’s last surviving letter — his spiritual testament written around AD 66–67 from a dark Roman prison during Emperor Nero’s persecution, shortly before his beheading. Abandoned by most of his companions and knowing “the time of my departure is at hand”, Paul pours out his heart to his beloved spiritual son Timothy in Ephesus. The tone is intensely personal, tender, and fearless. Paul urges Timothy to fan God’s gift into flame, reject the spirit of fear, endure hardship like a soldier, athlete, and farmer, hold fast to both living apostolic Tradition and God-breathed Scripture (3:16), preach the Word faithfully even when people have “itching ears”, and come quickly “before winter”. St John Chrysostom’s ten Homilies on Second Timothy are the main guide for this commentary.",
+    "mk": "**Второто послание до Тимотеј** е последното сочувано послание на Св. апостол Павле — негов духовен завет напишан околу 66–67 година од мрачен римски затвор за време на прогонството на Нерон, кратко пред неговото маченичко погубување. Напуштен од повеќето соработници и знаејќи дека „времето на моето заминување настапи“, Павле му го отвора срцето на своето возљубено духовно чедо Тимотеј во Ефес. Тонот е длабоко личен, нежен и бестрашен. Павле го поттикнува Тимотеј да го разгорува Божјиот дар, да го отфрли духот на страв, да истрае како војник, спортист и земјоделец, да се држи цврсто и за живото Предание и за боговдахновеното Писмо (3,16), верно да го проповеда словото и да дојде брзо „пред зимата“. Главен водич за овој коментар се десетте Беседи на Второто послание до Тимотеј од Св. Јован Златоуст."
+  },
+  "sections": [
+    {
+      "id": "2TI-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 14
+      },
+      "reference": {
+        "en": "2 Timothy 1:1–14",
+        "mk": "2 Тимотеј 1,1–14"
+      },
+      "heading": {
+        "en": "Fan into Flame the Gift of God",
+        "mk": "Разгори го Божјиот дар"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Paul, an apostle of Jesus Christ through the will of God, according to the promise of the life which is in Christ Jesus,",
+          "mk": "Павле, апостол на Исус Христос по волјата Божја, според ветувањето на животот, животот во Христос Исус,"
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "to Timothy, my beloved child: Grace, mercy, and peace, from God the Father and Christ Jesus our Lord.",
+          "mk": "до Тимотеј, возљубеното чедо. Благодат, милост и мир од Бог Отецот и од Христос Исус, нашиот Господ!"
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "I thank God, whom I serve as my forefathers did, with a pure conscience. How unceasing is my memory of you in my petitions, night and day",
+          "mk": "Му благодарам на Бога, Кому уште од прародителите Му служам со чиста совест, додека постојано те споменувам во молитвите свои дење и ноќе;"
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "longing to see you, remembering your tears, that I may be filled with joy;",
+          "mk": "сеќавајќи се за твоите солзи, копнеам да те видам, за да се исполнам со радост,"
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "having been reminded of the sincere faith that is in you, which lived first in your grandmother Lois and your mother Eunice and, I am persuaded, in you also.",
+          "mk": "спомнувајќи си за нелицемерната вера кај тебе, која најпрвин се всели во твојата баба Лоида и во мајка ти Евника, а убеден сум дека ја има и во тебе."
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "For this cause, I remind you that you should stir up the gift of God which is in you through the laying on of my hands.",
+          "mk": "Поради тоа ти напомнувам да ја распалуваш Божјата дарба, која ја имаш во себе преку полагањето на моите раце."
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "For God didn’t give us a spirit of fear, but of power, love, and self-control.",
+          "mk": "Зашто Бог не ни даде дух на страв, туку дух на сила, љубов и разбраност."
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "Therefore don’t be ashamed of the testimony of our Lord, nor of me his prisoner; but endure hardship for the Good News according to the power of God,",
+          "mk": "И така, не срамувај се од сведочењето за нашиот Господ Исус Христос, ниту од мене, затвореникот за Него, туку стани соучесник во страдањата за Евангелието Христово по силата на Бога,"
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "who saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace, which was given to us in Christ Jesus before times eternal,",
+          "mk": "Кој нѐ спаси и нѐ повика кон свето звање, не поради нашите дела, туку по Својата добра волја и благодатта, што ни е дадена во Христос Исус пред вечни времиња,"
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "but has now been revealed by the appearing of our Savior, Christ Jesus, who abolished death, and brought life and immortality to light through the Good News.",
+          "mk": "а откриена сега со јавувањето на нашиот Спасител Исус Христос, Кој ја уништи смртта и го осветли животот и нераспадливоста преку Евангелието,"
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "en": "For this I was appointed as a preacher, an apostle, and a teacher of the Gentiles.",
+          "mk": "за кое сум поставен како проповедник, апостол и учител на незнабошците."
+        },
+        {
+          "c": 1,
+          "v": 12,
+          "en": "For this cause I also suffer these things. Yet I am not ashamed, for I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day.",
+          "mk": "Затоа и го трпам тоа; но не се срамувам, зашто знам во Кого сум поверувал и уверен сум дека Тој е моќен мојот залог да го запази за оној ден."
+        },
+        {
+          "c": 1,
+          "v": 13,
+          "en": "Hold the pattern of sound words which you have heard from me, in faith and love which is in Christ Jesus.",
+          "mk": "Имај ги, како пример, здравите зборови што си ги чул од мене, со вера и љубов во Христос Исус!"
+        },
+        {
+          "c": 1,
+          "v": 14,
+          "en": "That good thing which was committed to you, guard through the Holy Spirit who dwells in us.",
+          "mk": "Запази го добриот залог преку Светиот Дух, Кој живее во нас!"
+        }
+      ],
+      "commentary": {
+        "en": "**Faith passed down through a grandmother and mother.** Paul writes his final letter from a cold Roman prison, knowing his execution is close. He thinks with deep affection of Timothy’s tears when they parted, and celebrates the quiet domestic root of Timothy’s faith: “the genuine faith that is in you, which dwelt first in your grandmother Lois and your mother Eunice, and I am persuaded is in you also.” Before Timothy ever met Paul, his faith was nurtured around a family table by a faithful baba and mother. Never underestimate the quiet power of a godly family.\n\n**Not a spirit of fear.** Timothy was naturally shy and probably terrified now that Paul was in chains and Nero’s persecution was raging. Paul reaches out to steady his heart: “stir up the gift of God which is in you through the laying on of my hands. For God has not given us a spirit of fear, but of power and of love and of a sound mind.” Like embers in a fireplace that need poking and fresh air to blaze up again, the grace we receive at Chrismation or ordination must be actively fanned into flame. Fear and timidity do not come from the Holy Spirit; the Spirit gives courage, love, and a steady, clear mind.\n\n**Christ abolished death.** Paul urges Timothy not to be ashamed of the Gospel or of Paul’s prison chains. Why can we suffer without shame? Because of what Christ has already done: our Saviour Jesus Christ “has abolished death and brought life and immortality to light through the gospel.” Even chained in a Roman cell, Paul is unshakeable: “for I know whom I have believed and am persuaded that He is able to keep what I have committed to Him until that Day.” Notice Paul does not say “I know what I believe” — he says “I know **whom** I have believed.” Faith is trust in a living Person.\n\n**Guarding the sound pattern.** “Hold fast the pattern of sound words which you have heard from me, in faith and love which are in Christ Jesus. That good thing which was committed to you, keep by the Holy Spirit who dwells in us.” The apostolic faith is not a vague vibe; it has a clear pattern (later summarised in the Nicene Creed), guarded by the Holy Spirit living in the Church.\n\n**The Fathers on stirring up grace.** In his first and second Homilies on Second Timothy, St John Chrysostom explains that God’s grace never forces us against our will: like a fire, it blazes brightly when we feed it with prayer, courage, and obedience, and grows dim when we grow lazy or afraid. Blessed Theophylact of Ohrid adds that Paul names Lois and Eunice to honour the hidden apostleship of Christian mothers and grandmothers.\n\n**A dying father's final testament from a Roman dungeon.** Second Timothy is the last letter St Paul ever wrote—penned around AD 66–67 from a cold, damp Roman prison as he awaited execution under Nero. Yet notice how the letter opens: not with self-pity, but with \"the promise of the life that is in Christ Jesus\" and tender tears of affection for \"Timothy, my beloved child\"! Paul remembers Timothy's tears when they last parted and longs to see him again, recalling with deep warmth the sincere faith that dwelt first in Timothy's **grandmother Lois** and **mother Eunice**! St John Chrysostom pauses to celebrate these two holy women: before Timothy ever met the Apostle Paul, a devout grandmother and mother planted the Scriptures and the fear of God in his young heart—reminding every parent and grandparent that quiet faith lived at home shapes generations for Christ!\n\n**Fanning the gift of God into living flame.** Sensing that Timothy feels intimidated and weary amid rising persecution and desertions, Paul urges him: \"**Fan into flame the gift of God, which is in you through the laying on of my hands!**\" Notice the vivid fireplace image (*anazopyrein*): grace given in Baptism, Chrismation, and Holy Orders never dies out on its own, yet if we neglect prayer and courage it can get buried under cold ashes; through repentance, zeal, and humble boldness, we stir the embers until the fire roars again! And why need Timothy never cower? \"**For God gave us a spirit not of fear [cowardice], but of power and love and self-control!**\" St Basil the Great loves that triple harmony: *power* (courage under pressure), balanced by *love* (never harsh arrogance), and steadied by *self-control* (a calm, sober mind).\n\n**Christ abolished death and brought immortality to light.** Paul invites Timothy: \"Do not be ashamed of the testimony about our Lord, nor of me His prisoner, but share in suffering for the gospel by the power of God.\" Why is the Gospel worth suffering for? Because God saved us and called us to a holy calling—not because of our own merits, but by His own grace given in Christ before the ages began, and now unveiled through the appearing of our Saviour Christ Jesus, \"**who abolished death and brought life and immortality to light through the gospel!**\" St Athanasius the Great rejoices in that thunderous verb—*abolished* (*katargesantos*): Christ stripped death of its sting and turned it into a doorway to eternal life!\n\n**Knowing *Whom* we have believed—and guarding the sound pattern.** Sitting in chains, Paul declares with serene confidence: \"I am not ashamed, for **I know whom I have believed**, and I am convinced that He is able to guard until that Day what has been entrusted to me.\" Notice he does not say \"I know *what* theory I memorized,\" but \"I know *Whom* I have trusted\"—a living Person! Therefore, Timothy must follow \"the pattern of the sound words\" he heard from Paul in faith and love, and \"by the Holy Spirit who dwells within us, guard the good deposit entrusted to you.\" Even in the darkest cell, the Holy Spirit guards both the Church's Faith and every believer's soul.\n\n**Walking in power, love, and a sound mind.** St John Chrysostom reminds us that cowardice never comes from the Holy Spirit. Whenever fear or weariness tempts us to hide our faith, remembering Lois and Eunice's quiet devotion and Christ's victory over death stirs the embers of grace back into a steady, joyful flame.\n\n**Living it.** Remember the people who handed the Orthodox faith to you — perhaps a grandmother who took you to St Nicholas, taught you to cross yourself, and prayed over you when you were small. Thank God for them today, and take personal ownership of that fire so it burns brightly in your own generation.\n\n**Everyday example.** It can feel intimidating at 18 to admit openly at uni or work that you are a practising Orthodox Christian — that you fast, go to Liturgy, and believe in Christ’s resurrection. When that shrinking fear creeps in, repeat verse 7 to yourself: God has not given you a spirit of cowardice, but of power, love, and a sound mind. You do not need to be loud or pushy; just be quietly unashamed of who Christ is to you.",
+        "mk": "**Вера пренесена од баба и мајка.** Павле го пишува своето последно послание од студениот римски затвор, знаејќи дека маченичката смрт е близу. Со длабока љубов се сеќава на Тимотеевите солзи при разделбата и го слави тивкиот семеен корен на неговата вера: нелицемерната вера што најпрво живеела во неговата баба Лоида и во неговата мајка Евникија. Пред Тимотеј воопшто да го сретне Павле, верата му била негувана дома од верна баба и мајка. Никогаш не ја потценувај тивката сила на побожното семејство.\n\n**Не дух на страв.** Тимотеј по природа бил повлечен, а сега веројатно и исплашен додека Павле е во окови под Нероновото прогонство. Павле го храбри: разгорувај го Божјиот дар што е во тебе преку полагањето на моите раце, зашто Бог не ни даде дух на страв, туку на сила, љубов и целомудрие (трезвен ум). Како жар во огниште што треба да се раздува за повторно да пламне, така и благодатта што ја примаме на Миропомазанието или ракополагањето треба секој ден да ја разгоруваме.\n\n**Христос ја уништи смртта.** Павле го поттикнува Тимотеј да не се срами од сведоштвото за Господа ниту од неговите окови. Зошто? Зашто нашиот Спасител Исус Христос ја уништи смртта и ги осветли животот и нераспадливоста преку Евангелието. Дури и врзан во ќелија, Павле е непоколеблив: знам во Кого поверував и уверен сум дека Тој може да го зачува мојот залог за оној Ден. Верата не е само список на идеи, туку доверба во жива Личност.\n\n**Чување на здравото предание.** Држи се за образецот на здравите зборови што ги чу од мене, во вера и љубов во Христос Исус, и чувај го добриот залог преку Светиот Дух Кој живее во нас. Апостолската вера има јасен образец, подоцна собран во Символот на верата, чуван од Светиот Дух во Црквата.\n\n**Светите Отци за разгорувањето на благодатта.** Во првата и втората Беседа на Второто послание до Тимотеј, Св. Јован Златоуст објаснува дека Божјата благодат никогаш не нè присилува: како оган, таа гори силно кога ја храниме со молитва, храброст и послушание, а згаснува кога стануваме мрзеливи или плашливи. Блажениот Теофилакт Охридски додава дека Павле ги именува Лоида и Евникија за да го прослави скриеното апостолство на христијанските мајки и баби.\n\n**Последниот завет на духовниот отец од римската темница.** Второто послание до Тимотеј е последното писмо што Свети Павле го напишал, од ладен римски затвор додека ја чекал смртната пресуда под Нерон. Сепак, тој започнува не со самосожалување, туку со „ветувањето на животот во Христа Исуса“ и нежни зборови до „Тимотеј, моето возљубено чедо“! Павле се сеќава на солзите при нивната разделба и со благодарност ја спомнува нелицемерната вера што најпрво живеела во **баба му Лоида** и **мајка му Евникија**. Свети Јован Златоуст ги слави овие две свети жени: тивката вера што родителите и бабите ја садат дома обликува цели генерации за Христа!\n\n**Разгорување на Божјиот дар во жив пламен.** Чувствувајќи дека Тимотеј е заморен и загрижен пред прогонствата, Павле го храбри: „**Разгорувај го Божјиот дар што е во тебе преку полагањето на моите раце!**“ Благодатта примена во Светите Тајни е како жар во огниште — ако ја занемариме, се покрива со пепел, но преку молитва, покајание и ревност повторно се разгорува во силен оган! А зошто да не се плашиме? „**Зашто Бог не ни даде дух на страшливост, туку дух на сила, љубов и целомудреност!**“ Свети Василиј Велики ја истакнува оваа тројна хармонија: *сила* за храброст, *љубов* за топлина и *целомудреност* за трезвен ум.\n\n**Христос ја уништи смртта и го осветли бесмртниот живот.** Павле го повикува Тимотеј да не се срами од сведоштвото за Господа ниту од неговите окови, туку да страда за Евангелието со Божја сила — зашто нашиот Спасител Исус Христос „**ја уништи смртта и ги осветли животот и нераспадливоста преку Евангелието!**“ Свети Атанасиј Велики се радува на овие зборови: Христос ѝ ја одзеде силата на смртта и ја претвори во врата кон вечноста!\n\n**Познавање на *Оној* во Кого сме поверувале — и чување на светиот залог.** Седејќи во окови, Павле спокојно исповеда: „Не се срамам, зашто **знам во Кого сум поверувал**, и уверен сум дека Он може да го сочува мојот залог за оној Ден.“ Забележете дека верата не е само теорија, туку доверба во жива Личност! Затоа Тимотеј треба да го држи образецот на здравите зборови во вера и љубов и „добриот залог да го чува преку Светиот Дух Кој живее во нас“.\n\n**Светлина што ниту една темница не може да ја изгасне.** Свети Теофилакт Охридски потсетува дека ова поглавје нè учи на непоколеблива храброст: кога го разгоруваме дарот на благодатта во молитва и ја чуваме чистата вера на Црквата, стравот исчезнува и срцето дише со воскресенската победа на Христа. Кога остануваме верни на примерот на светите мајки и баби и на здравите зборови на апостолите, Светиот Дух нè исполнува со тивка сила, топла љубов и трезвен ум во секое време од нашиот живот. Така благодатта на Светиот Дух ни дава мирна сигурност дека оној залог што ни е доверен ќе биде сочуван неповреден до славниот Ден Господов.\n\n**Како да се живее.** Сети се на луѓето што ти ја предадоа православната вера — можеби баба или мајка што те водела в црква, те учела да се прекрстуваш и се молела за тебе. Заблагодари Му на Бога за нив денес и преземи лична одговорност тој оган да гори силно во твоето поколение.\n\n**Пример од секојдневието.** На осумнаесет години знае да биде незгодно отворено да кажеш на факултет или на работа дека си православен христијанин што пости, оди на Литургија и верува во Христовото Воскресение. Кога ќе те фати таков страв, повтори си го 7-миот стих: Бог не ти дал дух на кукавичлук, туку на сила, љубов и трезвен ум. Не мораш да бидеш нападен — само биди тивко и мирно непосрамен од Христос."
+      },
+      "think": {
+        "en": "Who in your family or parish helped pass the flame of faith to you, and what is one way you can “stir up the gift of God” in your own life this week?",
+        "mk": "Кој во твоето семејство или парохија ти го пренесе пламенот на верата, и на кој еден начин можеш оваа недела да го „разгориш Божјиот дар“ во својот живот?"
+      }
+    },
+    {
+      "id": "2TI-1-15",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 15
+      },
+      "end": {
+        "c": 1,
+        "v": 18
+      },
+      "reference": {
+        "en": "2 Timothy 1:15–18",
+        "mk": "2 Тимотеј 1,15–18"
+      },
+      "heading": {
+        "en": "Loyal Friendship and Prayer for Onesiphorus",
+        "mk": "Верно пријателство и молитва за Онисифор"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 15,
+          "en": "This you know, that all who are in Asia turned away from me, of whom are Phygelus and Hermogenes.",
+          "mk": "Го знаеш тоа дека мене ме напуштија сите во Азија, меѓу кои и Фигел и Ермоген."
+        },
+        {
+          "c": 1,
+          "v": 16,
+          "en": "May the Lord grant mercy to the house of Onesiphorus, for he often refreshed me, and was not ashamed of my chain,",
+          "mk": "Господ нека му даде милост на домот на Онисифор, зашто многупати ме успокои и не се посрами од моите окови."
+        },
+        {
+          "c": 1,
+          "v": 17,
+          "en": "but when he was in Rome, he sought me diligently and found me",
+          "mk": "А, кога дојде во Рим, грижливо ме побара и ме најде."
+        },
+        {
+          "c": 1,
+          "v": 18,
+          "en": "(the Lord grant to him to find the Lord’s mercy in that day); and in how many things he served at Ephesus, you know very well.",
+          "mk": "Господ нека му даде да најде милост во Него во оној ден! А колку служеше тој во Ефес, ти тоа најдобро го знаеш."
+        }
+      ],
+      "commentary": {
+        "en": "**Abandoned by fair-weather friends.** Paul writes with raw honesty: “all those in Asia have turned away from me, among whom are Phygellus and Hermogenes.” When Paul was free and celebrated, plenty of people wanted to be around him. Once he was arrested in Rome as an enemy of the state, fear made almost everyone from his province vanish. Even an apostle experienced the sting of loneliness and betrayal.\n\n**The loyalty of Onesiphorus — and prayer for the departed.** Against that dark backdrop shines one unforgettable friend: Onesiphorus. “The Lord grant mercy to the household of Onesiphorus, for he often refreshed me, and was not ashamed of my chain; but when he arrived in Rome, he sought me out very zealously and found me.” Finding a prisoner in sprawling imperial Rome took real effort and real personal risk — visiting Paul could get you arrested too. Yet Onesiphorus hunted down Paul’s dungeon and brought him comfort. Now look closely at verse 18: “The Lord grant to him that he may find mercy from the Lord in that Day.” Notice how Paul greets “the household of Onesiphorus” (both here and in 4:19) rather than Onesiphorus himself, and prays that **he** may find mercy on the Day of Judgment! From the earliest centuries, the Orthodox Church has recognised that Onesiphorus had almost certainly already died by the time Paul wrote this — making verse 18 a precious New Testament witness to praying for the departed!\n\n**The Fathers on praying for the dead and true friendship.** In his third Homily on Second Timothy, St John Chrysostom praises Onesiphorus as the model of genuine friendship: anyone can smile at you when you are succeeding, but a true friend walks straight into the prison to stand beside you. And Orthodox theologians from St John of Damascus to St Justin Popović point to Paul’s prayer for Onesiphorus alongside 2 Maccabees 12:44–45 as biblical grounding for our Panikhida (memorial) prayers: death does not break the bond of love in Christ, so we keep asking the Lord to grant mercy to our departed loved ones.\n\n**The sting of fair-weather friends.** Right at the end of chapter one, Paul opens a raw wound: \"You are aware that all who are in Asia turned away from me, among whom are Phygelus and Hermogenes.\" In Rome, when Nero's crackdown turned deadly, acquaintances from the province of Asia (around Ephesus) who might have spoken up for Paul or visited him in prison suddenly vanished to protect their own skins! St John Chrysostom pauses to comfort anyone who has ever felt betrayed or dropped by friends when life got hard: even the great Apostle Paul experienced the lonely ache of abandonment, just as Jesus did in Gethsemane!\n\n**Onesiphorus: fearless loyalty that hunted down a prisoner.** Against that dark backdrop shines one of the brightest jewels of Christian friendship in the entire Bible: \"**May the Lord grant mercy to the household of Onesiphorus, for he often refreshed me and was not ashamed of my chains, but when he arrived in Rome he searched for me earnestly and found me!**\" Picture how risky that was in Nero's Rome: walking from prison to prison asking guards for a condemned Christian leader could easily get you arrested yourself! Yet Onesiphorus refused to be embarrassed by Paul's chains; he tracked Paul down, refreshed his spirit again and again, and had already served the church in Ephesus with the exact same generous heart!\n\n**A crystal-clear biblical witness to praying for the departed.** Look closely at how Paul speaks about Onesiphorus! He blesses \"the *household* of Onesiphorus\" (both here and in the closing greetings of chapter four), speaks of Onesiphorus himself exclusively in the past tense, and prays a deeply tender prayer specifically for *him* on the Last Day: \"**May the Lord grant him to find mercy from the Lord on that Day!**\" St John Chrysostom, St John of Damascus, and the whole Orthodox Tradition recognize right here one of the clearest New Testament witnesses to **praying for our departed loved ones**! Onesiphorus had almost certainly already reposed in the Lord by the time Paul wrote these lines—and Paul does not shrug and say \"well, nothing left to do now!\" Out of undying love in the Body of Christ, he lifts up a heartfelt prayer that Christ will grant His faithful friend mercy on the Day of Judgment!\n\n**Love stronger than distance or death.** In the Orthodox Church, every Memorial Service (*Panikhida*), every Saturday of Souls (*Zadushnica*), and every Liturgy where we commemorate the departed echoes Paul's exact prayer for Onesiphorus: because God is \"not the God of the dead, but of the living,\" our love and prayers for faithful friends never stop at the grave.\n\n**Living it.** When you light a candle for the departed at church or write names on a commemoration slip (pomenik) for the Proskomedia before Liturgy, you are doing the exact same thing St Paul did for his dear friend Onesiphorus: asking the Lord to grant them mercy in His Kingdom.\n\n**Everyday example.** Think of a friend going through a rough patch — grief, mental health struggles, failing an exam, or family trouble — when everyone else quietly drifts away because it feels awkward. Be an Onesiphorus. Send the message, show up in person, sit with them, and do not be ashamed of someone just because life has put them in a hard place.",
+        "mk": "**Напуштен од лажните пријатели.** Павле пишува со болна искреност дека сите од Азија се одвратиле од него, меѓу кои Фигел и Ермоген. Кога Павле бил слободен и почитуван, многумина сакале да бидат покрај него. Но штом бил уапсен во Рим како државен непријател, стравот ги натерал речиси сите да исчезнат. Дури и апостолот ја искусил болката на осаменоста и предавството.\n\n**Верноста на Онисифор — и молитвата за упокоените.** Наспроти таа темнина свети еден незаборавен пријател: Онисифор. Кога стигнал во Рим, не се засрамил од Павловите окови, туку грижливо го барал низ големиот град сè додека не го нашол во затворот, ризикувајќи сопствено апсење за да го утеши. А сега погледни внимателно во 18-тиот стих: Господ да му даде да најде милост кај Господа во оној Ден! Забележи дека Павле го поздравува „домот на Онисифор“ (и тука и во 4,19), а не лично Онисифор, и се моли тој да најде милост на Судниот Ден. Од најраните векови Православната Црква го препознава овој стих како драгоцено новозаветно сведоштво дека Онисифор веќе бил упокоен, а Павле се моли за него!\n\n**Светите Отци за молитвата за упокоените и вистинското пријателство.** Во третата Беседа на Второто послание до Тимотеј, Св. Јован Златоуст го фали Онисифор како образец на вистинско пријателство: секој може да ти се смешка кога успеваш, но вистинскиот пријател влегува право во затворот да застане покрај тебе. Православните богослови од Св. Јован Дамаскин до Св. Јустин Поповиќ укажуваат на Павловата молитва за Онисифор како библиска поткрепа за нашите парастоси и помени: смртта не ја раскинува љубовта во Христос.\n\n**Болката од пријателите што исчезнуваат во неволја.** На крајот од првото поглавје Павле искрено споделува една длабока рана: „Знаеш дека сите од Азија се одвратија од мене, меѓу кои се Фигел и Ермоген.“ Кога прогонствата во Рим станале опасни по живот, некои познаници од Азија се повлекле од страв за себе! Свети Јован Златоуст ги теши сите што некогаш почувствувале осаменост и напуштеност: дури и големиот апостол Павле ја вкусил таа болка, исто како и самиот Господ во Гетсиманија.\n\n**Онисифор: бестрашна верност што го бара затвореникот.** Наспроти таа темнина блеска еден од најубавите примери на христијанско пријателство во Библијата: „**Господ нека му даде милост на домот на Онисифор, зашто многупати ме освежи и не се посрами од моите окови, туку кога дојде во Рим, со голема грижа ме бараше и ме најде!**“ Замислете колку храброст било потребно во Рим под Нерон да одиш од затвор до затвор барајќи осуден христијански водач! Онисифор не се уплашил, туку го пронашол Павле и му донел утеха, исто како што претходно ревносно служел и во Ефес!\n\n**Јасно библиско сведоштво за молитвата за упокоените.** Забележете како Павле зборува за Онисифор: тој го благословува неговиот *дом*, за самиот Онисифор зборува во минато време, и вознесува топла молитва за него на Страшниот суд: „**Господ нека му даде да најде милост кај Господа во оној Ден!**“ Свети Јован Златоуст, Свети Јован Дамаскин и целото Православно Предание токму овде гледаат едно од најјасните новозаветни сведоштва за **молитвата за нашите упокоени ближни**! Онисифор најверојатно веќе бил упокоен, но љубовта во Телото Христово не престанува на гробот — Павле се моли Христа да го помилува Својот верен пријател!\n\n**Љубов посилна од далечината и смртта.** На секој парастос, на секоја Задушница и на секоја Света Литургија каде што ги спомнуваме упокоените, Православната Црква ја повторува истата Павлова молитва за Онисифор — сведочејќи дека верното пријателство и живата молитва нè обединуваат во Христа засекогаш. Свети Василиј Велики додава дека вистинскиот пријател во Христа се препознава токму во тешките часови, а нашата верна молитва за живите и за упокоените е најубавиот знак дека љубовта во Црквата никогаш не умира.\n\n**Како да се живее.** Кога палиш свеќа за упокоените в црква или даваш имиња за помен на Проскомидијата пред Литургија, го правиш токму она што го направил Св. Павле за својот сакан пријател Онисифор: Го молиш Господа да им дарува милост во Своето Царство.\n\n**Пример од секојдневието.** Помисли на пријател што минува низ тежок период — загуба, анксиозност, паднат испит или семеен проблем — кога другите тивко се повлекуваат зашто им е непријатно. Биди како Онисифор: прати порака, појави се лично, седи со него и не срами се од некого само затоа што минува низ тешкотија."
+      },
+      "think": {
+        "en": "Who in your life right now is going through a hard season and needs an “Onesiphorus” — a loyal friend who refuses to disappear?",
+        "mk": "Кој во твојот живот во моментов минува низ тежок период и му треба еден „Онисифор“ — верен пријател што нема да исчезне?"
+      }
+    },
+    {
+      "id": "2TI-2-1",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 1
+      },
+      "end": {
+        "c": 2,
+        "v": 13
+      },
+      "reference": {
+        "en": "2 Timothy 2:1–13",
+        "mk": "2 Тимотеј 2,1–13"
+      },
+      "heading": {
+        "en": "A Good Soldier of Jesus Christ",
+        "mk": "Добар војник на Исус Христос"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "en": "You therefore, my child, be strengthened in the grace that is in Christ Jesus.",
+          "mk": "Чедо мое, зајакнувај во благодатта што ти е дадена од Христос Исус,"
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "en": "The things which you have heard from me among many witnesses, commit the same things to faithful men who will be able to teach others also.",
+          "mk": "и сѐ што си чул од мене пред многу сведоци, предај го на верни луѓе кои се способни и други да научат."
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "en": "You therefore must endure hardship as a good soldier of Christ Jesus.",
+          "mk": "Па така, поднесувај ги страдањата како добар војник на Исус Христос."
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "en": "No soldier on duty entangles himself in the affairs of life, that he may please him who enrolled him as a soldier.",
+          "mk": "Зашто никој кој служи како војник не се вплетува во работите на секојдневниот живот, за да му угоди на својот војсководач."
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "en": "Also, if anyone competes in athletics, he isn’t crowned unless he has competed by the rules.",
+          "mk": "А, ако пак, некој се натпреварува, нема да добие венец доколку не се борел според правилата."
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "en": "The farmer who labors must be the first to get a share of the crops.",
+          "mk": "Земјоделецот што се труди прв треба да вкуси од плодот."
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "en": "Consider what I say, and may the Lord give you understanding in all things.",
+          "mk": "Размисли што ти зборувам и Господ ќе ти даде да разбереш сѐ!"
+        },
+        {
+          "c": 2,
+          "v": 8,
+          "en": "Remember Jesus Christ, risen from the dead, of the offspring of David, according to my Good News,",
+          "mk": "Спомнувај си Го Господ Исус Христос од Давидовото семе, Кој воскресна од мртвите, според моето Евангелие,"
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "en": "in which I suffer hardship to the point of chains as a criminal. But God’s word isn’t chained.",
+          "mk": "поради кое страдам дури до окови, како злосторник. Но словото Божјо не може да се стави во окови."
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "en": "Therefore I endure all things for the chosen ones’ sake, that they also may obtain the salvation which is in Christ Jesus with eternal glory.",
+          "mk": "Затоа сѐ трпам заради избраните, за да добијат и тие спасение во Христос Исус со вечна слава."
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "en": "This saying is trustworthy: “For if we died with him, we will also live with him.",
+          "mk": "Верни се зборовите: Ако со Него сме умреле, со Него и ќе живееме."
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "en": "If we endure, we will also reign with him. If we deny him, he also will deny us.",
+          "mk": "Ако истраеме, со Него и ќе царуваме. А ако се одречеме од Него, и Тој ќе се одрече од нас."
+        },
+        {
+          "c": 2,
+          "v": 13,
+          "en": "If we are faithless, he remains faithful; for he can’t deny himself.”",
+          "mk": "Ако не сме верни, Тој останува верен, бидејќи Сам Себе не може да се одрече."
+        }
+      ],
+      "commentary": {
+        "en": "**Passing the torch.** Paul opens chapter 2 with the exact blueprint of Apostolic Succession in the Orthodox Church: “And the things that you have heard from me among many witnesses, commit these to faithful men who will be able to teach others also.” Count the four generations in that single sentence: Paul → Timothy → faithful men → others also! That unbroken chain of bishops, priests, and faithful teachers has carried the Gospel from Jerusalem to St Nicholas in Bankstown without a single break.\n\n**Three pictures of Christian endurance.** Following Christ is never effortless, so Paul paints three vivid portraits of steady commitment. First, the **soldier**: “endure hardship as a good soldier of Jesus Christ”, refusing to get tangled up in distractions that pull him off mission. Second, the **athlete**: “if anyone competes in athletics, he is not crowned unless he competes according to the rules” — you cannot cut corners and expect the crown. Third, the **hardworking farmer**: patient, up early, doing unglamorous daily labour long before harvest arrives. Soldier, athlete, farmer: all three require discipline, focus, and patience.\n\n**The Word of God is not chained.** What keeps Paul going in a Roman dungeon? One anchoring memory: “Remember that Jesus Christ, of the seed of David, was raised from the dead according to my gospel.” Rome can put chains on Paul’s wrists, “but the word of God is not chained.” You can lock up a messenger, yet you can never lock up the risen Christ.\n\n**An early Christian baptismal hymn.** Paul quotes a four-line saying almost certainly sung by early martyrs and newly baptised Christians: “For if we died with Him, We shall also live with Him. If we endure, We shall also reign with Him. If we deny Him, He also will deny us. If we are faithless, He remains faithful; He cannot deny Himself.” Even when human beings wobble and fail, God’s own character never flickers — He remains faithful to who He is: loving, truthful, and just.\n\n**The Fathers on spiritual endurance.** In his fourth Homily on Second Timothy, St John Chrysostom says that no athlete expects to win a wrestling match lying on a soft couch; spiritual growth always involves real sweat and self-denial, yet Christ Himself strengthens us (“be strong in the grace that is in Christ Jesus”) so we never fight on our own battery power. Blessed Theophylact of Ohrid notes that “remembering Jesus Christ risen from the dead” is the ultimate cure for discouragement.\n\n**Passing the apostolic torch across four generations.** Chapter two opens with the living chain of **Apostolic Succession and Holy Tradition** in one crystal-clear sentence: \"You then, my child, be strengthened by the grace that is in Christ Jesus, and **what you have heard from me in the presence of many witnesses entrust to faithful men, who will be able to teach others also.**\" Count the four generations right there: (1) St Paul, (2) St Timothy, (3) faithful teachers, and (4) the next generation they teach! St John Chrysostom notes that the Orthodox Faith was never meant to be reinvented by every generation from scratch; it is a living torch passed carefully hand to hand in the grace of Christ.\n\n**Three vivid portraits of endurance: soldier, athlete, farmer.** To prepare Timothy for hardship, Paul paints three unforgettable everyday pictures! First, **a good soldier of Christ Jesus**: he shares in suffering and does not get entangled in distracting civilian side-hustles, because his single aim is to please the Commander who enlisted him! Second, **an athlete**: no runner wins the laurel crown unless he competes \"according to the rules\" (*nomimos*—staying on the track of Orthodox faith and moral integrity rather than taking selfish shortcuts!). Third, **a hardworking farmer**: he ploughs in cold weather and waits patiently through dry months, and is rightly the first to share in the harvest! St Theophylact of Ochrid loves how all three images balance each other: the soldier brings courage and focus, the athlete brings discipline and obedience to the rules, and the farmer brings quiet, patient perseverance!\n\n**\"Remember Jesus Christ... the Word of God is not bound!\"** Where does a tired believer find strength for that kind of endurance? \"Remember Jesus Christ, risen from the dead, the offspring of David, as preached in my gospel, for which I am suffering, bound with chains as a criminal. **But the word of God is not bound!**\" St John Chrysostom rejoices in that defiant shout from a prison cell: Rome could lock iron shackles onto Paul's wrists, yet no empire on earth can ever put handcuffs on the Gospel! Therefore Paul gladly endures everything \"for the sake of the elect, that they also may obtain the salvation that is in Christ Jesus with eternal glory.\"\n\n**An ancient baptismal hymn of faithfulness.** Paul closes this section by quoting a rhythmic early Christian hymn (\"The saying is trustworthy\"):\nIf we have died with Him, we will also live with Him;\nif we endure, we will also reign with Him;\nif we deny Him, He also will deny us;\nif we are faithless, He remains faithful—for He cannot deny Himself!\n\nSt Cyril of Alexandria notes both the sobering warning and the boundless hope of those four lines: Christ never forces anyone who permanently rejects Him, yet His own faithfulness never wavers—He stands forever ready to welcome back every repentant heart and crown every believer who endures with Him!\n\n**Living it.** In Orthodox spirituality, the Christian life is called podvig (spiritual struggle or ascetic effort) — not earning God’s love, because grace is free, but cooperating with His grace like an athlete training for a crown. Fasting, prayer, and keeping your temper are how we compete “according to the rules”.\n\n**Everyday example.** Maybe you have tried to build a prayer habit or break a stubborn sin, slipped up twice, and felt like giving up. Think of Paul’s farmer: a farmer does not abandon the whole field because of one rainy week. Get back up, go to confession, remember that Christ is risen, and keep sowing faithfully.",
+        "mk": "**Предавање на факелот.** Павле го отвора второто поглавје со јасниот нацрт на апостолското преемство во Православната Црква: она што си го чул од мене пред многу сведоци, предај го на верни луѓе, способни да поучуваат и други. Изброј ги четирите поколенија во една реченица: Павле → Тимотеј → верни луѓе → други! Тој непрекинат синџир го донесе Евангелието од Ерусалим сè до денес.\n\n**Три слики на христијанската истрајност.** Следењето на Христос никогаш не е без напор, па Павле дава три живи слики. Прво, **војникот**, кој поднесува тешкотии и не се заплеткува во светски расеаности што го оддалечуваат од целта. Второ, **спортистот**, кој не добива венец ако не се натпреварува според правилата — нема скратени патишта. Трето, **трудољубивиот земјоделец**, трпелив, кој секој ден вредно работи долго пред жетвата. Војник, спортист, земјоделец: сите тројца бараат дисциплина, фокус и трпение.\n\n**Словото Божјо не е во окови.** Што го држи Павле исправен во римската зандана? Едно непоколебливо сеќавање: помни Го Исус Христос, од семето Давидово, Кој воскресна од мртвите. Рим може да му стави синџири на Павле, но словото Божјо не е врзано. Можеш да го затвориш гласникот, но никогаш не можеш да Го затвориш воскреснатиот Христос.\n\n**Ранохристијанска химна.** Павле цитира четири кратки реда што ги пееле првите христијани: ако умревме со Него, со Него и ќе живееме; ако трпиме, со Него и ќе царуваме; ако се одречеме од Него, и Тој ќе се одрече од нас; ако сме неверни, Тој останува верен, зашто не може да се одрече од Себеси. Дури и кога луѓето се колебаат, Божјиот карактер никогаш не се менува.\n\n**Светите Отци за духовниот подвиг.** Во четвртата Беседа на Второто послание до Тимотеј, Св. Јован Златоуст вели дека ниеден спортист не очекува да победи лежејќи на мек кревет; духовниот раст секогаш бара вистински труд, но самиот Христос нè зајакнува во Својата благодат. Блажениот Теофилакт Охридски забележува дека сеќавањето на воскреснатиот Христос е најсилниот лек против малодушноста.\n\n**Предавање на апостолскиот факел низ четири генерации.** Второто поглавје започнува со живиот синџир на **Апостолското преемство и Светото Предание** во една јасна реченица: „Затоа ти, чедо мое, јакни се во благодатта што е во Христа Исуса, и **она што го чу од мене пред многу сведоци, предај им го на верни луѓе, кои ќе бидат способни да ги поучат и другите.**“ Пребројте ги четирите генерации: (1) Свети Павле, (2) Свети Тимотеј, (3) верните учители и (4) новата генерација што тие ја поучуваат! Свети Јован Златоуст забележува дека верата не се измислува одново, туку се предава од рака на рака во благодатта Христова.\n\n**Три живи слики на истрајност: војник, борец и земјоделец.** За да го зајакне Тимотеј во тешкотиите, Павле црта три незаборавни слики! Прво, **добар војник Христов**: поднесува страдања и не се заплеткува во туѓи грижи за да Му угоди на Војсководецот! Второ, **спортист на натпревар**: не добива венец ако не се бори „според правилата“ — останувајќи на вистинскиот пат на верата и чесноста без скратени патишта! Трето, **трудољубив земјоделец**: трпеливо ора и чека, и прв ги вкусува плодовите на жетвата! Свети Теофилакт Охридски ја истакнува хармонијата: војникот носи храброст, спортистот дисциплина, а земјоделецот тивко трпение!\n\n**„Помни Го Исуса Христа... Божјото слово не е оковано!“** Од каде доаѓа силата за ова трпение? „Помни Го Исуса Христа, воскреснатиот од мртвите, од семето Давидово, според моето Евангелие, за кое страдам дури до окови како злосторник; **но Божјото слово не е оковано!**“ Златоуст се восхитува на овој победнички крик од темницата: Рим можел да ги врзе рацете на Павле, но ниедна земна сила не може да го окова Евангелието! Затоа Павле трпи сè заради спасението на верниците.\n\n**Древна крштелна химна на верноста.** Павле го затвора овој дел со рана христијанска химна: „Ако умревме со Него, со Него и ќе живееме; ако трпиме, со Него и ќе царуваме; ако се одречеме од Него, и Он ќе се одрече од нас; ако сме неверни, Он останува верен, зашто не може да се одрече од Себе!“\n\n**Вечната верност на воскреснатиот Господ.** Свети Кирил Александриски потсетува дека овие стихови носат и трезвено предупредување и бескрајна надеж: Христовата верност никогаш не се менува, и секој што истрајува во љубовта кон Него ќе царува со Него во вечна слава. Кога како добар војник, дисциплиниран борец и трпелив земјоделец остануваме верни на апостолското предание, Божјото слово продолжува слободно да ги освојува срцата и да носи изобилен духовен плод низ сите генерации.\n\n**Како да се живее.** Во православното предание христијанскиот живот се нарекува подвиг — не за да ја „купиме“ Божјата љубов, туку за да соработуваме со Неговата благодат како спортист што тренира за венец. Постот, молитвата и воздржанието се начинот на кој се натпреваруваме според правилата.\n\n**Пример од секојдневието.** Можеби си се обидел да изградиш навика за молитва или да прекинеш некој тврдоглав грев, си паднал двапати и си посакал да се откажеш. Сети се на земјоделецот од примерот на Павле: земјоделецот не ја напушта нивата поради една дождлива недела. Стани повторно, оди на исповед, сети се дека Христос воскресна и продолжи да сееш верно."
+      },
+      "think": {
+        "en": "Which of Paul’s three images — the focused soldier, the disciplined athlete, or the patient farmer — speaks most to what you need in your spiritual life right now?",
+        "mk": "Која од трите Павлови слики — сосредоточениот војник, дисциплинираниот спортист или трпеливиот земјоделец — најмногу одговара на она што ти треба во духовниот живот сега?"
+      }
+    },
+    {
+      "id": "2TI-2-14",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 14
+      },
+      "end": {
+        "c": 2,
+        "v": 26
+      },
+      "reference": {
+        "en": "2 Timothy 2:14–26",
+        "mk": "2 Тимотеј 2,14–26"
+      },
+      "heading": {
+        "en": "An Approved Worker and Gentle Servant",
+        "mk": "Достоен работник и кроток слуга Господов"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 14,
+          "en": "Remind them of these things, charging them in the sight of the Lord that they don’t argue about words to no profit, to the subverting of those who hear.",
+          "mk": "Ова напомнувај го заколнувајќи се пред Господ за да не се препираат, зашто препирките ништо не помагаат, а само им штетат на оние што слушаат."
+        },
+        {
+          "c": 2,
+          "v": 15,
+          "en": "Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.",
+          "mk": "Погрижи се пред Бога да се докажеш како работник кој нема од што да се срами кога верно го проповеда словото на вистината."
+        },
+        {
+          "c": 2,
+          "v": 16,
+          "en": "But shun empty chatter, for it will go further in ungodliness,",
+          "mk": "А од непристојни и празни зборови бегај, зашто тие ги водат луѓето уште повеќе кон безбожност."
+        },
+        {
+          "c": 2,
+          "v": 17,
+          "en": "and those words will consume like gangrene, of whom is Hymenaeus and Philetus:",
+          "mk": "И словото нивно ќе се пренесува како жива рана. Такви се Именеј и Филит,"
+        },
+        {
+          "c": 2,
+          "v": 18,
+          "en": "men who have erred concerning the truth, saying that the resurrection is already past, and overthrowing the faith of some.",
+          "mk": "кои застранија од вистината, говорејќи дека воскресението веќе се збиднало, и со тоа им попречуваат во верата на некои."
+        },
+        {
+          "c": 2,
+          "v": 19,
+          "en": "However, God’s firm foundation stands, having this seal: “The Lord knows those who are his,” and, “Let every one who names the name of the Lord depart from unrighteousness.”",
+          "mk": "Но Божјата цврста основа стои непоколебливо, имајќи го овој печат: „Ги познава Господ оние кои се Негови“ и „Да отстапи од неправда секој што го изговара името Господово!“"
+        },
+        {
+          "c": 2,
+          "v": 20,
+          "en": "Now in a large house there are not only vessels of gold and of silver, but also of wood and of clay. Some are for honor and some for dishonor.",
+          "mk": "Во голем дом има не само златни и сребрени садови, туку и дрвени и глинени; и едните се за почесна употреба, а другите за нечесна."
+        },
+        {
+          "c": 2,
+          "v": 21,
+          "en": "If anyone therefore purges himself from these, he will be a vessel for honor, sanctified, and suitable for the master’s use, prepared for every good work.",
+          "mk": "И така, ако некој се очисти од тоа, тој ќе биде сад за почест, осветен, приспособен за употреба на господарот и приготвен за секое добро дело."
+        },
+        {
+          "c": 2,
+          "v": 22,
+          "en": "Flee from youthful lusts; but pursue righteousness, faith, love, and peace with those who call on the Lord out of a pure heart.",
+          "mk": "Одбегнувај ги, исто така, и младешките копнежи, и стреми се кон праведноста, верата, љубовта, мирот со оние што Го повикуваат Господа од чисто срце!"
+        },
+        {
+          "c": 2,
+          "v": 23,
+          "en": "But refuse foolish and ignorant questionings, knowing that they generate strife.",
+          "mk": "Глупави и празни расправии избегнувај, знај дека тие породуваат кавги!"
+        },
+        {
+          "c": 2,
+          "v": 24,
+          "en": "The Lord’s servant must not quarrel, but be gentle toward all, able to teach, patient,",
+          "mk": "А слугата Господов не треба да влегува во расправии; туку да биде кроток кон сите, способен да поучува и да поднесува зло,"
+        },
+        {
+          "c": 2,
+          "v": 25,
+          "en": "in gentleness correcting those who oppose him. Perhaps God may give them repentance leading to a full knowledge of the truth,",
+          "mk": "со кротост да ги превоспитува противниците за да би можел Бог да им даде покајание, за да ја познаат вистината,"
+        },
+        {
+          "c": 2,
+          "v": 26,
+          "en": "and they may recover themselves out of the devil’s snare, having been taken captive by him to do his will.",
+          "mk": "и да се ослободат од мрежата на ѓаволот кој ги уловил живи за да ја исполнуваат неговата волја."
+        }
+      ],
+      "commentary": {
+        "en": "**Handling the truth straight, not arguing over nonsense.** Paul warns Timothy against toxic word-games that ruin listeners. Instead, Timothy is to be “a worker who does not need to be ashamed, rightly dividing the word of truth.” The Greek word for “rightly dividing” literally means “cutting a straight path” (like a ploughman cutting a straight furrow, or a priest preaching the Gospel cleanly without twisting it). False teachers like Hymenaeus and Philetus had strayed so far they claimed “that the resurrection is already past” — reducing Christ’s physical resurrection to a mere metaphor, which eats away at faith “like cancer”.\n\n**Vessels of honour.** Even when false teachers confuse people, God’s Church does not collapse: “Nevertheless the solid foundation of God stands, having this seal: The Lord knows those who are His, and, Let everyone who names the name of Christ depart from iniquity.” Then Paul uses a homely household image: in any big house there are gold and silver bowls alongside cheap wooden and clay pots. What makes you a “vessel for honor, sanctified and useful for the Master”? Not your IQ, looks, or bank account, but whether you cleanse yourself from sin through repentance so God can use you for every good work.\n\n**Flee, pursue, and correct with gentleness.** Here is direct, priceless advice for an 18-year-old: “Flee also youthful lusts; but pursue righteousness, faith, love, peace with those who call on the Lord out of a pure heart.” Notice you do not fight youthful passions alone — you pursue virtue “with those who call on the Lord out of a pure heart”, surrounded by faithful Christian friends! And when people disagree with you or attack the faith, remember Paul’s golden rule: “a servant of the Lord must not quarrel but be gentle to all, able to teach, patient, in humility correcting those who are in opposition, if God perhaps will grant them repentance, so that they may know the truth.” Nobody was ever yelled into the Kingdom of Heaven.\n\n**The Fathers on gentleness and purity.** In his sixth Homily on Second Timothy, St John Chrysostom notes that “youthful lusts” covers not only sexual temptation, but also hot-headedness, vanity, love of showing off, and craving praise — all the fires that burn hottest in young adulthood. And on verse 24, St Isaac the Syrian and Chrysostom agree: a harsh, quarrelsome Christian drives people away from Christ, while humble gentleness opens the door for God to heal their hearts.\n\n**Cutting a straight path with the word of truth.** Paul now contrasts faithful ministry with destructive word-battles. Urge believers not to \"quarrel about words, which does no good, but only ruins the hearers.\" Instead, \"Do your best to present yourself to God as one approved, a worker who has no need to be ashamed, **rightly handling [literally *cutting straight*] the word of truth.**\" St John Chrysostom notes the vivid image in the Greek verb *orthotomounta*—used for a farmer ploughing a perfectly straight furrow or a surgeon cutting cleanly without harming healthy tissue! That exact phrase is prayed in every single Orthodox Divine Liturgy when we ask God to grant our bishops and priests to \"**rightly divide the word of Thy truth**\"! Meanwhile, profane babble spreads like *gangrene*—naming Hymenaeus and Philetus, who were upsetting people's faith by claiming the resurrection had already happened (denying the future bodily resurrection!). Yet even amid confusion, \"God's firm foundation stands, bearing this seal: 'The Lord knows those who are His,' and 'Let everyone who names the name of the Lord depart from iniquity.'\"\n\n**Becoming a vessel of honour in God's great house.** Paul uses a wonderfully relatable household metaphor: \"Now in a great house there are not only vessels of gold and silver but also of wood and clay, some for honourable use, some for dishonourable. Therefore, **if anyone cleanses himself from what is dishonourable, he will be a vessel for honourable use, set apart as holy, useful to the master of the house, ready for every good work.**\" St John Chrysostom loves the thrilling message of *human free will* hidden in that verse! In an ordinary kitchen, a clay pot can never decide to turn itself into gold—yet in God's household, through repentance and cleansing ourselves from sin, *any* person can become a golden vessel of honour ready for Christ's work!\n\n**Flee youthful passions, pursue holiness, and correct with gentleness.** Paul gives Timothy another unforgettable rule of life: \"**So flee youthful passions and pursue righteousness, faith, love, and peace, along with those who call on the Lord from a pure heart.**\" Notice two golden gems here! First, \"youthful passions\" includes not only sensual lust, as St Theophylact of Ochrid points out, but also hot-headed impatience, ego, and love of arguing! Second, we never pursue holiness alone—we pursue it *along with* the pure-hearted fellowship of the Church!\n\n**Why the Lord's servant must never be quarrelsome.** Look at Paul's portrait of how a Christian handles critics and confused opponents: \"Have nothing to do with foolish, ignorant controversies; you know that they breed quarrels. **And the Lord's servant must not be quarrelsome but kind to everyone, able to teach, patiently enduring evil, correcting his opponents with gentleness.** God may perhaps grant them repentance leading to a knowledge of the truth, and they may come to their senses and escape from the snare of the devil.\" St Basil the Great reminds us that harsh shouting may win an ego-contest, yet it almost never wins a soul; patient, humble gentleness disarms pride and leaves the door wide open for God to grant genuine repentance!\n\n**Living it.** In every Orthodox Liturgy, during the Great Entrance and the Anaphora, the Church prays for our bishop that he may “rightly divide the word of Your truth” — quoting verse 15 directly! And each of us lives verse 21 through Confession, letting Christ scrub our hearts clean to become “vessels of honour”.\n\n**Everyday example.** Think of a heated conversation with a sceptical friend at uni or a cousin at a family dinner who mocks religion. Your ego wants to win the debate and make them look foolish. Paul says: stop quarrelling. Be calm, gentle, patient, and humble. Your goal is not to crush an opponent, but to love a human being so that God might touch their heart.",
+        "mk": "**Право управување со словото на вистината.** Павле го предупредува Тимотеј да бега од празни препирки со зборови што само ги рушат слушателите. Наместо тоа, да се покаже како достоен работник пред Бога кој право го управува словото на вистината — буквално, „сече права бразда“ без да го извртува Евангелието. Лажните учители Именеј и Филет отишле дотаму што тврделе дека воскресението веќе поминало, ширејќи учење што ја нагризува верата како рак.\n\n**Садови за чест.** Дури и кога лажните учители внесуваат забуна, цврстиот Божји темел стои непоколебливо со печат: Господ ги познава Своите, и секој што го исповеда името Христово нека отстапи од неправдата. Павле дава едноставна домашна слика: во голема куќа има златни и сребрени садови, но и дрвени и глинени. Што те прави „сад за чест, осветен и полезен за Господарот“? Не твојот изглед, интелигенција или пари, туку покајанието и чистотата на срцето.\n\n**Бегај, стреми се и поучувај со кротост.** Овде стои директен, скапоцен совет за осумнаесетгодишник: бегај од младешките страсти, а стреми се кон праведност, вера, љубов и мир со оние што Го повикуваат Господа од чисто срце. Забележи дека не се бориш сам — се стремиш кон добродетел заедно со верни христијански пријатели! А кога луѓето ти се спротивставуваат, запомни го златното правило: слугата Господов не треба да се кара, туку да биде кроток кон сите, способен да поучува, трпелив и со кротост да ги поправа оние што се противат, за Бог да им даде покајание. Никој никогаш не бил извикан во Царството Небесно.\n\n**Светите Отци за кротоста и чистотата.** Во шестата Беседа на Второто послание до Тимотеј, Св. Јован Златоуст забележува дека „младешки страсти“ не значи само телесни искушенија, туку и избувливост, суета, желба за докажување и глад за пофалба. За 24-тиот стих, и Златоуст и Св. Исак Сирин се согласуваат: грубиот и кавгаџиски христијанин ги оддалечува луѓето од Христос, додека смирената кротост му отвора врата на Бога да го допре нивното срце.\n\n**Право управување со словото на вистината.** Павле ја спротивставува верната служба со штетните расправии околу празни зборови што само ги упропастуваат слушателите. Наместо тоа: „Потруди се да се покажеш пред Бога испробан, работник без срам, кој **право го управува [правилно го разделува] словото на вистината.**“ Свети Јован Златоуст ја истакнува сликата на земјоделец кој ора права бразда — истиот израз што Православната Црква го моли за епископите и свештениците на секоја Света Литургија! Празнословието се шири како гангрена (како кај Именеј и Филит, кои го негирале идното воскресение), но „цврстиот Божји темел стои со овој печат: ‚Господ ги познава Своите‘ и ‚Нека отстапи од неправда секој што го изговара името Господово‘.“\n\n**Сад за чесна употреба во големиот Божји дом.** Павле користи прекрасна домашна слика: во голем дом има садови не само од злато и сребро, туку и од дрво и глина, едни за чесна, други за нечесна употреба. „И така, **ако некој се очисти себеси од овие нешта, ќе биде сад за чест, осветен и корисен за Домаќинот, подготвен за секое добро дело.**“ Златоуст се радува на силата на слободната волја во овој стих: во обична кујна глинениот сад не може да стане златен, но во Божјиот дом секој човек преку покајание и очистување од гревот може да стане златен сад достоен за Христовото дело!\n\n**Бегање од младешките страсти и одење во заедница.** „**Бегај од младешките похоти, а стреми се кон праведност, вера, љубов и мир, заедно со оние што Го повикуваат Господа од чисто срце.**“ Свети Теофилакт Охридски забележува дека „младешките страсти“ не се само телесни желби, туку и брз гнев, суета и желба за докажување; а светоста секогаш ја градиме *заедно* со чистите срца во Црквата!\n\n**Зошто слугата Господов не смее да се кара.** Отфрлај ги глупавите и неразумни препирки што раѓаат кавги: „**А слугата Господов не треба да се кара, туку да биде благ кон сите, способен да поучува, трпелив, со кротост да ги вразумува противниците**, не би ли Бог им дал покајание да ја познаат вистината и да се отрезнат од замката на ѓаволот.“\n\n**Кротоста што ги отвора срцата за покајание.** Свети Василиј Велики потсетува дека грубото викање може да задоволи нечие его, но ретко освојува душа; тивката благост, трпението и чистиот живот ја разоружуваат гордоста и ѝ отвораат пат на Божјата благодат да го исцели ближниот. Затоа секој христијанин е повикан да бега од празни препирки и да се очистува преку покајание, за да стане чесен и корисен сад во Божјиот дом, подготвен за секое добро дело.\n\n**Како да се живее.** На секоја православна Литургија се молиме за нашиот епископ „право да го управува словото на Твојата вистина“ — директно цитирајќи го 15-тиот стих! А секој од нас го живее 21-виот стих преку исповедта, дозволувајќи Му на Христос да го исчисти срцето за да станеме садови за чест.\n\n**Пример од секојдневието.** Замисли жесток разговор со скептичен пријател на факултет или со роднина на семејна вечера што ја исмева верата. Твоето его сака да ја добие дебатата и да го замолчи. Павле вели: не карај се. Биди мирен, кроток, трпелив и смирен. Твојата цел не е да победиш противник, туку да љубиш човек за Бог да го допре неговото срце."
+      },
+      "think": {
+        "en": "What makes it hard to stay gentle and humble when someone criticises your faith, and who are the faithful friends helping you “pursue righteousness, faith, love, peace”?",
+        "mk": "Што ти отежнува да останеш кроток и смирен кога некој ја критикува твојата вера, и кои се верните пријатели со кои заедно се стремиш кон „праведност, вера, љубов и мир“?"
+      }
+    },
+    {
+      "id": "2TI-3-1",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 1
+      },
+      "end": {
+        "c": 3,
+        "v": 17
+      },
+      "reference": {
+        "en": "2 Timothy 3:1–17",
+        "mk": "2 Тимотеј 3,1–17"
+      },
+      "heading": {
+        "en": "Perilous Times and the Inspiration of Scripture",
+        "mk": "Тешки времиња и боговдахновеното Писмо"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 1,
+          "en": "But know this: that in the last days, grievous times will come.",
+          "mk": "Но ова знај го: во последните денови ќе настанат тешки времиња."
+        },
+        {
+          "c": 3,
+          "v": 2,
+          "en": "For men will be lovers of self, lovers of money, boastful, arrogant, blasphemers, disobedient to parents, unthankful, unholy,",
+          "mk": "Зашто луѓето ќе станат себељубиви, среброљубиви, самофалци, горделивци, хулители, непокорни кон родителите, неблагодарни, неправедни, безбожници,"
+        },
+        {
+          "c": 3,
+          "v": 3,
+          "en": "without natural affection, unforgiving, slanderers, without self-control, fierce, not lovers of good,",
+          "mk": "непомирливи, клеветници, невоздржливи, нескротливи, недоброљупци,"
+        },
+        {
+          "c": 3,
+          "v": 4,
+          "en": "traitors, headstrong, conceited, lovers of pleasure rather than lovers of God,",
+          "mk": "предавници, пребрзи, надуени, повеќе сластољубиви отколку богољубиви,"
+        },
+        {
+          "c": 3,
+          "v": 5,
+          "en": "holding a form of godliness but having denied its power. Turn away from these, also.",
+          "mk": "на изглед побожни, а од силата на Бога се одрекле. И од нив бегај!"
+        },
+        {
+          "c": 3,
+          "v": 6,
+          "en": "For some of these are people who creep into houses and take captive gullible women loaded down with sins, led away by various lusts,",
+          "mk": "Кон нив припаѓаат и оние што се завлекуваат по куќите и измамуваат жени што се претоварени со гревови и обземени од разни похоти,"
+        },
+        {
+          "c": 3,
+          "v": 7,
+          "en": "always learning and never able to come to the knowledge of the truth.",
+          "mk": "жени, кои секогаш се учат и никогаш не можат да дојдат до спознание на вистината."
+        },
+        {
+          "c": 3,
+          "v": 8,
+          "en": "Even as Jannes and Jambres opposed Moses, so these also oppose the truth, men corrupted in mind, who concerning the faith are rejected.",
+          "mk": "Па, како што Јаниј и Јамвриј му се противеа на Мојсеј, така и тие ѝ се противат на вистината, бидејќи се луѓе со изопачен ум, отпаднати од верата."
+        },
+        {
+          "c": 3,
+          "v": 9,
+          "en": "But they will proceed no further. For their folly will be evident to all men, as theirs also came to be.",
+          "mk": "Но нема да успеат повеќе, зашто безумието нивно ќе им стане јасно на сите, како што се случи и со оние двајца."
+        },
+        {
+          "c": 3,
+          "v": 10,
+          "en": "But you followed my teaching, conduct, purpose, faith, patience, love, steadfastness,",
+          "mk": "Ти го следеше моето учење, поведение, целта, верата на мојата великодушност, љубовта, трпеливоста,"
+        },
+        {
+          "c": 3,
+          "v": 11,
+          "en": "persecutions, and sufferings—those things that happened to me at Antioch, Iconium, and Lystra. I endured those persecutions. The Lord delivered me out of them all.",
+          "mk": "на моите прогони и страдања, што ми се случија во Антиохија, и во Иконија, и во Листра, какви прогони претрпев; и од сѐ Господ ме избави."
+        },
+        {
+          "c": 3,
+          "v": 12,
+          "en": "Yes, and all who desire to live godly in Christ Jesus will suffer persecution.",
+          "mk": "А и сите, што сакаат да живеат побожно во Христос Исус ќе бидат гонети."
+        },
+        {
+          "c": 3,
+          "v": 13,
+          "en": "But evil men and impostors will grow worse and worse, deceiving and being deceived.",
+          "mk": "А лошите луѓе и лажливците ќе напредуваат во злото, како заблудувачи и заблудени."
+        },
+        {
+          "c": 3,
+          "v": 14,
+          "en": "But you remain in the things which you have learned and have been assured of, knowing from whom you have learned them.",
+          "mk": "Но ти остани во тоа што си го научил и што ти е поверено, знаејќи од кого си го научил,"
+        },
+        {
+          "c": 3,
+          "v": 15,
+          "en": "From infancy, you have known the holy Scriptures which are able to make you wise for salvation through faith which is in Christ Jesus.",
+          "mk": "бидејќи уште од малечок ги познаваш Светите Писанија, што можат да те направат мудар за спасение преку верата во Христос Исус."
+        },
+        {
+          "c": 3,
+          "v": 16,
+          "en": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,",
+          "mk": "Целото Писмо е од Бога вдахновено и полезно за поука, за казнување, поправање и поучување во праведност,"
+        },
+        {
+          "c": 3,
+          "v": 17,
+          "en": "that each person who belongs to God may be complete, thoroughly equipped for every good work.",
+          "mk": "за да биде Божјиот човек усовршен и совршено подготвен за секое добро дело."
+        }
+      ],
+      "commentary": {
+        "en": "**A mirror of a self-obsessed world.** Paul’s description of “perilous times” in the last days reads eerily like a modern newsfeed: “lovers of themselves, lovers of money, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy, unloving, unforgiving, slanderers, without self-control, brutal, despisers of good, traitors, headstrong, haughty, lovers of pleasure rather than lovers of God, having a form of godliness but denying its power.” Notice the first item on the list — “lovers of themselves” — because selfish self-worship is the root of all the others! Even more chilling is verse 5: people can keep an outward religious shell (“a form of godliness”) while refusing to let Christ actually change their hearts.\n\n**Always learning, never finding truth.** False teachers prey on vulnerable people, leaving them “always learning and never able to come to the knowledge of the truth.” You can consume ten thousand podcasts, articles, and reels and still miss the truth completely if your heart is unwilling to repent and obey Christ. Yet like the Egyptian magicians Jannes and Jambres who opposed Moses, every fraud eventually collapses under its own emptiness.\n\n**Real life costs something.** Against the fake teachers, Paul points to his own transparent life — his teaching, patience, love, and the brutal persecutions he endured in Antioch, Iconium, and Lystra (where he was stoned and left for dead, Acts 14:19). Then he states a sobering truth: “Yes, and all who desire to live godly in Christ Jesus will suffer persecution.” If your Christianity never rubs against the grain of a selfish culture, something is missing.\n\n**God-breathed Scripture.** How does a Christian survive in perilous times? Paul gives Timothy two anchors: stay faithful to the living Tradition (“knowing from whom you have learned them”) and stay soaked in the Bible: “All Scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness, that the man of God may be complete, thoroughly equipped for every good work.” The Greek word translated “given by inspiration of God” is theopneustos — literally “God-breathed”! Notice also what Paul does NOT say: he says Scripture is “profitable” and equips the believer inside the apostolic Church (verse 14), never that Scripture stands alone apart from the Church!\n\n**The Fathers on God-breathed Scripture.** In his ninth Homily on Second Timothy, St John Chrysostom rejoices that Timothy knew the Holy Scriptures “from childhood” and urges every Christian household to read the Bible daily — not as a dry textbook, but as the living breath of the Holy Spirit shaping our minds and hearts. St Justin Popović adds that Scripture is best understood by the very same Spirit who breathed it, inside the worshipping life of the Church.\n\n**A breathtakingly accurate mirror of a self-obsessed culture.** Chapter three opens with a chillingly modern portrait of \"times of difficulty\" in the last days—notice that every single vice starts from one poisoned root, **lovers of self** (*philautoi*)! People will be lovers of self, lovers of money, proud, arrogant, abusive, disobedient to parents, ungrateful, unholy, heartless, unappeasable, slanderous, without self-control, brutal, not loving good, treacherous, reckless, swollen with conceit, **lovers of pleasure rather than lovers of God**, having \"**the appearance of godliness, but denying its power**.\" St John Chrysostom notes how eerily accurate this list is in every decadent age: people do not necessarily drop religious labels altogether—they keep an outward \"appearance of godliness\" while emptying it of repentance, humility, and the transforming power of the Holy Spirit!\n\n**Always collecting information, never surrendering to truth.** Paul warns of manipulative teachers who worm their way into vulnerable households, preying on restless souls who are \"**always learning and never able to arrive at a knowledge of the truth**.\" St Theophylact of Ochrid explains why someone can binge endless lectures, podcasts, and spiritual videos yet never truly know the truth: because knowing God requires *repentance and obedience*, not mere curiosity! Just as Jannes and Jambres opposed Moses in Egypt with counterfeit magic before their folly was exposed, false spirituality eventually collapses.\n\n**Following a real life that costs something.** Against that hollow showmanship, Paul points Timothy back to his own transparent life: \"You, however, have followed my teaching, my conduct, my aim in life, my faith, my patience, my love, my steadfastness, my persecutions and sufferings\" in Antioch, Iconium, and Lystra—yet \"from them all the Lord rescued me!\" And Paul states an honest law of Christian discipleship: \"**Indeed, all who desire to live a godly life in Christ Jesus will be persecuted**,\" while evil people and impostors go from bad to worse. Do not be shocked when faithfulness costs you comfort or popularity; stay rooted in what you learned from trustworthy spiritual mothers and fathers!\n\n**\"All Scripture is God-breathed!\"** Paul reminds Timothy that \"from childhood you have been acquainted with the sacred writings, which are able to make you wise for salvation through faith in Christ Jesus.\" Then comes one of the most celebrated verses in the entire Bible: \"**All Scripture is breathed out by God [*theopneustos*] and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work.**\" St Basil the Great and St John Chrysostom love that majestic word *theopneustos*—\"God-breathed\"! The Holy Spirit inspired the human authors of Scripture so that reading the Bible inside the life of the Church is literally breathing the living breath of God! Notice too how Orthodox Tradition reads this verse cleanly: Scripture is supremely *profitable* and divinely inspired, working hand in hand with the living apostolic Tradition Timothy learned from Paul and the Church to make us complete in Christ!\n\n**Breathing God's word in a noisy age.** St John Chrysostom urges every believer—young and old—to read the God-breathed Scriptures daily with a humble, repentant heart inside the life of the Church, so we are equipped for every good work instead of being swept away by the self-absorbed spirit of the age.\n\n**Living it.** Make the Bible part of your daily air. Read the Orthodox Church’s daily Epistle and Gospel readings (just five minutes a day) so that God’s voice is louder in your head than the noise of a self-obsessed world.\n\n**Everyday example.** Think about how much time we spend scrolling through self-focused content — endless opinions, outrage, and chasing pleasure (“lovers of pleasure rather than lovers of God”). What if you swapped just ten minutes of morning scrolling for reading one chapter of the Gospels or Epistles with a short prayer? That is how Scripture equips you “for every good work”.",
+        "mk": "**Огледало на себељубивиот свет.** Павловиот опис на тешките времиња во последните дни звучи неверојатно современо: луѓето ќе станат себељубиви, среброљубиви, самофалци, горди, хулители, непокорни на родителите, неблагодарни, нечестиви, без љубов, непомирливи, клеветници, невоздржани, сурови, што повеќе ги сакаат насладите отколку Бога, и имаат надворешен облик на побожност, а се одрекле од нејзината сила. Забележи што е прво на списокот — себељубието — зашто од него извираат сите други страсти!\n\n**Секогаш учат, а никогаш не ја спознаваат вистината.** Лажните учители ги ловат ранливите души, оставајќи ги вечно да учат без да дојдат до познание на вистината. Можеш да изгледаш илјадници видеа и подкасти, а сепак да ја промашиш вистината ако срцето не сака да се покае. Но како египетските маѓесници Јаниј и Јамвриј против Мојсеј, секоја измама на крајот се разоткрива.\n\n**Вистинскиот живот има цена.** Наспроти лажните учители, Павле го посочува својот отворен живот — учењето, трпението, љубовта и прогонствата во Антиохија, Иконија и Листра. И додава трезвена вистина: сите што сакаат да живеат побожно во Христос Исус ќе бидат гонети.\n\n**Боговдахновеното Писмо.** Како да опстане христијанинот во тешки времиња? Павле дава две сидра: остани верен на живото Предание („знаејќи од кого си го научил“) и живеј со Светото Писмо: сето Писмо е боговдахновено и полезно за поука, за изобличување, за поправање и за воспитување во праведност, за да биде Божјиот човек совршен и подготвен за секое добро дело. Грчкиот збор за „боговдахновено“ буквално значи „од Бога вдахновено“!\n\n**Светите Отци за Светото Писмо.** Во деветтата Беседа на Второто послание до Тимотеј, Св. Јован Златоуст се радува што Тимотеј ги познавал Светите Писма уште од детството и го поттикнува секое христијанско семејство секојдневно да ја чита Библијата — не како сув учебник, туку како жив здив на Светиот Дух. Св. Јустин Поповиќ додава дека Писмото најдобро се разбира преку истиот Дух што го вдахновил, во богослужбениот живот на Црквата.\n\n**Поразително точно огледало на саможивиот свет.** Третото поглавје започнува со опис на „тешки времиња“ во последните денови, каде што сите пороци извираат од еден отровен корен — **самољубието**! Луѓето ќе бидат самољубиви, среброљубиви, фалбаџии, горделиви, хулители, непослушни на родителите, неблагодарни, безбожни, без љубов, клеветници, невоздржани, сурови, предавници, **повеќе љубители на уживањата отколку љубители на Бога**, кои имаат „**вид на побожност, но се одрекле од нејзината сила**“. Свети Јован Златоуст забележува дека оваа слика важи за секое време кога верата се сведува на празна форма без покајание и без силата на Светиот Дух!\n\n**Секогаш учат, но никогаш не доаѓаат до вистината.** Павле предупредува за лукави учители што ги заведуваат немирните души кои „**секогаш учат, а никогаш не можат да дојдат до познание на вистината**“. Свети Теофилакт Охридски објаснува зошто некој може постојано да собира информации, а сепак да остане далеку од Бога: зашто познавањето на вистината бара *покајание и послушност*, а не само љубопитност!\n\n**Следење жив пример што има цена.** Наспроти лажниот сјај, Павле го потсетува Тимотеј на својот искрен живот — учењето, трпението, љубовта и прогонствата во Антиохија, Иконија и Листра, од кои Господ го избавил — и додава трезвена вистина: „**Сите што сакаат да живеат побожно во Христа Исуса ќе бидат гонети.**“ Затоа остани цврст во она што го научи од верните сведоци на верата!\n\n**„Целото Писмо е боговдахновено!“** Павле го потсетува Тимотеј дека уште од детството ги знае Светите Писма, кои можат да го умудрат за спасение преку верата во Христа Исуса, и извикува: „**Целото Писмо е од Бога вдахновено [*боговдахновено*] и полезно за поука, за изобличување, за поправање и за воспитување во праведност, за Божјиот човек да биде совршен и подготвен за секое добро дело.**“ Свети Василиј Велики и Златоуст го сакаат овој збор: читањето на Светото Писмо во Црквата е вдишување на живиот здив на Светиот Дух, кој заедно со живото апостолско Предание нè изградува и подготвува за секое добро дело. Свети Јован Златоуст го советува секој верник секојдневно да го чита боговдахновеното Свето Писмо со смирено и покајано срце во живото заедништво на Црквата. Така, наместо да бидеме повлечени од самољубивиот дух на светот, ние растеме во вистинска мудрост за спасение и остануваме цврсти во верата и љубовта кон Христа Исуса. Нека Светото Писмо секогаш биде светлина на нашите чекори и извор на секое добро дело.\n\n**Како да се живее.** Направи го Светото Писмо дел од твојот секојдневен воздух. Читај ги дневните апостолски и евангелски читања на Православната Црква — само пет минути дневно — за Божјиот глас да биде погласен во тебе од вревата на светот.\n\n**Пример од секојдневието.** Помисли колку време минуваме листајќи содржини посветени на самољубие, гнев и бркање задоволства. Што ако замениш само десет минути утринско листање на телефонот со читање едно поглавје од Новиот Завет со кратка молитва? Така Светото Писмо те подготвува „за секое добро дело“."
+      },
+      "think": {
+        "en": "What is one practical change that would help you move from “a form of godliness” to letting God-breathed Scripture actually shape your daily choices?",
+        "mk": "Која една практична промена би ти помогнала да преминеш од надворешен „облик на побожност“ кон тоа боговдахновеното Писмо навистина да ги обликува твоите секојдневни избори?"
+      }
+    },
+    {
+      "id": "2TI-4-1",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 1
+      },
+      "end": {
+        "c": 4,
+        "v": 8
+      },
+      "reference": {
+        "en": "2 Timothy 4:1–8",
+        "mk": "2 Тимотеј 4,1–8"
+      },
+      "heading": {
+        "en": "Preach the Word: I Have Finished the Race",
+        "mk": "Проповедај го словото: го завршив патот"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 1,
+          "en": "I command you therefore before God and the Lord Jesus Christ, who will judge the living and the dead at his appearing and his Kingdom:",
+          "mk": "И така, те заколнувам пред Бога и нашиот Господ Исус Христос, Кој ќе им суди на живите и мртвите, кога ќе дојде Тој и Неговото царство:"
+        },
+        {
+          "c": 4,
+          "v": 2,
+          "en": "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching.",
+          "mk": "проповедај го словото, настојувај во погодно време и во невреме, укорувај, забранувај, советувај со голема долготрпеливост и поука."
+        },
+        {
+          "c": 4,
+          "v": 3,
+          "en": "For the time will come when they will not listen to the sound doctrine, but having itching ears, will heap up for themselves teachers after their own lusts,",
+          "mk": "Зашто ќе дојде време кога луѓето нема да го слушаат здравото учење, но, водени по своите похоти, ќе си изберат учители да им го залажат слухот;"
+        },
+        {
+          "c": 4,
+          "v": 4,
+          "en": "and will turn away their ears from the truth, and turn away to fables.",
+          "mk": "тие ќе го одвратат слухот свој од вистината и ќе се свртат кон бајки."
+        },
+        {
+          "c": 4,
+          "v": 5,
+          "en": "But you be sober in all things, suffer hardship, do the work of an evangelist, and fulfill your ministry.",
+          "mk": "Но ти во сѐ биди трезвен, претрпи зло, направи дело достојно на благовестител, службата своја исполнувај ја добро!"
+        },
+        {
+          "c": 4,
+          "v": 6,
+          "en": "For I am already being offered, and the time of my departure has come.",
+          "mk": "Зашто јас веќе се изливам како жртва леаница, а времето за моето заминување настапи."
+        },
+        {
+          "c": 4,
+          "v": 7,
+          "en": "I have fought the good fight. I have finished the course. I have kept the faith.",
+          "mk": "Добро се борев, патот го завршив, верата ја запазив."
+        },
+        {
+          "c": 4,
+          "v": 8,
+          "en": "From now on, the crown of righteousness is stored up for me, which the Lord, the righteous judge, will give to me on that day; and not to me only, but also to all those who have loved his appearing.",
+          "mk": "Понатаму ме очекува венецот на правдата, што ќе ми го даде во оној ден Господ, праведниот Судија; но не само мене, туку и на сите кои се радуваат на Неговото појавување."
+        }
+      ],
+      "commentary": {
+        "en": "**Preach the Word — even when it is unpopular.** Paul delivers his solemn final charge before God and Christ the Judge: “Preach the word! Be ready in season and out of season. Convince, rebuke, exhort, with all longsuffering and teaching.” Why the urgency? Because “the time will come when they will not endure sound doctrine, but according to their own desires, because they have itching ears, they will heap up for themselves teachers; and they will turn their ears away from the truth, and be turned aside to fables.” People love teachers who tell them what they already want to hear — patting their sins on the back and calling it spirituality. Faithful Christians refuse to water down the Gospel just to stay popular; instead, they stay sober, endure hardship, and carry out their calling with patience.\n\n**The victorious farewell of a martyr.** Now come some of the most moving words ever written by a human hand. Paul knows the Roman sword is days or weeks away: “For I am already being poured out as a drink offering, and the time of my departure is at hand. I have fought the good fight, I have finished the race, I have kept the faith. Finally, there is laid up for me the crown of righteousness, which the Lord, the righteous Judge, will give to me on that Day, and not to me only but also to all who have loved His appearing.” There is zero bitterness, zero self-pity, zero fear of death. Paul sees his martyrdom as a joyful liturgical offering poured out to God — and the “departure” (in Greek analysis, the word for untying a ship’s mooring ropes to sail home!). And notice the last line: that crown is not just for famous apostles; it is waiting for “all who have loved His appearing” — including you.\n\n**The Fathers on finishing the race.** In his ninth Homily on Second Timothy, St John Chrysostom says Paul writes these words not to boast, but to lift Timothy’s crushed spirits — showing him that dying for Christ is not a tragedy, it is crossing the finish line into glory. Blessed Theophylact of Ohrid notes that “keeping the faith” means guarding both pure Orthodox belief and a faithful, uncompromised life right to the end.\n\n**A solemn charge before the Judge of the living and the dead.** Chapter four opens with the most awe-inspiring charge St Paul ever gave: \"I charge you in the presence of God and of Christ Jesus, who is to judge the living and the dead, and by His appearing and His kingdom: **preach the word; be ready in season and out of season; reprove, rebuke, and exhort, with complete patience and teaching.**\" St John Chrysostom notes why Paul says \"in season and out of season\": a faithful Christian does not speak of Christ only when the crowd is clapping and the weather is sunny! Even when truth feels unfashionable or inconvenient, we stay ready—always combining firm honesty with \"*complete patience* and teaching\" so people are healed rather than driven away.\n\n**When people shop for \"itching-ear\" teachers.** Why is steady fidelity to the Gospel so urgent? \"For the time is coming when people will not endure sound [healthy] teaching, but having **itching ears** they will accumulate for themselves teachers to suit their own passions, and will turn away from listening to the truth and wander off into myths.\" How astonishingly relevant that warning sounds today! When people treat spirituality like a buffet—picking only flattering voices that rubber-stamp their own desires—truth gets traded for comforting illusions. Timothy's calling is the exact opposite: \"As for you, **always be sober-minded, endure suffering, do the work of an evangelist, fulfil your ministry.**\"\n\n**The radiant farewell of a victorious martyr.** Then Paul lifts his head in his dark Roman cell and speaks some of the most triumphant parting words in human history: \"**For I am already being poured out as a drink offering, and the time of my departure has come. I have fought the good fight, I have finished the race, I have kept the faith. Henceforth there is laid up for me the crown of righteousness, which the Lord, the righteous Judge, will award to me on that Day—and not only to me but also to all who have loved His appearing!**\"\n\n**A crown waiting for every believer who loves Christ's appearing.** St John Chrysostom weeps with joy over these verses! Notice the tender word Paul uses for his upcoming beheading: *analusis* (\"departure\")—the exact Greek word for a ship untying its mooring ropes to sail home to harbour, or a soldier folding up his tent to return to his family! Paul does not boast of wealth, ease, or worldly fame; his three eternal medals are simple: fighting the good fight, finishing the race, and keeping the Faith intact! And best of all, look at the wide-open generosity of his closing line: the crown of righteousness is not reserved only for giant apostles like St Paul—it awaits **every single ordinary believer who loves Christ's appearing** and stays faithful to the end!\n\n**Living it.** On the Feast of Sts Peter and Paul (29 June / 12 July), the Church honours Paul’s victorious “departure” with joy. Every time we face a choice between fitting in with “itching ears” and staying loyal to Christ, we are running the very same race Paul ran.\n\n**Everyday example.** It is tempting at 18 to curate a “custom Christianity” — keeping the comforting bits about God’s love while quietly muting what Christ says about purity, forgiveness, fasting, or humility. That is what Paul calls “itching ears”. Ask God instead for the courage to want the whole truth, even when it stretches you, so that one day you too can say: I have kept the faith.",
+        "mk": "**Проповедај го словото — дури и кога не е популарно.** Павле му го дава на Тимотеј својот свечен последен завет пред Бога и пред Христос Судијата: проповедај го словото, настојувај во време и невреме, изобличувај, опоменувај и советувај со секакво трпение и поука. Зошто толку итно? Зашто ќе дојде време кога луѓето нема да го поднесуваат здравото учење, туку според своите желби ќе си избираат учители што им ги скокоткаат ушите, и ќе се свртат кон басни. Луѓето сакаат учители што им го кажуваат она што веќе сакаат да го чујат. Верните христијани не го разводнуваат Евангелието за да бидат популарни, туку остануваат трезвени и верни.\n\n**Победничкото збогување на маченикот.** Тука стојат едни од најпотресните зборови напишани од човечка рака. Павле знае дека римскиот меч е близу: јас веќе се принесувам на жртва и времето на моето заминување настапи. Добар подвиг издржав, патот го завршив, верата ја запазив. Отсега ме чека венецот на правдата, што ќе ми го даде Господ, праведниот Судија, во оној Ден — и не само мене, туку и на сите што го засакаа Неговото јавување. Нема ни трошка горчина, самосожалување или страв од смртта. За Павле, смртта е радосно одврзување на бродот за да исплови кон дома!\n\n**Светите Отци за завршувањето на патот.** Во деветтата Беседа на Второто послание до Тимотеј, Св. Јован Златоуст вели дека Павле ги пишува овие зборови не за да се фали, туку за да го крене тажниот дух на Тимотеј — покажувајќи му дека смртта за Христос не е трагедија, туку преминување на целта во слава. Блажениот Теофилакт Охридски додава дека „да ја запазиш верата“ значи да ги чуваш и чистото православно учење и верниот живот сè до крајот.\n\n**Свечен завет пред Судијата на живите и мртвите.** Четвртото поглавје започнува со најсвечениот повик на Свети Павле: „Те заколнувам пред Бога и нашиот Господ Исус Христос, Кој ќе им суди на живите и на мртвите при Своето јавување и во Своето Царство: **проповедај го словото, настојувај во време и во невреме, изобличувај, укорувај, советувај со секакво долготрпение и поука!**“ Свети Јован Златоуст објаснува зошто „во време и во невреме“: вистинскиот христијанин не сведочи за Христа само кога е лесно и популарно, туку во секоја прилика — секогаш со *долготрпение* и љубов!\n\n**Кога луѓето бараат учители по своите желби.** Зошто е потребна толкава постојаност? „Зашто ќе дојде време кога луѓето нема да го поднесуваат здравото учење, туку според своите похоти ќе си насоберат учители да им го скокоткаат слухот, па ќе ги одвратат ушите од вистината и ќе се свртат кон басни.“ Колку силно ова звучи и денес! Наспроти тоа, Тимотеј е повикан: „**Ти биди трезвен во сè, поднесувај страдања, врши го делото на благовесник, исполни ја својата служба!**“\n\n**Победничкото збогување на маченикот.** Тогаш Павле ја крева главата од темницата и ги изговара едни од најславните завршни зборови во историјата: „**Зашто јас веќе се принесувам на жртва и времето на моето заминување настапи. Добро се борев, трката ја завршив, верата ја запазив! Отсега ми се чува венецот на праведноста, што ќе ми го даде Господ, праведниот Судија, во оној Ден — и не само мене, туку и на сите кои го засакаа Неговото јавување!**“\n\n**Венец подготвен за секој верник што Го љуби Христа.** Свети Јован Златоуст со радост го истакнува зборот *заминување* — како брод што ги одврзува јажињата за да исплови кон своето родно пристаниште! Павле не се фали со земна слава, туку со три вечни победи: добрата борба, завршената трка и запазената вера! И најпрекрасното: венецот на праведноста не е само за големите апостоли, туку за секој обичен верник што Го љуби Христа и останува верен до крај. Свети Теофилакт Охридски потсетува дека и ние секојдневно ја трчаме истата трка на верата: со трезвеност, трпение и верност кон здравото учење, радосно очекувајќи Го праведниот Судија Кој подготвил венец на праведност за сите што Го љубат.\n\n**Како да се живее.** На празникот Петровден (Св. апостоли Петар и Павле), Црквата со радост го слави победничкиот подвиг на Павле. Секогаш кога избираме меѓу додворување на светот и верност кон Христос, ја трчаме истата трка.\n\n**Пример од секојдневието.** На осумнаесет години е привлечно да си направиш „христијанство по сопствена мерка“ — да ги задржиш пријатните делови за Божјата љубов, а да ги замолчиш поуките за чистотата, простувањето, постот или смирението. Токму тоа Павле го нарекува „скокоткање на ушите“. Моли Го Бога за храброст да ја сакаш целата вистина, дури и кога те предизвикува, за еден ден и ти да можеш да кажеш: верата ја запазив."
+      },
+      "think": {
+        "en": "Are there any parts of the Gospel you are tempted to tune out because of “itching ears”, and what helps you welcome the whole truth of Christ?",
+        "mk": "Дали има делови од Евангелието што си во искушение да ги премолчиш зашто ти се непријатни, и што ти помага да ја прифатиш целата Христова вистина?"
+      }
+    },
+    {
+      "id": "2TI-4-9",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 9
+      },
+      "end": {
+        "c": 4,
+        "v": 22
+      },
+      "reference": {
+        "en": "2 Timothy 4:9–22",
+        "mk": "2 Тимотеј 4,9–22"
+      },
+      "heading": {
+        "en": "Paul's Final Wishes and Farewell",
+        "mk": "Последните пораки и поздрав на Павле"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 9,
+          "en": "Be diligent to come to me soon,",
+          "mk": "Погрижи се да дојдеш кај мене скоро!"
+        },
+        {
+          "c": 4,
+          "v": 10,
+          "en": "for Demas left me, having loved this present world, and went to Thessalonica; Crescens to Galatia; and Titus to Dalmatia.",
+          "mk": "Зашто Димас ме остави, бидејќи го засака сегашниот свет, и отиде во Солун; Крискент – во Галатија, Тит – во Далмација. Само Лука е со мене."
+        },
+        {
+          "c": 4,
+          "v": 11,
+          "en": "Only Luke is with me. Take Mark and bring him with you, for he is useful to me for service.",
+          "mk": "Земи го Марко и доведи го со себе, зашто ми е нужен во службата!"
+        },
+        {
+          "c": 4,
+          "v": 12,
+          "en": "But I sent Tychicus to Ephesus.",
+          "mk": "А Тихик го пратив во Ефес."
+        },
+        {
+          "c": 4,
+          "v": 13,
+          "en": "Bring the cloak that I left at Troas with Carpus when you come—and the books, especially the parchments.",
+          "mk": "Кога ќе дојдеш, донеси ја наметката што ја оставив во Троада, кај Карп и книгите, а особено пергаментите."
+        },
+        {
+          "c": 4,
+          "v": 14,
+          "en": "Alexander the coppersmith did much evil to me. The Lord will repay him according to his deeds.",
+          "mk": "Ковачот Александар ми направи големо зло. Ќе му врати Господ според делата негови!"
+        },
+        {
+          "c": 4,
+          "v": 15,
+          "en": "Beware of him, for he greatly opposed our words.",
+          "mk": "Од него пази се и ти, бидејќи тој необично многу се воспротиви на нашите зборови!"
+        },
+        {
+          "c": 4,
+          "v": 16,
+          "en": "At my first defense, no one came to help me, but all left me. May it not be held against them.",
+          "mk": "При мојата прва одбрана никого немаше кај мене: сите ме оставија. Нека не им се прими за грев!"
+        },
+        {
+          "c": 4,
+          "v": 17,
+          "en": "But the Lord stood by me and strengthened me, that through me the message might be fully proclaimed, and that all the Gentiles might hear. So I was delivered out of the mouth of the lion.",
+          "mk": "Но Господ беше со мене и ме закрепна, та преку мене да се утврди Благовестието и да чујат сите незнабошци; и јас се избавив од устата на лавот."
+        },
+        {
+          "c": 4,
+          "v": 18,
+          "en": "And the Lord will deliver me from every evil work and will preserve me for his heavenly Kingdom. To him be the glory forever and ever. Amen.",
+          "mk": "Господ ќе ме избави од секакво лошо дело и ќе ме запази за Своето небесно царство. Нему слава во вечни векови. Амин!"
+        },
+        {
+          "c": 4,
+          "v": 19,
+          "en": "Greet Prisca and Aquila, and the house of Onesiphorus.",
+          "mk": "Поздрави ги Прискила и Акила, и Онисифоровиот дом."
+        },
+        {
+          "c": 4,
+          "v": 20,
+          "en": "Erastus remained at Corinth, but I left Trophimus at Miletus sick.",
+          "mk": "Ераст остана во Коринт. А Трофим го оставив болен во Милит."
+        },
+        {
+          "c": 4,
+          "v": 21,
+          "en": "Be diligent to come before winter. Eubulus salutes you, as do Pudens, Linus, Claudia, and all the brothers.",
+          "mk": "Побрзај да дојдеш пред зимата! Те поздравуваат Евул, Пуд, Лин, Клавдија и сите браќа."
+        },
+        {
+          "c": 4,
+          "v": 22,
+          "en": "The Lord Jesus Christ be with your spirit. Grace be with you. Amen.",
+          "mk": "Господ Исус Христос нека е со твојот дух! Благодат на сите вас! Амин!"
+        }
+      ],
+      "commentary": {
+        "en": "**A human apostle — lonely, cold, and still reading.** These closing lines are heartbreakingly human. Paul begs Timothy: “Be diligent to come to me quickly.” Why? Because “Demas has forsaken me, having loved this present world”, and other co-workers have been sent on mission; “Only Luke is with me.” Then comes a beautiful moment of reconciliation: “Get Mark and bring him with you, for he is useful to me for ministry.” Remember Acts 15? Years earlier Paul had fallen out sharply with young Mark and refused to take him on a mission trip! Now, at the end of his life, grace has healed the rift completely, and Paul wants Mark right beside him. And look at verse 13: “Bring the cloak that I left with Carpus at Troas when you come—and the books, especially the parchments.” Even facing execution in a freezing Roman dungeon, the great apostle is cold and wants his warm coat — and wants his Scriptures (“the parchments”) to keep reading and praying until his last breath!\n\n**Forgiving deserters and trusting the Lord.** Paul warns Timothy about Alexander the coppersmith, who fiercely opposed the Gospel, leaving judgment to God (“May the Lord repay him according to his works”). Then Paul remembers his first court hearing in Rome: “At my first defense no one stood with me, but all forsook me. May it not be charged against them.” Just like Christ on the Cross and St Stephen before him, Paul forgives the friends who panicked and abandoned him! And he was not truly alone: “But the Lord stood with me and strengthened me... And the Lord will deliver me from every evil work and preserve me for His heavenly kingdom. To Him be glory forever and ever. Amen!”\n\n**Come before winter.** Paul sends warm greetings to Prisca and Aquila, the household of Onesiphorus, and the faithful Roman Christians — including Linus (who, according to early Church history, became the next Bishop of Rome after St Peter!). His final personal plea echoes across the centuries: “Do your utmost to come before winter” — before the Mediterranean sea-lanes closed for the season. And his last recorded blessing in Scripture is pure grace: “The Lord Jesus Christ be with your spirit. Grace be with you. Amen.”\n\n**The Fathers on Paul’s cloak and forgiveness.** In his tenth Homily on Second Timothy, St John Chrysostom is deeply moved by Paul’s poverty — after thirty years of founding churches across the empire, he owns only one cloak left behind in Troas and a few scrolls of Scripture! Chrysostom also highlights Paul’s instant forgiveness of those who deserted him at trial (“May it not be charged against them”) as the hallmark of a truly Christlike heart.\n\n**A deeply human apostle: lonely, cold, and still hungry to read.** The final lines of St Paul's last letter are among the most moving, unvarnished human paragraphs in the entire Bible! \"Do your best to come to me soon. For Demas, in love with this present world, has deserted me and gone to Thessalonica... Luke alone is with me.\" Then look at Paul's tender, reconciled request: \"**Get Mark and bring him with you, for he is very useful to me for ministry!**\" Years earlier in Acts 15, Paul and Barnabas had split sharply over young John Mark—yet here, right before Paul's death, forgiveness has completely healed the rift and Mark stands honoured beside him! And listen to the simple physical requests of the greatest theologian in Christian history: \"**When you come, bring the cloak that I left with Carpus at Troas, also the books, and above all the parchments!**\" St John Chrysostom pauses in awe over that winter cloak and those parchment scrolls: the man who was caught up to the Third Heaven still felt the bitter chill of a Roman winter and still hungered to read the Holy Scriptures right up to the day he died!\n\n**Forgiving deserters—and the Lord standing beside him in court.** Look at how Christ-like Paul's heart remains even when everyone failed him at his first courtroom defence before Nero's tribunal: \"At my first defence no one came to stand by me, but all deserted me. **May it not be charged against them!**\" Just like Jesus on the Cross (\"Father, forgive them\") and St Stephen under the stones, Paul refuses to carry a single ounce of bitterness to his grave! And was he truly alone in that frightening Roman courtroom? Never! \"**But the Lord stood by me and strengthened me, so that through me the message might be fully proclaimed and all the Gentiles might hear it. So I was rescued from the lion's mouth!**\" Even when every human friend vanishes in fear, Jesus Christ Himself steps right beside His faithful servant!\n\n**\"The Lord will rescue me... into His heavenly kingdom!\"** Knowing that his earthly execution is near, Paul still sings with unshakeable confidence: \"The Lord will rescue me from every evil deed and bring me safely into His heavenly kingdom. To Him be the glory forever and ever. Amen.\" St Theophylact of Ochrid explains that the ultimate \"rescue\" is not escaping death forever—it is entering Christ's heavenly Kingdom unstained, unbroken, and victorious!\n\n**\"Do your best to come before winter.\"** Sending warm greetings to dear old friends Prisca and Aquila, the household of Onesiphorus, and naming faithful brothers and sisters in Rome (including Linus, later Bishop of Rome!), Paul begs Timothy one last time: \"**Do your best to come before winter**\"—before Mediterranean shipping lanes closed for the stormy season! And his very last written words on earth bless Timothy's soul and the whole Church: \"**The Lord be with your spirit. Grace be with you.**\"\n\n**Finishing life with open hands and zero bitterness.** St John Chrysostom admires the extraordinary peace of Paul's final lines: no rage against Nero, no resentment toward friends who fled, only gratitude for loyal companions, love for the Scriptures, and complete confidence that the Lord who stood beside him in court will carry him safely home into the heavenly Kingdom.\n\n**Living it.** Never let a past falling-out stay frozen forever. Like Paul and Mark, seek reconciliation before it is too late — “before winter” — and never stop feeding your mind with Scripture, no matter what season of life you are in.\n\n**Everyday example.** Maybe you had a falling-out with a friend or relative a year ago and neither of you has reached out since, or maybe you keep putting off visiting an older relative who would love to see you. Hear Paul’s gentle urgency: “Do your utmost to come before winter.” Make the call, mend the bridge, show up for the people who matter — and when you feel abandoned yourself, remember Paul’s quiet certainty: “the Lord stood with me and strengthened me.”",
+        "mk": "**Човечкиот лик на апостолот — осамен, премрзнат, но сè уште со Писмото.** Овие завршни стихови се потресно човечки. Павле го моли Тимотеј да побрза и да дојде кај него: Димас го оставил зашто го засакал овој свет, другите соработници се на мисија, само Лука е со него. Потоа доаѓа прекрасен миг на помирување: земи го Марко и доведи го со себе, зашто ми е потребен за службата. Години порано Павле се скарал со младиот Марко (Дела 15), но на крајот од животот благодатта целосно ја исцелила таа пукнатина! А погледни го 13-тиот стих: донеси ја наметката што ја оставив во Троада, и книгите, особено пергаментите. Дури и пред погубување во студениот затвор, на големиот апостол му студи и сака топла наметка — и ги сака Светите Писма за да чита и да се моли до последниот здив!\n\n**Простување и доверба во Господа.** Павле го предупредува Тимотеј за ковачот Александар, оставајќи му го судот на Бога. Потоа се сеќава на своето прво судење во Рим: никој не застана покрај мене, туку сите ме оставија — да не им се вброи тоа за грев! Исто како Христос на Крстот и Св. Стефан, Павле им простува на исплашените пријатели. И не бил навистина сам: но Господ застана покрај мене и ме укрепи... и Господ ќе ме избави од секое зло дело и ќе ме сочува за Своето небесно Царство. Нему слава во веки веков. Амин!\n\n**Побрзај пред зимата.** Павле испраќа топли поздрави до Прискила и Акила, домот на Онисифор и верните римски христијани (меѓу нив и Лин, подоцнежниот римски епископ). Неговата последна лична молба одекнува низ вековите: потруди се да дојдеш пред зимата — пред да се затворат морските патишта. И неговиот последен благослов е чиста благодат: Господ Исус Христос да биде со твојот дух. Благодатта да е со вас. Амин.\n\n**Светите Отци за наметката и простувањето.** Во десеттата Беседа на Второто послание до Тимотеј, Св. Јован Златоуст е длабоко трогнат од Павловата сиромаштија — по триесет години основање цркви низ царството, има само една наметка и неколку свитоци Писмо! Златоуст го истакнува и мигновеното простување кон оние што го оставиле на судот како белег на вистински христолико срце.\n\n**Длабоко човечки апостол: осамен, озебен и уште желен за читање.** Завршните редови од последното писмо на Свети Павле се меѓу најтрогателните во целата Библија! „Побрзај да дојдеш кај мене наскоро; зашто Димас ме остави, откако го засака овој свет... само Лука е со мене.“ А потоа погледнете го прекрасното помирување: „**Земи го Марко и доведи го со себе, зашто ми е потребен за службата!**“ Години порано имале остра разделба околу Марко, но пред крајот на животот љубовта и прошката целосно ја исцелиле таа рана! И слушнете ја едноставната човечка молба: „**Кога ќе доаѓаш, донеси ја наметката што ја оставив во Троада кај Карп, и книгите, а особено пергаментите!**“ Свети Јован Златоуст се восхитува на ова: апостолот вознесен до Третото небо чувствува студ во римската зима и сè уште сака да ги чита Светите Писма до последниот ден!\n\n**Простување на оние што го оставиле — и Господ до него на судот.** На неговата прва одбрана пред римскиот суд никој не застанал покрај него, сите го оставиле — а тој, исто како Христа на Крстот и Свети Стефан, се моли: „**Да не им се припише тоа за грев!**“ Павле не носи ниту трошка горчина во гробот! И дали навистина бил сам? Никако! „**Но Господ застана до мене и ме зајакна, за преку мене да се утврди проповедта и да ја чујат сите народи; и бев избавен од лавската уста!**“ Кога сите луѓе ќе исчезнат од страв, самиот Исус Христос застанува до Својот верен слуга!\n\n**„Господ ќе ме избави... за Своето небесно Царство!“** Знаејќи дека мачеништвото е близу, Павле пее со непоколеблива доверба: „Господ ќе ме избави од секое зло дело и ќе ме сочува за Своето небесно Царство. Нему слава во вечни векови. Амин.“ Свети Теофилакт Охридски објаснува дека вистинското избавување е да влезеш чист и победнички во небесното Царство!\n\n**„Побрзај да дојдеш пред зимата.“** Поздравувајќи ги драгите пријатели Прискила и Акила, домот на Онисифор и браќата во Рим, Павле уште еднаш нежно го моли Тимотеј да стигне пред зимските бури да го затворат морето, и ги запишува своите последни зборови на земјата: „**Господ Исус Христос да биде со твојот дух. Благодатта нека биде со вас!**“\n\n**Вечно сведоштво на љубов, прошка и верност.** Овие последни редови на Свети Павле ни оставаат жив пример како се живее и како се заминува кон вечноста: со срце ослободено од злопамтење, благодарно за пријателите, жедно за Божјото слово и целосно потпрено на Господа Кој никогаш не нè остава сами. Затоа ова последно писмо на Свети Павле е бесценето духовно наследство за секој православен христијанин, потсетувајќи нè дека дури и во најтешкиот час Господ стои покрај нас, нè зајакнува и сигурно нè води кон Своето вечно небесно Царство.\n\n**Како да се живее.** Никогаш не оставај старо недоразбирање да замрзне засекогаш. Како Павле и Марко, барај помирување пред да биде доцна — „пред зимата“ — и никогаш не престанувај да го храниш умот со Светото Писмо.\n\n**Пример од секојдневието.** Можеби пред една година си се скарал со пријател или роднина и никој не се јавил оттогаш, или постојано одложуваш да посетиш некој постар близок што едвај чека да те види. Слушни ја нежната итност на Павле: „Потруди се да дојдеш пред зимата.“ Јави се, поправи го мостот, биди тука за луѓето што значат — а кога самиот се чувствуваш напуштен, сети се на Павловата сигурност: „Господ застана покрај мене и ме укрепи.“"
+      },
+      "think": {
+        "en": "Is there a broken relationship you could mend like Paul and Mark, or someone lonely you should visit “before winter”?",
+        "mk": "Дали постои некој нарушен однос што би можел да го исцелиш како Павле и Марко, или некој осамен човек кого треба да го посетиш „пред зимата“?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "St John Chrysostom, Homilies on Second Timothy (NPNF 1st series, vol. 13; New Advent).",
+      "Blessed Theophylact of Ohrid, Explanation of the Second Epistle to Timothy (paraphrased).",
+      "St John of Damascus, On Those Who Have Fallen Asleep in the Faith (paraphrased).",
+      "St Isaac the Syrian, Ascetical Homilies (paraphrased).",
+      "St Justin Popović, Commentary on the Epistles of St Paul (paraphrased).",
+      "The Sayings of the Desert Fathers (Apophthegmata Patrum).",
+      "The Divine Liturgy of St John Chrysostom; the Orthodox Panikhida (Memorial Service)."
+    ],
+    "mk": [
+      "Св. Јован Златоуст, Беседи на Второто послание до Тимотеј.",
+      "Блажениот Теофилакт Охридски, Толкување на Второто послание до Тимотеј (парафразирано).",
+      "Св. Јован Дамаскин, Слово за упокоените во верата (парафразирано).",
+      "Св. Исак Сирин, Подвижнички слова (парафразирано).",
+      "Св. Јустин Поповиќ, Толкување на посланијата на Св. апостол Павле (парафразирано).",
+      "Изреки на пустинските отци (Патерик).",
+      "Божествена Литургија на Св. Јован Златоуст; чинот на Парастосот."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}

@@ -1,0 +1,935 @@
+{
+  "book": {
+    "code": "PHP",
+    "order": 11,
+    "name": {
+      "en": "Philippians",
+      "mk": "Филипјаните"
+    },
+    "chapters": 4
+  },
+  "intro": {
+    "en": "**Philippians** is St Paul’s warmest and most joyful letter, written from prison (probably in Rome, around AD 61–62) to the church at Philippi in Macedonia, the first church he founded in Europe (Acts 16). The Philippians had supported Paul faithfully and had sent Epaphroditus with a gift. Paul thanks them, reports on his imprisonment and encourages them to unity, humility and joy. At the centre stands the great hymn of Christ’s self-emptying (2:5–11), read on feasts of the Theotokos, and 4:4–9, “Rejoice in the Lord always”, read on Palm Sunday. Though facing possible death, Paul can say, “For to me, to live is Christ, and to die is gain.” For Macedonian Orthodox Christians it is a special joy that this letter was written to one of the first churches in Macedonia. St John Chrysostom’s fifteen Homilies on Philippians are the main guide for this commentary.",
+    "mk": "**Посланието до Филипјаните** е најтоплото и најрадосното послание на Св. апостол Павле, напишано од затвор (најверојатно во Рим, околу 61–62 година) до црквата во Филипи во Македонија, првата црква што ја основал во Европа (Дела 16). Филипјаните верно го поддржувале Павле и му го испратиле Епафродит со дар. Павле им благодари, им раскажува за своето заробеништво и ги поттикнува на единство, смирение и радост. Во средиштето стои големата химна за Христовото самоиспразнување (2,5–11), која се чита на богородичните празници, и 4,4–9, „Радувајте се секогаш во Господ“, што се чита на Цветници. Иако пред можна смрт, Павле може да каже: „За мене, ‚да се живее‘ значи Христос, а ‚да се умре‘ – придобивка.“ За македонските православни христијани е посебна радост што ова послание е напишано до една од првите цркви во Македонија. Главен водич за овој коментар се петнаесетте Беседи на Посланието до Филипјаните од Св. Јован Златоуст."
+  },
+  "sections": [
+    {
+      "id": "PHP-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 11
+      },
+      "reference": {
+        "en": "Philippians 1:1–11",
+        "mk": "Филипјаните 1,1–11"
+      },
+      "heading": {
+        "en": "Greeting and Thanksgiving",
+        "mk": "Поздрав и благодарност"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Paul and Timothy, servants of Jesus Christ, to all the saints in Christ Jesus who are at Philippi, with the overseers and servants:",
+          "mk": "Павле и Тимотеј, слуги на Исус Христос, до сите светии во Христос Исус, што се во Филипи, со епископите и ѓаконите:"
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
+          "mk": "благодат и мир вам од Бога, Отецот наш и од Господ Исус Христос!"
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "I thank my God whenever I remember you,",
+          "mk": "Му благодарам на мојот Бог секогаш, кога си спомнувам за вас,"
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "always in every request of mine on behalf of you all, making my requests with joy,",
+          "mk": "– во секоја моја молитва се молам со радост за сите вас –"
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "for your partnership in furtherance of the Good News from the first day until now;",
+          "mk": "заради вашето учество во Евангелието од првиот ден, па сѐ досега,"
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+          "mk": "уверен во тоа дека Оној, Кој го започна во вас доброто дело, ќе го доврши сѐ до Денот на Исус Христос."
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "It is even right for me to think this way on behalf of all of you, because I have you in my heart, because both in my bonds and in the defense and confirmation of the Good News, you all are partakers with me of grace.",
+          "mk": "И право е да го мислам тоа за сите вас, зашто секогаш ве носам во срце – и кога сум во окови, и кога го бранам и утврдувам Евангелието, бидејќи сите вие сте мои соучесници во благодатта."
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "For God is my witness, how I long after all of you in the tender mercies of Christ Jesus.",
+          "mk": "Бог ми е сведок колку многу копнеам по сите вас со милосрдноста на Исус Христос."
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "This I pray, that your love may abound yet more and more in knowledge and all discernment,",
+          "mk": "И се молам вашата љубов сѐ повеќе и повеќе да изобилува преку познанието и разбирањето на сѐ,"
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "so that you may approve the things that are excellent, that you may be sincere and without offense to the day of Christ,",
+          "mk": "за да можете да го распознавате најдоброто, та да бидете чисти и беспрекорни во денот на Христос,"
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "en": "being filled with the fruits of righteousness which are through Jesus Christ, to the glory and praise of God.",
+          "mk": "полни со плодот на праведноста, кој е преку Исус Христос, за слава и пофалба на Бога."
+        }
+      ],
+      "commentary": {
+        "en": "**Servants of Jesus Christ.** Paul and Timothy call themselves simply “bondservants of Jesus Christ”. Paul does not need to defend his authority here, because the Philippians love him. The letter is addressed “to all the saints… with the bishops and deacons”. Already in the 50s AD the Church had bishops and deacons; the Orthodox Church still has this same structure today.\n\n**Philippi.** Philippi was the first city in Europe to hear the Gospel (Acts 16). Its first convert was Lydia, a businesswoman who sold purple cloth; then came the jailer whose prison was shaken by an earthquake. Paul and Silas had been beaten and locked in stocks there, and yet they sang hymns at midnight. Now Paul writes from prison again, and the theme of his letter is joy. The words “joy” and “rejoice” appear about sixteen times in four short chapters.\n\n**Joyful memories.** “I thank my God upon every remembrance of you.” Paul prays for them “with joy” because of their “fellowship in the gospel from the first day until now”. The Philippians had supported Paul with money and gifts again and again. True friendship in Christ is a partnership in a shared mission.\n\n**God finishes what He starts.** “He who has begun a good work in you will complete it until the day of Jesus Christ.” When you feel you are not making progress, remember: your growth is God’s project before it is yours. He does not abandon half-finished work. St John Chrysostom notes that Paul gives God the credit while still praising the Philippians’ own efforts: grace and our freedom work together.\n\n**Affection.** Paul holds them “in my heart”, and longs for them “with the affection of Jesus Christ”. Chrysostom observes that Paul does not just say “love” but uses “a still warmer expression, the tender mercies of Christ”, as if loving them with Christ’s own heart.\n\n**Paul’s prayer.** He prays that their “love may abound still more and more in knowledge and all discernment”. Love is not blind; it grows wiser. Love with discernment learns to “approve the things that are excellent”, to tell the good from the merely okay. The goal: to be “sincere and without offense” and “filled with the fruits of righteousness”.\n\n**A love letter to Macedonia's first church.** St John Chrysostom opens his homilies on Philippians with palpable warmth, noting that Philippi—a proud Roman colony in Macedonia where St Paul first planted the Gospel on European soil (with Lydia by the river and the jailer at midnight!)—held a uniquely tender place in Paul's heart. Unlike Corinth or Galatia, where Paul had to correct grave crises, Philippi is a church he greets with pure affection and overflowing joy, even though he is writing from Roman imprisonment! Notice also his opening address: \"to all the saints in Christ Jesus who are at Philippi, with the overseers [bishops] and deacons.\" Even at this early date, the visible sacramental structure of the Orthodox Church—clergy and laity united together in one Eucharistic community—is already firmly established.\n\n**Partnership in the Gospel from day one.** Every single time Paul remembers the Philippians in prayer, he thanks God with joy because of their *koinonia*—their active \"partnership\" or fellowship in the Gospel from the first day until now. St Theophylact of Ochrid points out that *koinonia* meant far more than warm feelings: the Philippians stood beside Paul in prayer, sent him practical financial support when other churches forgot, and suffered harassment for Christ right alongside him. And because God Himself began this good work in them, Paul speaks one of the most reassuring promises in Scripture: \"He who began a good work in you will bring it to completion at the day of Jesus Christ.\" St John Chrysostom balances this beautifully in Orthodox synergy: God never abandons what He starts, yet He brings it to completion *with* our free cooperation and faithfulness!\n\n**Holding them in his heart with the very affection of Christ.** Look at the astonishing tenderness of Paul's language: \"I hold you in my heart,\" and \"God is my witness, how I yearn for you all with the affection of Christ Jesus.\" The Greek word for \"affection\" (*splanchna*) literally means deep, visceral compassion felt in one's very being—a pastor's heart beating in rhythm with Christ's own mercy.\n\n**Love that grows wiser, not blind.** Notice how Paul prays for them: \"that your love may abound more and more, with knowledge and all discernment, so that you may approve what is excellent, and so be pure and blameless for the day of Christ, filled with the fruit of righteousness.\" St Basil the Great loves this pairing of *love* with *knowledge and discernment*: real Christian love is never gullible or mushy; it grows sharper, purer, and wiser so we can tell the difference between what merely looks good and what truly belongs to Christ's Kingdom. In this way, our everyday choices bear rich fruit that brings glory and praise to God.\n\n**Living it.** In the Liturgy the priest commemorates the bishop by name: “Among the first, remember, O Lord, our Archbishop…” The Church in Philippi had its bishops and deacons; our parish today is part of the same unbroken chain. We pray for our clergy because, like Paul, they carry us in their hearts.\n\n**Everyday example.** Think of a friend or teacher who has helped your faith, maybe a grandmother who taught you to cross yourself or a Sunday School teacher. Like Paul, thank God for them by name today. And if you feel spiritually stuck, hold on to verse 6: God has not finished with you yet.",
+        "mk": "**Слуги на Исус Христос.** Павле и Тимотеј се нарекуваат едноставно „слуги на Исус Христос“. Павле тука нема потреба да го брани својот авторитет, зашто Филипјаните го сакаат. Посланието е упатено до сите светии… со епископите и ѓаконите. Уште во педесеттите години по Христа Црквата имала епископи и ѓакони; Православната Црква и денес ја има истата устроеност.\n\n**Филипи.** Филипи бил првиот град во Европа што го слушнал Евангелието (Дела 16). Првата што поверувала била Лидија, деловна жена што продавала скапоцено порфирно платно; потоа тамничарот, чиј затвор бил потресен од земјотрес. Павле и Сила таму биле тепани и ставени во клада, а сепак пееле химни на полноќ. Сега Павле повторно пишува од затвор, а темата на неговото послание е радоста. Зборовите „радост“ и „радувајте се“ се појавуваат околу шеснаесет пати во четири кратки глави.\n\n**Радосни спомени.** Му благодарам на мојот Бог секогаш кога ќе се сетам на вас. Павле се моли за нив „со радост“ поради нивното учество во Евангелието од првиот ден до сега. Филипјаните постојано го помагале Павле со пари и дарови. Вистинското пријателство во Христос е соработка во заедничка мисија.\n\n**Бог го довршува она што го започнал.** Оној Кој го започна доброто дело во вас, ќе го доврши до денот на Исус Христос. Кога ќе почувствуваш дека не напредуваш, сети се: твојот раст е Божји проект пред да биде твој. Тој не остава недовршено дело. Св. Јован Златоуст забележува дека Павле Му ја оддава заслугата на Бога, а сепак ги пофалува и напорите на Филипјаните: благодатта и нашата слобода дејствуваат заедно.\n\n**Наклонетост.** Павле ги носи „во своето срце“ и копнее по нив со Христовата нежност. Златоуст забележува дека Павле не вели само „љубов“, туку употребува уште потопол израз, „утробата“, нежната милост на Христос, како да ги сака со самото Христово срце.\n\n**Павловата молитва.** Тој се моли нивната љубов сè повеќе да изобилува во познание и секакво расудување. Љубовта не е слепа; таа станува помудра. Љубовта со расудување учи да го одбере она што е најдобро, да го разликува доброто од просечното. Целта: да бидат чисти и беспрекорни и исполнети со плодовите на праведноста.\n\n**Писмо полно со љубов до првата црква во Македонија.** Свети Јован Златоуст ги започнува своите беседи врз Посланието до Филипјаните со особена топлина, забележувајќи дека Филипи — градот во Македонија каде што Свети Павле првпат го засеа Евангелието на европско тло (со Лидија покрај реката и чуварот на затворот!) — имал посебно место во неговото срце. За разлика од Коринт или Галатија, каде што морал строго да исправа грешки, на Филипјаните им пишува со чиста радост, иако самиот е во римски окови! Забележете го и поздравот „до сите светии... со епископите и ѓаконите“ — видливиот свет поредок на Православната Црква веќе живо постои од самиот почеток.\n\n**Заедништво во Евангелието од првиот ден.** Секојпат кога Павле ги спомнува Филипјаните во молитва, тој Му благодари на Бога со радост за нивната *коинонија* — нивното живо учество во Евангелието од првиот ден досега. Свети Теофилакт Охридски објаснува дека тоа заедништво значело многу повеќе од убави зборови: тие го поддржувале со молитви, му испраќале материјална помош и трпеле неволји за Христа заедно со него. Затоа Павле изговорува едно од најтешитените ветувања во Писмото: „Оној Кој почна добро дело во вас, ќе го доврши сè до денот на Исуса Христа.“ Златоуст потсетува на православната синергија: Бог никогаш не го остава она што го започнал, но го довршува во соработка со нашата слободна верност.\n\n**Носење во срцето со самата љубов Христова.** Погледнете ја длабочината на Павловата пастирска нежност: „Ве носам во своето срце“ и „Бог ми е сведок колку копнеам по сите вас со љубовта на Исуса Христа.“ Грчкиот збор означува длабоко, внатрешно сочувство — пастирско срце што чука во ист ритам со милосрдието на самиот Христос.\n\n**Љубов што расте во мудрост и расудување.** Погледнете како се моли Павле за нив: нивната љубов да изобилува сè повеќе „во познание и во секакво расудување, за да го распознавате она што е подобро, та да бидете чисти и непорочни за денот Христов, исполнети со плодови на праведност“. Свети Василиј Велики ја истакнува оваа врска меѓу љубовта и расудувањето: вистинската христијанска љубов не е наивна, туку созрева во мудрост за да го избира она што навистина му припаѓа на Божјото Царство.\n\n**Радоста што ги надминува земните околности.** Дури и пред да спомене дека е во затвор, Павле им покажува на Филипјаните дека христијанската радост не зависи од слободата на телото или од лесниот живот, туку од живото заедништво со Христа и со браќата во Црквата. Кога се молиме еден за друг со истата Павлова благодарност и со желба нашата љубов да расте во мудрост и чистота, целата парохија се претвора во жива школа на надеж. Така Божјото дело во нас постојано созрева сè до славниот ден на Христа, носејќи плодови на праведност за слава и пофалба на Бога.\n\n**Како да се живее.** Во Литургијата свештеникот го спомнува епископот по име: „Најнапред спомни се, Господи, за нашиот Архиепископ…“ Црквата во Филипи имала свои епископи и ѓакони; нашата парохија денес е дел од истиот непрекинат синџир. Се молиме за нашите свештенослужители, зашто и тие, како Павле, нѐ носат во своите срца.\n\n**Пример од секојдневието.** Сети се на пријател или учител што ти помогнал во верата, можеби баба што те научила да се прекрстуваш или вероучител од неделното училиште. Како Павле, заблагодари Му на Бога за нив по име денес. А ако се чувствуваш духовно заглавен, држи се до стих 6: Бог уште не завршил со тебе."
+      },
+      "think": {
+        "en": "Who has helped you most in your faith, and how could you thank God and thank them this week?",
+        "mk": "Кој најмногу ти помогнал во верата, и како би можел оваа недела да Му заблагодариш на Бога и да им заблагодариш ним?"
+      }
+    },
+    {
+      "id": "PHP-1-12",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 12
+      },
+      "end": {
+        "c": 1,
+        "v": 30
+      },
+      "reference": {
+        "en": "Philippians 1:12–30",
+        "mk": "Филипјаните 1,12–30"
+      },
+      "heading": {
+        "en": "To Live Is Christ",
+        "mk": "За мене животот е Христос"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 12,
+          "en": "Now I desire to have you know, brothers, that the things which happened to me have turned out rather to the progress of the Good News,",
+          "mk": "Сакам, браќа, да знаете дека тие работи, што ми се случија, придонесоа за поголем успех на Евангелието,"
+        },
+        {
+          "c": 1,
+          "v": 13,
+          "en": "so that it became evident to the whole palace guard, and to all the rest, that my bonds are in Christ,",
+          "mk": "така што во целата преторија и меѓу сите други стана познато дека сум во окови за Христа;"
+        },
+        {
+          "c": 1,
+          "v": 14,
+          "en": "and that most of the brothers in the Lord, being confident through my bonds, are more abundantly bold to speak the word of God without fear.",
+          "mk": "и дека повеќето од браќата во Господ, поттикнати од моите окови, се осмелија, без страв да го проповедаат словото Божјо."
+        },
+        {
+          "c": 1,
+          "v": 15,
+          "en": "Some indeed preach Christ even out of envy and strife, and some also out of good will.",
+          "mk": "Некои, навистина, од завист и желби за кавга, а други од добра волја Го проповедаа Христос:"
+        },
+        {
+          "c": 1,
+          "v": 16,
+          "en": "The former insincerely preach Christ from selfish ambition, thinking that they add affliction to my chains;",
+          "mk": "едни Го проповедаат Христа од желба да се препираат, неискрено, мислејќи дека ја наголемуваат тежината на моите окови."
+        },
+        {
+          "c": 1,
+          "v": 17,
+          "en": "but the latter out of love, knowing that I am appointed for the defense of the Good News.",
+          "mk": "А другите, пак, проповедаат од љубов, знаејќи дека јас сум поставен да го бранам Евангелието."
+        },
+        {
+          "c": 1,
+          "v": 18,
+          "en": "What does it matter? Only that in every way, whether in pretense or in truth, Christ is proclaimed. I rejoice in this, yes, and will rejoice.",
+          "mk": "Но, што од тоа? Како и да е, било дволично или искрено, Христос се проповеда; затоа се радувам и ќе се радувам."
+        },
+        {
+          "c": 1,
+          "v": 19,
+          "en": "For I know that this will turn out to my salvation through your prayers and the supply of the Spirit of Jesus Christ,",
+          "mk": "Зашто знам дека тоа ќе ми послужи за спасение со вашата молитва и преку дејството на Духот на Исус Христос,"
+        },
+        {
+          "c": 1,
+          "v": 20,
+          "en": "according to my earnest expectation and hope, that I will in no way be disappointed, but with all boldness, as always, now also Christ will be magnified in my body, whether by life or by death.",
+          "mk": "како што очекувам со нетрпение и се надевам дека во ништо нема да се посрамам, но со сета моја храброст, како секогаш, така и сега, ќе се возвеличи Христос во моето тело – било со живот, било со смрт."
+        },
+        {
+          "c": 1,
+          "v": 21,
+          "en": "For to me to live is Christ, and to die is gain.",
+          "mk": "За мене, „да се живее“ значи Христос, а „да се умре“ – придобивка."
+        },
+        {
+          "c": 1,
+          "v": 22,
+          "en": "But if I live on in the flesh, this will bring fruit from my work; yet I don’t know what I will choose.",
+          "mk": "Ако, пак, живеењето мое во тело ми придонесува плод на делото, тогаш што да одберам не знам."
+        },
+        {
+          "c": 1,
+          "v": 23,
+          "en": "But I am hard pressed between the two, having the desire to depart and be with Christ, which is far better.",
+          "mk": "Измачуван сум и од едното, и од другото: сакам да заминам и да бидам со Христа, бидејќи тоа е многу подобро;"
+        },
+        {
+          "c": 1,
+          "v": 24,
+          "en": "Yet to remain in the flesh is more needful for your sake.",
+          "mk": "но да останам во телото е попотребно за вас."
+        },
+        {
+          "c": 1,
+          "v": 25,
+          "en": "Having this confidence, I know that I will remain, yes, and remain with you all for your progress and joy in the faith,",
+          "mk": "Уверен во тоа, знам дека ќе останам и ќе пребивам со сите вас за ваш напредок и радост на верата,"
+        },
+        {
+          "c": 1,
+          "v": 26,
+          "en": "that your boasting may abound in Christ Jesus in me through my presence with you again.",
+          "mk": "та пофалбата ваша во Христос Исус да се умножува преку мене, кога повторно ќе дојдам кај вас."
+        },
+        {
+          "c": 1,
+          "v": 27,
+          "en": "Only let your way of life be worthy of the Good News of Christ, that whether I come and see you or am absent, I may hear of your state, that you stand firm in one spirit, with one soul striving for the faith of the Good News;",
+          "mk": "Живејте само достојно за Христовото Евангелие, та, ако дојдам и ве видам, или пак во отсуство слушнам за вас дека стоите во еден дух, борејќи се еднодушно за верата на Евангелието,"
+        },
+        {
+          "c": 1,
+          "v": 28,
+          "en": "and in nothing frightened by the adversaries, which is for them a proof of destruction, but to you of salvation, and that from God.",
+          "mk": "и во ништо не се плашите од противниците; тоа е знак за нивната погибел, а за вашето спасение, и тоа е од Бога."
+        },
+        {
+          "c": 1,
+          "v": 29,
+          "en": "Because it has been granted to you on behalf of Christ, not only to believe in him, but also to suffer on his behalf,",
+          "mk": "Зашто вам ви се даде дар поради Христос не само да верувате во Него, туку и да страдате за Него,"
+        },
+        {
+          "c": 1,
+          "v": 30,
+          "en": "having the same conflict which you saw in me and now hear is in me.",
+          "mk": "борејќи се со истата борба, каква што видовте во мене и сега слушате за мене."
+        }
+      ],
+      "commentary": {
+        "en": "**Chains that spread the Gospel.** You would expect Paul’s imprisonment to stop the Gospel. Instead, it “turned out for the furtherance of the gospel”. The whole palace guard knows he is in chains “for Christ”, and other believers have become bolder. God can use even the worst situation for good.\n\n**Mixed motives.** Some were preaching Christ out of “envy and strife”, hoping to annoy Paul; others “from good will”. Paul’s reaction is astonishing: “What then? Only that in every way, whether in pretense or in truth, Christ is preached; and in this I rejoice.” He does not care about his own reputation, only that Christ is known. St John Chrysostom admires how Paul, even when forced to speak of great things, keeps his humility.\n\n**Not ashamed.** Paul expects deliverance “through your prayer and the supply of the Spirit of Jesus Christ”. Whether he lives or dies, he wants Christ to be “magnified in my body”.\n\n**The heart of the letter.** “For to me, to live is Christ, and to die is gain.” Chrysostom paraphrases Paul: “To me, he says, to live is Christ; if you will enquire of my life, it is He.” Ask most people what their life is about and they will say: my career, my family, my sport, my future. Paul says: Christ. And if life is Christ, death cannot be a loss; it only brings you closer to Him.\n\n**Torn between two.** Paul honestly does not know which to choose: “to depart and be with Christ, which is far better”, or to stay and help them. He chooses to stay for their sake, “for your progress and joy of faith”. Notice what this says about death for a Christian: to depart is to “be with Christ”. The Orthodox Church calls the death of a saint his “falling asleep” and celebrates it as a birthday into heaven.\n\n**Worthy citizens.** “Only let your conduct be worthy of the gospel of Christ.” The word for “conduct” here is about living as a citizen. Philippi was a Roman colony and proud of it; the Christians there are citizens of heaven first. Paul wants them to stand “in one spirit, with one mind striving together for the faith”, “not in any way terrified by your adversaries”. And he adds something surprising: “to you it has been granted on behalf of Christ, not only to believe in Him, but also to suffer for His sake.” Suffering for Christ is called a gift.\n\n**Chains that became a megaphone for the Gospel.** Friends in Philippi were worried sick that Paul's arrest in Rome had wrecked the Christian mission. Paul writes back to turn their fear into wonder: \"What has happened to me has really served to advance the gospel!\" Because he was chained around the clock to soldiers of the imperial Praetorian Guard—who rotated shifts every few hours—the elite troops of Caesar's own palace heard Paul praying, dictating letters, and speaking of Jesus, until the whole guard knew his chains were for Christ! Even better, seeing Paul's calm courage emboldened most of the local Roman Christians to preach the word of God without fear. St John Chrysostom marvels at God's irony: the devil tried to silence the Gospel by locking Paul up, and instead handed him a captive audience inside the emperor's own household!\n\n**Rejoicing even when rivals act from petty motives.** Paul mentions a painful reality that still happens today: some preachers in Rome proclaimed Christ from goodwill and love, while others preached out of envy and rivalry, hoping to stir up extra trouble for Paul in prison. How does Paul respond? With breathtaking largeness of heart: \"What then? Only that in every way, whether in pretence or in truth, Christ is proclaimed, and in that I rejoice!\" St Theophylact of Ochrid clarifies that these rivals were not preaching heresy (which Paul fiercely opposed in Galatians), but preaching the true Christ with selfish personal motives; Paul refuses to let wounded ego steal his joy whenever Christ's name is made known.\n\n**\"For to me to live is Christ, and to die is gain.\"** Then Paul opens the deepest window into his soul—a sentence that has steadied martyrs and ordinary believers for two thousand years: \"For to me to live is Christ, and to die is gain.\" St John Chrysostom asks us to pause and feel the sheer freedom of those words: how can any tyrant threaten a person for whom life means serving Christ and death means going straight into Christ's arms?! Paul feels genuinely torn between two good desires: his personal longing is \"to depart and be with Christ, for that is far better\"—proving, as St John of Damascus notes, that the souls of the righteous enter conscious, joyful communion with Christ right after death!—yet out of pure love he knows it is more necessary for the Philippians that he stay alive in the flesh to help their progress and joy in the faith.\n\n**Living as worthy citizens of heaven's colony.** Philippi was proud of its Roman citizenship, so Paul deliberately chooses a civic verb (*politeuesthe*): \"Let your manner of life—your citizenship!—be worthy of the gospel of Christ.\" Stand firm in one spirit, strive side by side without fear of opponents, and remember that suffering for Christ is not a cruel accident—it has been \"granted\" as a gift of honour alongside believing in Him.\n\n**Steadiness when life feels upside down.** St Basil the Great notes that Paul's example frees us from panic whenever plans collapse: whether through freedom or chains, health or trial, Christ can be magnified in our bodies when our deepest loyalty belongs to Him alone.\n\n**Living it.** At an Orthodox funeral we sing “Memory eternal” and pray for the departed, but we also know that for the faithful, to die is gain. The saints we venerate, like St Nicholas, whose feast was celebrated this month, are not dead heroes from the past. They are alive in Christ and pray for us.\n\n**Everyday example.** Try finishing this sentence honestly: “For me, to live is ___.” Whatever you put in the blank is what you will be devastated to lose. Grades, a relationship, a career, money and fitness are all good gifts, but they make poor gods. Only when Christ fills the blank does the second half become true: to die is gain.",
+        "mk": "**Окови што го шират Евангелието.** Би очекувал затворањето на Павле да го запре Евангелието. Наместо тоа, тоа придонесе за напредокот на Евангелието. Целата царска стража знае дека тој е во окови „заради Христос“, а другите верници станаа похрабри. Бог може да ја искористи и најлошата ситуација за добро.\n\n**Различни побуди.** Некои Го проповедале Христос од завист и караница, надевајќи се да го нервираат Павле; други од добра волја. Реакцијата на Павле е зачудувачка: што од тоа? Само на секаков начин, било привидно или вистински, Христос да се проповеда; и на тоа се радувам. Не му е грижа за сопствениот углед, туку само Христос да биде познат. Св. Јован Златоуст се восхитува како Павле, дури и кога е принуден да зборува за големи работи, го чува своето смирение.\n\n**Не се срамам.** Павле очекува избавување преку нивната молитва и помошта на Духот на Исус Христос. Без разлика дали ќе живее или ќе умре, сака Христос да се возвеличи во неговото тело.\n\n**Срцето на посланието.** „За мене, ‚да се живее‘ значи Христос, а ‚да се умре‘ – придобивка.“ Златоуст го парафразира Павле: ако ме прашаш за мојот живот, мојот живот е Тој. Прашај ги повеќето луѓе за што е нивниот живот и ќе кажат: мојата кариера, моето семејство, мојот спорт, мојата иднина. Павле вели: Христос. А ако животот е Христос, смртта не може да биде загуба; таа само те доближува до Него.\n\n**Растргнат меѓу двете.** Павле искрено не знае што да избере: да замине и да биде со Христос, што е многу подобро, или да остане и да им помогне. Избира да остане заради нив, за нивниот напредок и радоста на верата. Забележи што кажува ова за смртта на христијанинот: да заминеш значи да бидеш „со Христос“. Православната Црква смртта на светителот ја нарекува „упокојување“ и ја слави како роденден за небото.\n\n**Достојни граѓани.** Само живејте достојно на Христовото Евангелие. Зборот за „живејте“ тука означува живот како граѓанин. Филипи бил римска колонија и бил горд на тоа; христијаните таму најнапред се граѓани на небото. Павле сака да стојат во еден дух, едномислено борејќи се за верата, и во ништо да не се плашат од противниците. И додава нешто изненадувачко: вам ви е дарувано заради Христос не само да верувате во Него, туку и да страдате за Него. Страдањето за Христос се нарекува дар.\n\n**Окови што станаа разглас за Евангелието.** Верниците во Филипи биле многу загрижени дека апсењето на Павле во Рим ќе ја запре мисијата. Павле им одговара за да го претвори нивниот страв во восхит: „Она што ми се случи уште повеќе придонесе за напредок на Евангелието!“ Бидејќи бил постојано врзан со синџир за војниците на царската преторијанска гарда, кои се менувале на смени, елитните војници на самиот император слушале како Павле се моли и зборува за Исуса, па целата гарда разбрала дека неговите окови се за Христа! Уште повеќе, неговата храброст ги охрабрила браќата во Рим смело и без страв да го проповедаат Божјото слово. Свети Јован Златоуст се восхитува на Божјата промисла: непријателот сакал да го замолчи Евангелието, а наместо тоа му довел слушатели од самиот царски двор!\n\n**Радост дури и кога другите дејствуваат од завист.** Павле споменува болна стварност: некои во Рим го проповедаат Христа од љубов, а други од завист и соперништво, мислејќи дека ќе му додадат мака во оковите. Како реагира Павле? Со неверојатна широчина на срцето: „Но што? Само нека се проповеда Христос на секој начин, било привидно, било искрено — и на тоа се радувам!“ Свети Теофилакт Охридски појаснува дека овие луѓе не проповедале ерес, туку вистинскиот Христос со себични побуди; Павле не дозволува повредената суета да му ја украде радоста кога се слави името Христово.\n\n**„За мене животот е Христос, а смртта — добивка.“** Потоа Павле го отвора најдлабокото место на својата душа со зборови што со векови ги крепеле мачениците и сите верници: „За мене животот е Христос, а смртта е добивка.“ Златоуст прашува: со што може да го уплаши некој тиранин човекот кому животот му е служење на Христа, а смртта средба со Него?! Павле искрено се колеба меѓу две желби: лично копнее „да си замине и да биде со Христа, зашто тоа е многу подобро“ — што, како што истакнува Свети Јован Дамаскин, покажува дека душите на праведниците веднаш по смртта влегуваат во свесно, радосно заедништво со Христа — но од љубов знае дека за Филипјаните е покорисно да остане во телото заради нивниот напредок во верата.\n\n**Достојни граѓани на небесното Царство.** Филипи се гордеел со своето римско граѓанство, па Павле намерно ги повикува да живеат како достојни граѓани на Евангелието Христово: да стојат цврсто во еден дух, еднодушно да се борат за верата без страв од противниците.\n\n**Страдањето за Христа како почесен дар.** Павле ги теши верниците потсетувајќи ги дека не им е дарувано само да веруваат во Христа, туку и да страдаат за Него. Свети Василиј Велики забележува дека кога тешкотиите заради верата ги гледаме не како несреќа, туку како знак на верност кон Господа, стравот исчезнува и срцето се исполнува со тивка, непобедлива храброст. Свети Григориј Богослов забележува дека Павловиот пример нè ослободува од паника кога плановите се рушат: дали преку слобода или преку искушение, Христос се прославува во нашиот живот секогаш кога стоиме еднодушно во верата и љубовта, без страв пред тешкотиите на овој свет.\n\n**Како да се живее.** На православниот погреб пееме „Вечна памет“ и се молиме за починатите, но знаеме и дека за верните смртта е придобивка. Светителите што ги почитуваме, како Св. Никола, чиј празник го прославивме овој месец, не се мртви херои од минатото. Тие се живи во Христос и се молат за нас.\n\n**Пример од секојдневието.** Обиди се искрено да ја довршиш оваа реченица: „За мене животот е ___.“ Што и да ставиш во празното место, тоа е она чија загуба би те уништила. Оценките, врската, кариерата, парите и кондицијата се добри дарови, но лоши богови. Само кога Христос ќе го пополни празното место, вториот дел станува вистина: смртта е придобивка."
+      },
+      "think": {
+        "en": "If you honestly finished the sentence “For me, to live is ___”, what would you write, and what would need to change for the answer to be “Christ”?",
+        "mk": "Ако искрено ја довршиш реченицата „За мене животот е ___“, што би напишал, и што би требало да се промени за одговорот да биде „Христос“?"
+      }
+    },
+    {
+      "id": "PHP-2-1",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 1
+      },
+      "end": {
+        "c": 2,
+        "v": 11
+      },
+      "reference": {
+        "en": "Philippians 2:1–11",
+        "mk": "Филипјаните 2,1–11"
+      },
+      "heading": {
+        "en": "The Humility of Christ",
+        "mk": "Единство во понизноста"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "en": "If therefore there is any exhortation in Christ, if any consolation of love, if any fellowship of the Spirit, if any tender mercies and compassion,",
+          "mk": "И така, ако во Христос има некаква утеха, ако има некаков поттик од љубовта, ако има некакво заедништво со Духот, ако има некое милосрдие и сострадание,"
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "en": "make my joy full by being like-minded, having the same love, being of one accord, of one mind;",
+          "mk": "исполнете ја мојата радост: бидете со една мисла, бидејќи имате една и иста љубов, и бидете еднодушни и едномислени;"
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "en": "doing nothing through rivalry or through conceit, but in humility, each counting others better than himself;",
+          "mk": "не правете ништо од честољубие или за празна слава, но од понизност сметајте се еден друг за погорен од себеси!"
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "en": "each of you not just looking to his own things, but each of you also to the things of others.",
+          "mk": "Не грижете се секој само за себе, туку и за другите!"
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "en": "Have this in your mind, which was also in Christ Jesus,",
+          "mk": "Бидејќи вие треба да ги имате истите мисли, што ги има Исус Христос,"
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "en": "who, existing in the form of God, didn’t consider equality with God a thing to be grasped,",
+          "mk": "Кој, иако беше во Божји лик, не сметаше дека треба да го искористи тоа што е еднаков со Бога;"
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "en": "but emptied himself, taking the form of a servant, being made in the likeness of men.",
+          "mk": "но Сам Себе се понизи, земајќи лик на слуга се изедначи со луѓето и по изглед се покажа како човек;"
+        },
+        {
+          "c": 2,
+          "v": 8,
+          "en": "And being found in human form, he humbled himself, becoming obedient to the point of death, yes, the death of the cross.",
+          "mk": "Сам Себе се понизи, послушен сѐ до самата смрт, смрт на крст."
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "en": "Therefore God also highly exalted him, and gave to him the name which is above every name,",
+          "mk": "Па затоа и Бог Го превозвиши и Му даде име што е над секое име,"
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "en": "that at the name of Jesus every knee should bow, of those in heaven, those on earth, and those under the earth,",
+          "mk": "та во името на Исус да се поклони секое колено на сѐ што е небесно, земно и подземно,"
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "en": "and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.",
+          "mk": "и секој јазик да исповеда дека Исус Христос е Господ, за слава на Бог Отецот."
+        }
+      ],
+      "commentary": {
+        "en": "**Make my joy complete.** Paul piles up reasons: if there is any “consolation in Christ”, any “comfort of love”, any “fellowship of the Spirit”, then be “like-minded, having the same love, being of one accord, of one mind”. The Philippians were a good church, but some members were quarrelling (see 4:2). Unity matters so much to Paul that he says it will “fulfill my joy”.\n\n**Others first.** “Let nothing be done through selfish ambition or conceit, but in lowliness of mind let each esteem others better than himself.” This does not mean pretending you are worthless. It means treating others as more important, looking out “for the interests of others” and not only your own.\n\n**The mind of Christ.** “Let this mind be in you which was also in Christ Jesus.” Then Paul quotes or composes one of the most important passages about Christ in the whole New Testament, often called the hymn of His self-emptying (kenosis).\n\n**Equal with God.** Christ, “being in the form of God, did not consider it robbery to be equal with God”. He is truly God, equal to the Father. St John Chrysostom explains that Christ did not cling to His glory as if He had grabbed it: “He did not refuse to lay it aside, as one who had usurped it, but since He had it as His own by nature, since it could never be parted from Him, He hid it.” Someone who stole a crown would never dare take it off; the true King can lay aside His robes without fear of losing who He is.\n\n**Down and down.** He “made Himself of no reputation”, literally “emptied Himself”, “taking the form of a bondservant, and coming in the likeness of men”. Then lower still: “He humbled Himself and became obedient to the point of death, even the death of the cross.” God became a servant; the Lord of life accepted the most shameful death. Chrysostom stresses against the heretics of his day that “form of a servant” means a real human nature, just as “form of God” means real divinity. Christ is one Person, fully God and fully man.\n\n**Raised up.** “Therefore God also has highly exalted Him and given Him the name which is above every name, that at the name of Jesus every knee should bow.” The way up is down. Christ’s humility leads to glory, and so does ours.\n\n**A heartfelt plea for unity before the greatest hymn in Paul.** Chapter two opens with four tender \"ifs\" that assume the answer is already \"Yes!\": if there is any encouragement in Christ, any comfort from love, any participation in the Spirit, any affection and sympathy—then \"complete my joy by being of the same mind, having the same love, being in full accord and of one mind.\" How does a community actually achieve that harmony? Paul diagnoses the two poisons that wreck every parish, family, and friendship—selfish ambition and empty conceit—and prescribes the single cure: \"In humility count others more significant than yourselves. Let each of you look not only to his own interests, but also to the interests of others.\" St John Chrysostom observes that humility is not fake self-hatred; it is the quiet freedom to stop obsessively defending your own status so you can genuinely care for the person standing next to you.\n\n**The great hymn of Christ's *kenosis* (self-emptying).** To show us what this mindset looks like in flesh and blood, Paul quotes one of the earliest liturgical hymns of the Church—a passage Orthodox theology treasures as the cornerstone of Christology! \"Have this mind among yourselves, which is yours in Christ Jesus, who, though He was in the *form of God*, did not count equality with God a thing to be grasped, but *emptied Himself*, by taking the *form of a servant*, being born in the likeness of men.\" St Athanasius the Great, St Gregory the Theologian, and St John Chrysostom explain every word with crystal precision: \"form of God\" (*morphe Theou*) means the full, true divine nature—Christ was eternally God, equal with the Father! Yet unlike Adam (who greedily snatched at godhood through pride), the eternal Son did not cling selfishly to His heavenly glory. Instead, He *emptied Himself* (*ekenosen*)—not by ceasing to be God, which is impossible, but by veiling His divine majesty and freely taking on our full human nature as a humble servant!\n\n**Down to the death of a Cross—and raised above every name.** Look at the breathtaking downward staircase of love: from eternal equality with God, to taking the form of a servant, to humbling Himself in obedience even unto death, \"even death on a cross\"—the most excruciating, shameful execution in the Roman Empire! And because of that voluntary, self-giving obedience, \"God has highly exalted Him and bestowed on Him the name that is above every name\"—raising and enthroning our very human nature in Christ at the Father's right hand! Notice what Isaiah had reserved exclusively for God Almighty (\"to Me every knee shall bow and every tongue confess\"), Paul now applies directly to Jesus Christ: \"at the name of Jesus every knee should bow, in heaven and on earth and under the earth, and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.\"\n\n**The Orthodox pattern of true greatness.** St Maximus the Confessor points out that this hymn is not only supreme dogma; it is the map of the Christian life. In Christ's Kingdom, the way up is always down—through humble service, quiet obedience, and self-giving love that mirrors our Lord.\n\n**Living it.** This passage (2:5–11) is the Epistle read on the feasts of the Mother of God, such as the Dormition and her Nativity. The Theotokos is the perfect example of a human being who shared the mind of Christ: “Behold the maidservant of the Lord.” Every time you make a prostration in church, you are bending the knee at the name of Jesus.\n\n**Everyday example.** Our culture tells us to promote ourselves, build our brand and never look weak. Christ did the opposite and was exalted. Try a “humility challenge” this week: let someone else take the credit, do a job at home nobody asked you to, or listen in a conversation without trying to top their story. St Nikolai Velimirovich wrote that the humble person is like a valley where all the rain collects: God’s grace flows to the low places.",
+        "mk": "**Исполнете ја мојата радост.** Павле наведува причина по причина: ако има некаква утеха во Христос, некаква утеха на љубовта, некакво заедништво на Духот, тогаш бидете едномислени, имајте иста љубов, бидете едногласни и сложни. Филипјаните биле добра црква, но некои членови се карале (види 4,2). Единството толку му значи на Павле што вели дека тоа ќе ја исполни неговата радост.\n\n**Другите на прво место.** Ништо не правете од суетна желба и празна слава, туку со смирение сметајте ги другите за повисоки од себе. Тоа не значи да се преправаш дека си безвреден. Тоа значи да се однесуваш кон другите како поважни, да се грижиш и за туѓото, а не само за своето.\n\n**Христовиот ум.** Нека биде во вас истата мисла што беше и во Христос Исус. Потоа Павле наведува или составува еден од најважните делови за Христос во целиот Нов Завет, често нарекуван химна за Неговото самоиспразнување (кеноза).\n\n**Еднаков со Бога.** Христос, бидејќи во образ Божји, не сметаше за грабеж да биде еднаков со Бога. Тој е вистински Бог, еднаков со Отецот. Св. Јован Златоуст објаснува дека Христос не се држел до Својата слава како да ја грабнал: не одбил да ја остави настрана како некој што ја присвоил, туку, бидејќи ја имал како Своја по природа и никогаш не можела да се одвои од Него, Он ја сокрил. Оној што украл круна никогаш не би се осмелил да ја симне; вистинскиот Цар може да ја остави настрана Својата облека без страв дека ќе престане да биде тоа што е.\n\n**Сè подолу.** Тој Се понизи, буквално „Се испразни Себеси“, примајќи образ на слуга и станувајќи сличен на луѓето. Па уште подолу: Се смири Себеси, бидејќи послушен до смрт, и тоа смрт на крст. Бог стана слуга; Господарот на животот прифати најсрамна смрт. Златоуст нагласува, против еретиците од своето време, дека „образ на слуга“ значи вистинска човечка природа, исто како што „образ Божји“ значи вистинско божество. Христос е една Личност, совршен Бог и совршен човек.\n\n**Возвишен.** Затоа и Бог Го возвиши и Му даде име, кое е над секое име, за пред името Исусово да се поклони секое колено. Патот нагоре води надолу. Христовото смирение води кон слава, а така е и со нашето.\n\n**Топол повик за единство пред највеличествената химна кај Павле.** Второто поглавје започнува со четири нежни прашања: ако има некаква утеха во Христа, некакво охрабрување од љубовта, некакво заедништво на Духот и милосрдие — тогаш „исполнете ја мојата радост: бидете едномислени, имајте иста љубов, бидете еднодушни“. Како се постигнува таа хармонија? Павле ги разоткрива двата отрова што ги расипуваат сите заедници — себичното соперништво и празната суета — и го дава единствениот лек: „Во смирение сметајте ги другите поголеми од себе; нека не се грижи секој само за своето, туку и за она што е на другите.“ Свети Јован Златоуст објаснува дека смирението не е лажно понижување, туку слобода да престанеш опсесивно да го браниш сопственото его за вистински да се грижиш за ближниот.\n\n**Величествената химна за Христовото самоиспразнување (*кенозис*).** За да ни покаже како изгледа ова смирение на дело, Павле ја наведува една од најраните црковни химни — камен-темелник на православното богословие! „Имајте го во себе истото расположение што беше и во Христа Исуса, Кој, иако беше во *обличје Божјо*, не го сметаше за грабеж тоа што е еднаков со Бога, туку *се испразни Себеси*, земајќи *обличје на слуга* и станувајќи сличен на луѓето.“ Свети Атанасиј Велики, Свети Григориј Богослов и Златоуст јасно објаснуваат: „обличје Божјо“ значи полна божествена природа — Христос е вечно Бог, еднаков со Отецот! За разлика од Адам, кој гордо посегна по божественост, Синот не се држеше себично за Својата слава, туку *се испразни* — не губејќи ја Својата божественост, туку смирено примајќи ја нашата целосна човечка природа како слуга!\n\n**Сè до смрт на крст — и воздигнат над секое име.** Погледнете го скалилото на љубовта надолу: од вечна еднаквост со Бога, до обличје на слуга, до послушност дури до смрт, „и тоа смрт на крст“ — најсрамната казна во римскиот свет! Токму затоа Бог високо Го воздигна и Му даде Име што е над секое име, вознесувајќи ја во Него и нашата човечка природа оддесно на Отецот! Она што пророкот Исаија му го припишуваше единствено на Семоќниот Бог, Павле го применува на Исуса Христа: „пред името Исусово да се превие секое колено на небесните, земните и подземните, и секој јазик да исповеда дека Исус Христос е Господ, за слава на Бога Отецот.“\n\n**Православниот пат кон вистинската величина.** Свети Максим Исповедник истакнува дека оваа химна не е само возвишена догма, туку жива карта на христијанскиот живот. Во Христовото Царство патот нагоре секогаш води надолу — преку смирение, послушност и љубов што не бара свое.\n\n**Исповедање на Христа во молитва и дело.** Секојпат кога се поклонуваме пред името Исусово на Литургијата и го изговараме со вера во нашите секојдневни молитви, ние сме повикани со своите постапки — кротост, простување и несебично служење — да покажеме дека навистина го носиме Христовото смирение во нашето срце. Токму затоа Црквата ја пее оваа возвишена тајна на Христовото самоиспразнување како наш секојдневен патоказ: кога ги ставаме другите пред себе и се откажуваме од гордоста, во нашиот дом и парохија се вселува мирот на Оној Кој од љубов слезе на земјата и се вознесе над небесата.\n\n**Како да се живее.** Овој дел (2,5–11) е Апостолот што се чита на празниците на Богородица, како Успение и Мала Богородица. Богородица е совршен пример на човек што го имал Христовиот ум: „Еве ја слугинката Господова.“ Секој пат кога правиш метанија во црквата, го превиткуваш коленото пред името Исусово.\n\n**Пример од секојдневието.** Нашата култура нѐ учи да се промовираме себеси, да градиме свој бренд и никогаш да не изгледаме слаби. Христос направи спротивно и беше возвишен. Пробај „предизвик на смирение“ оваа недела: дозволи некој друг да ја земе заслугата, направи работа дома што никој не ти ја побарал, или слушај во разговор без да се обидуваш да ја надминеш нечија приказна. Св. Николај Велимировиќ пишувал дека смирениот човек е како долина во која се собира сиот дожд: Божјата благодат тече кон ниските места."
+      },
+      "think": {
+        "en": "In what situation this week could you choose to “esteem others better than yourself”, and what might it cost you?",
+        "mk": "Во која ситуација оваа недела би можел да избереш да ги сметаш „другите за повисоки од себе“, и што би те чинело тоа?"
+      }
+    },
+    {
+      "id": "PHP-2-12",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 12
+      },
+      "end": {
+        "c": 2,
+        "v": 18
+      },
+      "reference": {
+        "en": "Philippians 2:12–18",
+        "mk": "Филипјаните 2,12–18"
+      },
+      "heading": {
+        "en": "Lights in the World",
+        "mk": "Задача на христијаните"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 12,
+          "en": "So then, my beloved, even as you have always obeyed, not only in my presence, but now much more in my absence, work out your own salvation with fear and trembling.",
+          "mk": "Затоа, возљубени мои, како што секогаш ме слушавте, не само во мое присуство, туку многу повеќе сега, кога сум отсутен, со страв и трепет градете го своето спасение,"
+        },
+        {
+          "c": 2,
+          "v": 13,
+          "en": "For it is God who works in you both to will and to work for his good pleasure.",
+          "mk": "зашто Бог е Оној Кој во вас прави да сакате и да дејствувате според Неговата добра волја."
+        },
+        {
+          "c": 2,
+          "v": 14,
+          "en": "Do all things without complaining and arguing,",
+          "mk": "Правете сѐ без мрморење и двоумење,"
+        },
+        {
+          "c": 2,
+          "v": 15,
+          "en": "that you may become blameless and harmless, children of God without defect in the middle of a crooked and perverse generation, among whom you are seen as lights in the world,",
+          "mk": "за да бидете прави и чисти, непорочни чеда Божји, сред изопачено и развратно поколение, во кое светите како светила во светот,"
+        },
+        {
+          "c": 2,
+          "v": 16,
+          "en": "holding up the word of life, that I may have something to boast in the day of Christ that I didn’t run in vain nor labor in vain.",
+          "mk": "држејќи се за словото на животот, за моја гордост во денот Христов, дека не трчав напразно и не се трудев напразно."
+        },
+        {
+          "c": 2,
+          "v": 17,
+          "en": "Yes, and if I am poured out on the sacrifice and service of your faith, I am glad and rejoice with you all.",
+          "mk": "Но, иако се излевам како жртва леаница и за служба на вашата вера, се радувам сам и се радувам со сите вас."
+        },
+        {
+          "c": 2,
+          "v": 18,
+          "en": "In the same way, you also should be glad and rejoice with me.",
+          "mk": "Така исто радувајте се и вие и зарадувајте ме!"
+        }
+      ],
+      "commentary": {
+        "en": "**Work out your salvation.** “Work out your own salvation with fear and trembling; for it is God who works in you both to will and to do for His good pleasure.” This pair of verses is the clearest statement in Scripture of what the Orthodox Church calls synergy. God works in us; we work it out. Not “work for” your salvation, as if earning it, but “work out”, like a gym workout that builds what is already given. “Fear and trembling” is not terror but awe. St John Chrysostom says: “If this be your thought continually, you will continually be in fear and trembling, forasmuch as you are standing beside the King.”\n\n**No grumbling.** “Do all things without complaining and disputing.” Paul is remembering Israel in the desert, who grumbled constantly despite God’s miracles. Complaining is a quiet form of ingratitude; it poisons a community.\n\n**Shining like stars.** The goal is to be “blameless and harmless, children of God without fault in the midst of a crooked and perverse generation, among whom you shine as lights in the world”. The darker the night, the brighter the stars appear. Christians are not meant to hide from a messy world, but to shine in it.\n\n**Holding fast the word of life.** Like a lighthouse keeper holding up a lamp, Christians hold out “the word of life” to people who are lost at sea. Paul hopes to rejoice on the last day that he did not “run in vain”.\n\n**A drink offering.** Paul pictures his possible death as a “drink offering”, wine poured out over a sacrifice in the Temple. Their faith is the sacrifice; his life poured out is the final touch. And even facing death, he says: “I am glad and rejoice with you all. For the same reason you also be glad and rejoice with me.”\n\n**Synergy in one unforgettable sentence.** Directly after praising Christ's humble obedience, Paul writes one of the clearest summaries of Orthodox *synergy* (human-divine cooperation) in the entire Bible: \"Work out your own salvation with fear and trembling, for it is God who works in you, both to will and to work for His good pleasure.\" Notice how both halves need each other! St John Chrysostom explains: if God does everything mechanically without our effort, why would Paul command us to \"work out\" our salvation with reverent awe? Yet if we could save ourselves by human willpower alone, why would Paul add \"for it is God who works in you\"? Together, they form the living heartbeat of Orthodox spirituality: God supplies the grace, inspires the desire, and empowers the action, while we freely respond with humble, diligent faithfulness—never complacent, yet never terrified, because our Father is actively working right inside us!\n\n**Shining like stars by dropping grumbling and arguing.** You might expect Paul's next command to be something dramatic like moving mountains or working miracles—yet look at what he actually says: \"Do all things without grumbling or disputing, that you may be blameless and innocent, children of God without blemish in the midst of a crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life.\" St Theophylact of Ochrid smiles at how deeply practical Paul is! Constant complaining, cynicism, and petty bickering are the normal background noise of a dark, self-absorbed world. When Christians choose gratitude, quiet cheerfulness, and peace instead of grumbling—even in dull chores or hard circumstances—they stand out as unmistakably as bright stars shining against a pitch-black night sky!\n\n**Poured out gladly like a drink offering.** Paul closes this section with a moving liturgical image from the Old Testament Temple: when a sacrifice was placed on the altar, a cup of wine was poured out beside it as a \"drink offering\" (*libation*). Paul pictures the Philippians' own faith and faithfulness as the main offering presented to God, and declares that even if his own life-blood is poured out as a drink offering on top of their faith through martyrdom, \"I am glad and rejoice with you all. Likewise you also should be glad and rejoice with me!\" St John Chrysostom notes the extraordinary joy of a true pastor: Paul does not see his possible execution as a tragedy, but as a joyful liturgical offering shared in communion with the flock he loves.\n\n**Living it.** At the Paschal service, the whole church is dark until the priest comes out with the light: “Come, receive the light from the unwaning Light.” Each person lights a candle from the one before. That candle in your hand is Philippians 2:15: you are meant to carry Christ’s light out into the world.\n\n**Everyday example.** Complaining is so normal that we barely notice it: about the weather, the bus, the teacher, the boss, the food. Try a “no complaining” day. Each time you catch yourself, replace it with a thank-you, even a small one. You will be surprised how much brighter you become, and how others notice it. St Seraphim of Sarov said: acquire a peaceful spirit, and thousands around you will be saved.",
+        "mk": "**Изработувајте го своето спасение.** Со страв и трепет изработувајте го своето спасение, зашто Бог е Тој Кој дејствува во вас и да сакате и да постапувате според Неговата благонаклоност. Овој пар стихови е најјасниот израз во Писмото на она што Православната Црква го нарекува синергија. Бог дејствува во нас; ние го изработуваме. Не да го „заработиш“ спасението, туку да го „изработиш“, како вежбање што го зацврстува она што веќе е дадено. „Страв и трепет“ не значи ужас, туку страхопочит. Св. Јован Златоуст вели: ако постојано мислиш на ова, постојано ќе бидеш во страв и трепет, зашто стоиш покрај Царот.\n\n**Без мрморење.** Сè правете без мрморење и двоумење. Павле се сеќава на Израил во пустината, кој постојано мрморел и покрај Божјите чуда. Мрморењето е тивок облик на неблагодарност; тоа ја трује заедницата.\n\n**Сјајте како ѕвезди.** Целта е да бидеме беспрекорни и чисти, непорочни деца Божји среде изопачен и расипан род, во кој светите како светила во светот. Колку е потемна ноќта, толку посветли изгледаат ѕвездите. Христијаните не се повикани да се кријат од неуредниот свет, туку да светат во него.\n\n**Држете го словото на животот.** Како светилничар што крева светилка, христијаните им го подаваат „словото на животот“ на оние што се изгубени на морето. Павле се надева дека на последниот ден ќе се радува што не трчал залудно.\n\n**Возлијание.** Павле својата можна смрт ја замислува како возлијание, вино излеано врз жртвата во Храмот. Нивната вера е жртвата; неговиот излеан живот е последниот допир. И дури пред смртта вели: се радувам и се веселам со сите вас; и вие исто така радувајте се и веселете се со мене.\n\n**Синергијата во една незаборавна реченица.** Веднаш по химната за Христовото смирение, Павле го дава еден од најјасните описи на православната *синергија* (соработка меѓу човекот и Бога) во целото Писмо: „Со страв и трепет градете го своето спасение, зашто Бог е Оној Кој произведува во вас и желба и дело, според Својата добра волја.“ Свети Јован Златоуст објаснува дека обете половини одат неразделно: кога сè би зависело само од Бога без наша волја, Павле не би нè повикал да се трудиме; а кога би можеле сами да се спасиме, не би додал дека Бог дејствува во нас! Бог ја дава благодатта, ја буди добрата желба и ја крепи силата, а ние слободно одговараме со смирен, ревносен труд.\n\n**Светилки во светот без мрморење и расправии.** Човек би очекувал следната заповед да биде нешто спектакуларно, но погледнете што вели Павле: „Правете сè без мрморење и колебање, за да бидете беспрекорни и чисти, непорочни чеда Божји среде расипан и изопачен род, меѓу кои светите како светилки во светот, држејќи го словото на животот.“ Свети Теофилакт Охридски истакнува колку е практична оваа поука! Постојаното жалење, цинизам и ситни кавги се вообичаената бучава на светот. Кога христијаните избираат благодарност, тивка ведрина и мир наместо мрморење, тие светат јасно како ѕвезди на темно ноќно небо!\n\n**Излеан со радост како жртва на жртвеникот.** Павле завршува со литургиска слика од Стариот завет: врз жртвата на жртвеникот се излевало вино како принос. Павле ја гледа самата вера на Филипјаните како главна жртва принесена на Бога и вели дека дури и неговиот живот да биде излеан преку мачеништво врз жртвата на нивната вера, тој се радува и ги повикува да се радуваат заедно со него!\n\n**Радосна верност во малите нешта.** Свети Василиј Велики потсетува дека оваа Павлова поука нè ослободува и од мрзливост и од паника: кога секојдневните обврски ги вршиме без негодување, потпрени на Бога Кој работи во нас, и најобичниот ден станува светла жртва на благодарност и живо сведоштво пред луѓето околу нас. Така, со страв Божји што раѓа будност и со радост што извира од довербата во Божјата помош, ние цврсто го држиме словото на животот. Без мрморење, со чисти раце и благодарно срце, секој верник станува тивка ѕвезда што ги насочува луѓето околу себе кон светлината на Христовото Царство.\n\n**Како да се живее.** На Велигденската служба целата црква е во темнина сè додека свештеникот не излезе со светлината: „Дојдете, примете светлина од невечерната Светлина.“ Секој ја пали својата свеќа од свеќата на оној пред него. Таа свеќа во твојата рака е Филипјаните 2,15: ти си повикан да ја носиш Христовата светлина во светот.\n\n**Пример од секојдневието.** Мрморењето е толку нормално што едвај го забележуваме: за времето, автобусот, наставникот, шефот, храната. Пробај еден ден „без мрморење“. Секој пат кога ќе се фатиш, замени го со „благодарам“, макар и мало. Ќе се изненадиш колку посветол ќе станеш и колку другите ќе го забележат тоа. Св. Серафим Саровски велел: стекни мирен дух, и илјадници околу тебе ќе се спасат."
+      },
+      "think": {
+        "en": "What do you complain about most often, and what would it look like to “shine as a light” in that same situation?",
+        "mk": "За што најчесто мрмориш, и како би изгледало да „светиш како светило“ токму во таа ситуација?"
+      }
+    },
+    {
+      "id": "PHP-2-19",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 19
+      },
+      "end": {
+        "c": 2,
+        "v": 30
+      },
+      "reference": {
+        "en": "Philippians 2:19–30",
+        "mk": "Филипјаните 2,19–30"
+      },
+      "heading": {
+        "en": "Timothy and Epaphroditus",
+        "mk": "Мисиите на Тимотеј и Епафродит"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 19,
+          "en": "But I hope in the Lord Jesus to send Timothy to you soon, that I also may be cheered up when I know how you are doing.",
+          "mk": "А се надевам во Господа Исуса дека наскоро кај вас ќе го пратам Тимотеј, та и јас, откако ќе разберам како сте, да се утешам со духот."
+        },
+        {
+          "c": 2,
+          "v": 20,
+          "en": "For I have no one else like-minded, who will truly care about you.",
+          "mk": "Всушност, немам ниту еден истомисленик, кој толку искрено би се грижел за вас."
+        },
+        {
+          "c": 2,
+          "v": 21,
+          "en": "For they all seek their own, not the things of Jesus Christ.",
+          "mk": "Зашто сите си го бараат своето, а не она на Исус Христос;"
+        },
+        {
+          "c": 2,
+          "v": 22,
+          "en": "But you know that he has proved himself. As a child serves a father, so he served with me in furtherance of the Good News.",
+          "mk": "а неговата опитност е позната; тој, како син на татко, слугуваше заедно со мене при благовестувањето."
+        },
+        {
+          "c": 2,
+          "v": 23,
+          "en": "Therefore I hope to send him at once, as soon as I see how it will go with me.",
+          "mk": "Него, пак, се надевам дека ќе го испратам веднаш, штом ќе дознаам што ќе стане со мене;"
+        },
+        {
+          "c": 2,
+          "v": 24,
+          "en": "But I trust in the Lord that I myself also will come shortly.",
+          "mk": "а се надевам во Господа дека и сам скоро ќе дојдам кај вас."
+        },
+        {
+          "c": 2,
+          "v": 25,
+          "en": "But I thought it necessary to send to you Epaphroditus, my brother, fellow worker, fellow soldier, and your apostle and servant of my need,",
+          "mk": "Сметам дека е потребно кај вас да го испратам братот Епафродит, мој сотрудник и соборец во војувањето, а ваш пратеник и помагач во потребите мои,"
+        },
+        {
+          "c": 2,
+          "v": 26,
+          "en": "since he longed for you all, and was very troubled because you had heard that he was sick.",
+          "mk": "бидејќи тој копнееше да ве види сите вас и многу жалеше што сте чуле дека бил болен."
+        },
+        {
+          "c": 2,
+          "v": 27,
+          "en": "For indeed he was sick nearly to death, but God had mercy on him, and not on him only, but on me also, that I might not have sorrow on sorrow.",
+          "mk": "Зашто тој боледуваше дури до умирање; но Бог го помилува, и не само него, туку и мене, за да не ми се натовари една жалост врз друга."
+        },
+        {
+          "c": 2,
+          "v": 28,
+          "en": "I have sent him therefore the more diligently, that when you see him again, you may rejoice, and that I may be the less sorrowful.",
+          "mk": "Поради тоа го испратив поскоро, та, штом ќе го видите пак, да се израдувате, а јас да бидам помалку нажален."
+        },
+        {
+          "c": 2,
+          "v": 29,
+          "en": "Receive him therefore in the Lord with all joy, and hold such people in honor,",
+          "mk": "Примете го, пак, во Господа со секаква радост, и такви почитувајте,"
+        },
+        {
+          "c": 2,
+          "v": 30,
+          "en": "because for the work of Christ he came near to death, risking his life to supply that which was lacking in your service toward me.",
+          "mk": "бидејќи за Христовото дело тој беше скоро на умирање, не жалејќи го својот живот за да го дополни недостигот на вашата служба кон мене."
+        }
+      ],
+      "commentary": {
+        "en": "**Timothy, a true son.** Paul hopes to send Timothy soon, “for I have no one like-minded, who will sincerely care for your state”. Then a sad line: “all seek their own, not the things which are of Christ Jesus.” Even in the early Church, selfless people were rare. Timothy was one of them.\n\n**Proven character.** “You know his proven character, that as a son with his father he served with me in the gospel.” Timothy was probably still young, perhaps in his twenties, and Paul later tells him, “Let no one despise your youth” (1 Tim 4:12). Proven character is built over time, through faithfulness in hard and boring moments.\n\n**Epaphroditus.** The Philippians had sent Epaphroditus to bring Paul a gift and help him in prison. Paul calls him “my brother, fellow worker, and fellow soldier”. But Epaphroditus fell seriously ill, “sick almost unto death”. Interestingly, Paul, who had healed others, could not simply heal his friend at will. St John Chrysostom comments that the apostles did not work miracles whenever they liked; God sometimes allowed illness so that His servants would stay humble and so that the people would not treat them as gods. “But God had mercy on him, and not only on him but on me also, lest I should have sorrow upon sorrow.”\n\n**Worried about them.** A beautiful detail: Epaphroditus was “distressed because you had heard that he was sick”. He was more worried about their worry than about his own illness.\n\n**Honour such people.** Paul sends him home and says, “Receive him therefore in the Lord with all gladness, and hold such men in esteem; because for the work of Christ he came close to death, not regarding his life.” The Greek word for “not regarding his life” is a gambling term: he risked everything.\n\n**Ordinary heroes.** Like Tychicus in Ephesians, Timothy and Epaphroditus show that the Gospel spread through faithful, ordinary people. The Orthodox Church honours Epaphroditus as one of the Seventy Apostles and remembers him on 8 December, alongside Tychicus.\n\n**Real-life icons of Christ's humility.** Someone reading the soaring hymn of Christ's humility earlier in chapter two might sigh and say, \"That's wonderful for Jesus—He is the Son of God—but can ordinary human beings really live like that?\" Paul immediately answers by pointing to two real, flesh-and-blood friends right in front of the Philippians: Timothy and Epaphroditus! St John Chrysostom notes how wise this pastoral move is: theology comes alive when we see it walking around in real people.\n\n**Timothy: genuine care in a self-centred world.** Paul hopes soon to send Timothy to Philippi so he can be cheered by news of how they are doing. Listen to Paul's heartfelt tribute: \"I have no one like him, who will be genuinely concerned for your welfare. For they all seek their own interests, not those of Jesus Christ.\" What a sobering, honest line! Even in the apostolic era, many people got wrapped up in comfort, personal ambition, or avoiding risk. Timothy stood out not because of flashy charisma, but because of *proven character*—serving beside Paul \"as a son with a father\" in the work of the Gospel, consistently putting Christ and the flock ahead of his own convenience.\n\n**Epaphroditus: risking his life to deliver love.** Next Paul introduces Epaphroditus—the very messenger the Philippians had sent all the way from Macedonia to Rome carrying their financial gift and staying to care for Paul in prison. On that demanding journey, Epaphroditus fell critically ill, coming right to the edge of death! Yet \"God had mercy on him, and not only on him but on me also, lest I should have sorrow upon sorrow.\" Notice two deeply human details that St Theophylact of Ochrid loves here. First, Paul—who healed countless sick people by miracles—did not have a magic wand to heal his own dear co-worker on demand; he prayed, grieved, and thanked God's sovereign mercy when Epaphroditus recovered. Second, while Epaphroditus was recovering, what distressed him most was not his own suffering, but the fact that the Philippians had heard he was sick and were worried about him!\n\n**Honouring quiet, faithful servants.** Paul urges the church in Philippi: \"Receive him in the Lord with all joy, and honour such men, for he nearly died for the work of Christ, risking his life to complete what was lacking in your service to me.\" The Greek verb for \"risking\" (*paraboleusamenos*) literally means gambling or staking one's life on the line! Later in the early Church, a famous brotherhood of Christian caregivers in Alexandria—who nursed plague victims at the risk of their own lives—took their name (*Parabolani*) straight from this verse! In Orthodox parish life, true heroes are often the quiet, unselfish people like Timothy and Epaphroditus who show up, carry practical burdens, and love others without looking for applause.\n\n**Living it.** In every Liturgy we pray “for those who travel by land, by sea and by air, for the sick, the suffering, the captives”. When we pray for the sick, we are doing what the Philippians did for Epaphroditus.\n\n**Everyday example.** Who in your parish quietly serves: the chanter who never misses, the lady who prepares the koliva, the man who fixes the heating? Paul says, “hold such men in esteem”. Thank one of them this Sunday. And ask yourself: could someone say of me what Paul said of Timothy, that I genuinely care about others more than about myself?",
+        "mk": "**Тимотеј, вистински син.** Павле се надева наскоро да го испрати Тимотеј, зашто нема никого со иста душа, кој искрено би се грижел за нив. Потоа една тажна реченица: сите го бараат своето, а не она што е на Исус Христос. Дури и во раната Црква несебичните луѓе биле ретки. Тимотеј бил еден од нив.\n\n**Испитан карактер.** Вие знаете колку е испитан, зашто како син со татко служеше со мене во Евангелието. Тимотеј веројатно бил уште млад, можеби во дваесеттите години, а Павле подоцна ќе му каже: никој да не ја презира твојата младост (1 Тим 4,12). Испитаниот карактер се гради со време, преку верност во тешките и досадните мигови.\n\n**Епафродит.** Филипјаните го испратиле Епафродит да му однесе дар на Павле и да му помага во затворот. Павле го нарекува „мој брат, соработник и соборец“. Но Епафродит тешко се разболел, речиси до смрт. Интересно е што Павле, кој исцелувал други, не можел едноставно по своја волја да го исцели својот пријател. Св. Јован Златоуст коментира дека апостолите не правеле чуда кога ќе посакале; Бог понекогаш допуштал болест за Неговите слуги да останат смирени и за народот да не ги смета за богови. Но Бог се смилува над него, и не само над него, туку и над мене, за да немам тага врз тага.\n\n**Загрижен за нив.** Убав детал: Епафродит бил вознемирен затоа што тие слушнале дека е болен. Повеќе се грижел за нивната загриженост отколку за сопствената болест.\n\n**Почитувајте ги таквите.** Павле го испраќа дома и вели: примете го во Господ со секаква радост и почитувајте ги таквите, зашто заради Христовото дело беше близу до смрт, ризикувајќи го својот живот. Грчкиот збор за „ризикувајќи“ е израз од коцкањето: тој ставил сè на коцка.\n\n**Обични херои.** Како Тихик во Посланието до Ефесјаните, Тимотеј и Епафродит покажуваат дека Евангелието се ширело преку верни, обични луѓе. Православната Црква го почитува Епафродит како еден од Седумдесетте апостоли и го спомнува на 8 декември, заедно со Тихик.\n\n**Живи примери на Христовото смирение.** Читајќи ја величествената химна за Христовото смирение порано во ова поглавје, некој би можел да помисли: „Тоа е прекрасно за Исуса, но дали обични луѓе навистина можат да живеат така?“ Павле веднаш одговара покажувајќи на двајца вистински пријатели: Тимотеј и Епафродит! Свети Јован Златоуст забележува колку е мудар овој потег: богословието оживува кога го гледаме воплотено во реални луѓе.\n\n**Тимотеј: искрена грижа во саможив свет.** Павле се надева наскоро да го испрати Тимотеј во Филипи и дава трогателно сведоштво за него: „Немам никој друг со такво срце, кој искрено ќе се грижи за вас; зашто сите го бараат своето, а не она што е на Исуса Христа.“ Дури и во апостолско време мнозина мислеле на сопствената удобност. Тимотеј се истакнувал не со блескави говори, туку со *испробан карактер* — служејќи покрај Павле „како син со татко“ во Евангелието и ставајќи ги Христа и верниците пред себе.\n\n**Епафродит: жртвување на животот заради љубов.** Потоа Павле го спомнува Епафродит — пратеникот кого Филипјаните го испратиле од Македонија до Рим со својот дар за да му помогне на Павле во затворот. На тој тежок пат Епафродит тешко се разболел, до самата смрт! „Но Бог го помилува, и не само него, туку и мене, за да немам тага врз тага.“ Свети Теофилакт Охридски истакнува два прекрасни човечки детала: дури и Павле не можел автоматски да го исцели својот соработник, туку се молел и Му благодарел на Бога за милоста; а самиот Епафродит најмногу се жалостел не за својата болка, туку затоа што Филипјаните слушнале дека е болен и се грижеле за него!\n\n**Почитување на тивките, верни служители.** Павле ги поттикнува Филипјаните: „Примете го во Господа со сета радост и почитувајте ги таквите, зашто за делото Христово дојде близу до смртта, изложувајќи го својот живот на опасност.“ Во раната Црква, познатото братство на христијани во Александрија кои ги негувале болните од чума ризикувајќи го својот живот, го зело своето име токму од овој Павлов израз!\n\n**Обични херои во животот на парохијата.** Свети Василиј Велики потсетува дека Црквата стои и цвета токму благодарение на тивки, верни души како Тимотеј и Епафродит — луѓе што не бараат пофалби, туку со дело и жртвена љубов ги носат товарите на заедницата. Кога ги почитуваме таквите верни соработници и самите учиме да служиме без пресметка и суета, ние ги носиме во себе истата нежност и пожртвуваност што ги краселе Тимотеј и Епафродит. Во Божјите очи, ниеден тивок чин на верност никогаш не останува заборавен, туку блеска со вечна вредност во Телото Христово.\n\n**Како да се живее.** На секоја Литургија се молиме за патниците по копно, по море и по воздух, за болните, страдалните и заробените. Кога се молиме за болните, го правиме она што Филипјаните го правеле за Епафродит.\n\n**Пример од секојдневието.** Кој во твојата парохија тивко служи: појачот што никогаш не отсуствува, жената што го подготвува житото, човекот што го поправа греењето? Павле вели: почитувајте ги таквите. Заблагодари му на еден од нив оваа недела. И прашај се: дали некој би можел да каже за мене она што Павле го кажа за Тимотеј, дека навистина се грижам за другите повеќе отколку за себе?"
+      },
+      "think": {
+        "en": "Who is an “Epaphroditus” in your parish or family, someone who serves quietly and faithfully, and how could you honour them?",
+        "mk": "Кој е „Епафродит“ во твојата парохија или семејство, некој што тивко и верно служи, и како би можел да му оддадеш почит?"
+      }
+    },
+    {
+      "id": "PHP-3-1",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 1
+      },
+      "end": {
+        "c": 3,
+        "v": 11
+      },
+      "reference": {
+        "en": "Philippians 3:1–11",
+        "mk": "Филипјаните 3,1–11"
+      },
+      "heading": {
+        "en": "All for Christ",
+        "mk": "Сè е загуба заради Христос"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 1,
+          "en": "Finally, my brothers, rejoice in the Lord! To write the same things to you, to me indeed is not tiresome, but for you it is safe.",
+          "mk": "Но, браќа мои, радувајте се во Господа! Зашто мене не ми е здодевно да ви пишувам исти нешта, а за вас тоа значи безбедност."
+        },
+        {
+          "c": 3,
+          "v": 2,
+          "en": "Beware of the dogs; beware of the evil workers; beware of the false circumcision.",
+          "mk": "Чувајте се од кучињата, чувајте се од лошите работници, чувајте се од лажно обрезување,"
+        },
+        {
+          "c": 3,
+          "v": 3,
+          "en": "For we are the circumcision, who worship God in the Spirit, and rejoice in Christ Jesus, and have no confidence in the flesh;",
+          "mk": "зашто вистинското обрезување сме ние, кои со Духот Му служиме на Бога и се гордееме со Христос Исус, и не се надеваме на телото,"
+        },
+        {
+          "c": 3,
+          "v": 4,
+          "en": "though I myself might have confidence even in the flesh. If any other man thinks that he has confidence in the flesh, I yet more:",
+          "mk": "иако јас можам да се надевам и на телото. Ако некој друг мисли дека може да се надева на телото, тогаш уште повеќе можам да се надевам јас,"
+        },
+        {
+          "c": 3,
+          "v": 5,
+          "en": "circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; concerning the law, a Pharisee;",
+          "mk": "кој сум обрезан во осмиот ден, од родот Израилев, од Венијаминовото колено, Евреин од Евреите, по законот фарисеј,"
+        },
+        {
+          "c": 3,
+          "v": 6,
+          "en": "concerning zeal, persecuting the assembly; concerning the righteousness which is in the law, found blameless.",
+          "mk": "по ревност – гонител на Божјата Црква, според правдата на Законот – беспрекорен."
+        },
+        {
+          "c": 3,
+          "v": 7,
+          "en": "However, I consider those things that were gain to me as a loss for Christ.",
+          "mk": "Но тоа што беше за мене придобивка, поради Христос го сметав за загуба."
+        },
+        {
+          "c": 3,
+          "v": 8,
+          "en": "Yes most certainly, and I count all things to be a loss for the excellency of the knowledge of Christ Jesus, my Lord, for whom I suffered the loss of all things, and count them nothing but refuse, that I may gain Christ",
+          "mk": "Затоа, сметам дека и сѐ друго е загуба спрема преважното познание на Христос Исус, мојот Господ, поради Кого се одреков од сѐ, и сѐ сметам за отпад, само за да Го придобијам Христос,"
+        },
+        {
+          "c": 3,
+          "v": 9,
+          "en": "and be found in him, not having a righteousness of my own, that which is of the law, but that which is through faith in Christ, the righteousness which is from God by faith,",
+          "mk": "и да се најдам во Него, не со својата праведност стекната од Законот, туку со придобивката преку верата во Христа, односно со праведноста од Бога преку верата;"
+        },
+        {
+          "c": 3,
+          "v": 10,
+          "en": "that I may know him and the power of his resurrection, and the fellowship of his sufferings, becoming conformed to his death,",
+          "mk": "за да Го познаам Него, и силата на Неговото воскресение, и учеството во Неговите страдања, грижејќи се мојата смрт да биде слична со Неговата,"
+        },
+        {
+          "c": 3,
+          "v": 11,
+          "en": "if by any means I may attain to the resurrection from the dead.",
+          "mk": "та некако да го достигнам воскресението на мртвите."
+        }
+      ],
+      "commentary": {
+        "en": "**Rejoice in the Lord.** “Finally, my brethren, rejoice in the Lord.” Paul is still in prison, still facing possible death, and still the word is joy. Christian joy is not the same as being happy because things are going well. It is rooted “in the Lord”, so circumstances cannot take it away.\n\n**Beware.** Then Paul’s tone changes sharply: “Beware of dogs, beware of evil workers, beware of the mutilation!” He means the same kind of teachers he fought in Galatians, who insisted Gentiles be circumcised. True circumcision, he says, belongs to those “who worship God in the Spirit, rejoice in Christ Jesus, and have no confidence in the flesh”.\n\n**Paul’s impressive CV.** If anyone could boast in religious credentials, it was Paul: “circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of the Hebrews; concerning the law, a Pharisee; concerning zeal, persecuting the church; concerning the righteousness which is in the law, blameless.” That is the perfect religious résumé of his time.\n\n**All loss.** “But what things were gain to me, these I have counted loss for Christ.” Paul goes further: “I also count all things loss for the excellence of the knowledge of Christ Jesus my Lord”, even “rubbish”, a strong word meaning refuse or dung. St John Chrysostom is careful to explain that Paul is not calling the Law of God bad. Compared to Christ, even good things are like a lamp once the sun has risen: the lamp is not evil, but you no longer need it. Paul does not merely put up with losing everything; he considers it worth it to “gain Christ”.\n\n**A righteousness from God.** Paul wants to be “found in Him, not having my own righteousness, which is from the law, but that which is through faith in Christ”.\n\n**To know Him.** Here is Paul’s deepest longing: “that I may know Him and the power of His resurrection, and the fellowship of His sufferings, being conformed to His death, if, by any means, I may attain to the resurrection from the dead.” Knowing Christ is not just knowing about Him; it is sharing His life, including the cross. The Orthodox Christian life is exactly this pattern: through the cross to the resurrection, through Great Lent to Pascha.\n\n**A sudden warning against proud legalists.** After urging the Philippians once more to \"rejoice in the Lord,\" Paul sounds a sharp alarm: \"Look out for the dogs, look out for the evildoers, look out for those who mutilate the flesh!\" St John Chrysostom explains Paul's startling irony: the legalizing teachers who insisted Gentile converts needed physical circumcision to be saved used to call Gentiles \"dogs\" (ritually unclean outsiders); Paul flips the label right back onto them because their harsh legalism snaps at the flock and reduces circumcision to mere \"mutilation\" (*katatome*)! By contrast, Christians are the true circumcision—not by a mark on the body, but because we \"worship by the Spirit of God and glory in Christ Jesus and put no confidence in the flesh.\"\n\n**Paul's astonishing spiritual résumé—counted as rubbish.** If anyone ever had grounds to boast about religious pedigree and rule-keeping, Paul beats every rival hands down! He lists seven dazzling credentials: circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin, a Hebrew of Hebrews, a strict Pharisee, so zealous he persecuted the Church, and \"as to righteousness under the law, blameless\" in human eyes! Yet the moment Paul encountered the risen Christ, his entire accounting ledger flipped upside down: \"Whatever gain I had, I counted as loss for the sake of Christ. Indeed, I count everything as loss because of the surpassing worth of knowing Christ Jesus my Lord.\" In fact, he counts it all as *skybala*—rubbish, table scraps! St John Chrysostom clarifies that Paul is not saying his Jewish heritage or the Old Law were wicked; rather, just as a candle looks dim once the noon sun rises, every human trophy pales to nothing beside knowing Christ personally.\n\n**The righteousness of God and the fellowship of His sufferings.** What does Paul want instead of self-made religious trophies? To \"be found in Him, not having a righteousness of my own that comes from the law, but that which comes through faith in Christ, the righteousness from God that depends on faith.\" And notice what *knowing Christ* actually means in Orthodox spirituality: \"that I may know Him and the power of His resurrection, and may share His sufferings, becoming like Him in His death, that by any means possible I may attain the resurrection from the dead.\" St Cyril of Alexandria and St Theophylact of Ochrid love how deeply Paul speaks here: knowing Christ is not collecting theological trivia; it is an intimate union with His Cross and Resurrection—sharing His patience in suffering so that we may share His eternal victory over the grave.\n\n**Trading trophies for the Pearl of Great Price.** Like the merchant in Jesus' parable who gladly sold everything he owned the moment he found the one Pearl of Great Price, Paul loses nothing of real value when he lets go of status and pride—he gains Christ Himself, the infinite treasure of the soul. Indeed, in every season of life, knowing Jesus Christ personally outweighs every earthly honour.\n\n**Living it.** The monks and nuns of the Orthodox Church, like those on Mount Athos or at Macedonian monasteries such as St Naum or Bigorski, take Paul’s words literally: they leave career, possessions and family plans to “gain Christ”. But every Christian is called to the same priority, even in ordinary life. Each time we fast, give alms or choose prayer over another hour on our phone, we are counting something as loss for Christ.\n\n**Everyday example.** Imagine trading a pile of plastic tokens for a bar of real gold. You would not feel sad about losing the tokens. Paul says that is what knowing Christ is like. What “tokens” are you holding on to, things like followers, image, the perfect ATAR or a certain lifestyle, that might stop you from reaching for the gold?",
+        "mk": "**Радувајте се во Господ.** Најпосле, браќа мои, радувајте се во Господ. Павле е сè уште во затвор, сè уште пред можна смрт, а зборот е пак радост. Христијанската радост не е исто што и да си среќен затоа што работите одат добро. Таа е вкоренета „во Господ“, па околностите не можат да ја одземат.\n\n**Пазете се.** Потоа тонот на Павле нагло се менува: пазете се од кучињата, пазете се од лошите работници, пазете се од осакатувањето! Тој мисли на истиот вид учители против кои се бореше во Посланието до Галатјаните, кои бараа незнабошците да се обрежат. Вистинското обрезание, вели тој, им припаѓа на оние што Му служат на Бога со духот, се фалат во Христос Исус и не се надеваат на телото.\n\n**Импресивната биографија на Павле.** Ако некој можел да се фали со верски заслуги, тоа бил Павле: обрезан во осмиот ден, од родот Израилев, од племето Венијаминово, Евреин од Евреи, по Законот фарисеј, по ревноста гонител на Црквата, по праведноста од Законот беспрекорен. Тоа е совршената верска биографија од неговото време.\n\n**Сè е загуба.** Но она што за мене беше придобивка, тоа заради Христос го сметав за загуба. Павле оди и понатаму: сè сметам за загуба поради превосходството на познанието на Христос Исус, мојот Господ, дури и за отпадок, силен збор што значи смет или ѓубре. Св. Јован Златоуст внимателно објаснува дека Павле не го нарекува Божјиот Закон лош. Во споредба со Христос, дури и добрите работи се како светилка откако ќе изгрее сонцето: светилката не е лоша, но веќе не ти треба. Павле не само што трпи да изгуби сè; тој смета дека вреди, само за да Го придобие Христос.\n\n**Праведност од Бога.** Павле сака да се најде во Него, не со својата праведност од Законот, туку со онаа што е преку верата во Христос.\n\n**Да Го познам.** Тука е најдлабокиот копнеж на Павле: да Го познам Него и силата на Неговото воскресение и учеството во Неговите страдања, уподобувајќи се на Неговата смрт, за да стигнам некако до воскресението од мртвите. Да Го познаваш Христос не значи само да знаеш за Него; тоа значи да учествуваш во Неговиот живот, вклучувајќи го и крстот. Православниот христијански живот е токму тој образец: преку крстот кон воскресението, преку Великиот пост кон Велигден.\n\n**Ненадејно предупредување против гордите легалисти.** Откако повторно ги поттикна Филипјаните да се радуваат во Господа, Павле одеднаш упатува остро предупредување: „Чувајте се од пците, чувајте се од злите работници, чувајте се од осакатувањето!“ Свети Јован Златоуст ја објаснува Павловата иронија: лажните учители што инсистирале на телесно обрезание порано ги нарекувале незнабошците „пси“; Павле го враќа тој збор врз нив, зашто нивниот тврд легализам го растргнува стадото и го сведува обрезанието на празно осакатување! Наспроти нив, христијаните се вистинското обрезание — оние што „Му служат на Бога во Духот, се фалат со Христа Исуса и не се надеваат на телото“.\n\n**Восхитувачката биографија на Павле — сметана за смет.** Ако некој имал право да се фали со религиозно потекло и строго држење правила, Павле ги надминувал сите: обрезан во осмиот ден, од родот Израелев, од племето Венијаминово, Евреин од Евреи, фарисеј, ревнител, по правдата на Законот непорочен! Но во мигот кога Го сретна воскреснатиот Христос, целата негова сметка се преврти наопаку: „Сè што ми беше добивка, заради Христа го сметав за загуба... па сè сметам за смет, само да Го придобијам Христа!“ Златоуст појаснува дека Павле не го презира Законот, туку како што свеќата бледнее кога ќе изгрее пладневното сонце, така секој човечки трофеј станува ништо пред личното познавање на Христа.\n\n**Правдата од Бога и заедништвото во Неговите страдања.** Павле не сака сопствена, самонаправена правда од Законот, туку правдата што доаѓа од Бога преку верата во Христа. А што значи вистински *да Го познаеш Христа* во православната духовност? „Да Го познаам Него, и силата на Неговото воскресение, и учеството во Неговите страдања, сообразувајќи се со Неговата смрт, не би ли некако да го достигнам воскресението од мртвите.“ Свети Кирил Александриски и Свети Теофилакт Охридски истакнуваат дека познавањето на Христа не е суво учење информации, туку длабоко соединување со Неговиот Крст и Воскресение.\n\n**Заменување на човечките трофеи за Скапоцениот Бисер.** Како трговецот од евангелската парабола кој радосно продал сè штом го нашол Скапоцениот Бисер, Павле не губи ништо вистински вредно кога се откажува од гордоста и статусот — тој Го добива самиот Христос, бескрајното богатство на душата.\n\n**Смирение што нè чува од духовна суета.** Оваа исповед на апостолот нè учи и денес да не се потпираме на нашите титули, потекло или надворешни заслуги, туку секој ден со покајание, благодарност и доверба да Го бараме живиот Господ Кој единствен дарува вистинска праведност и вечен живот. Свети Григориј Палама додава дека вистинското обрезание на срцето преку Светиот Дух значи отсекување на самољубието и гордоста, за душата да стане чист сад на благодатта. Кога Христа Го ставаме на прво место над сите земни признанија, стекнуваме внатрешна слобода што ниту една човечка пофалба или критика не може да ја поколеба, и радосно одиме кон вечното воскресение. Така верата во Христа нè ослободува од секоја суета и ни дарува чиста радост што трае вечно во Неговото Царство. Нека нашата единствена гордост секогаш биде познавањето на Христа Исуса, нашиот Господ.\n\n**Како да се живее.** Монасите и монахињите на Православната Црква, како оние на Света Гора или во македонските манастири како Св. Наум или Бигорски, ги земаат Павловите зборови буквално: ги оставаат кариерата, имотот и семејните планови за да Го придобијат Христос. Но секој христијанин е повикан на истиот приоритет, дури и во обичниот живот. Секој пат кога постиме, даваме милостина или избираме молитва наместо уште еден час на телефонот, сметаме нешто за загуба заради Христос.\n\n**Пример од секојдневието.** Замисли да замениш куп пластични жетони за прачка вистинско злато. Не би ти било жал за жетоните. Павле вели дека такво е познавањето на Христос. Кои „жетони“ ги држиш цврсто, како следбеници, имиџ, совршени оценки за факултет или одреден начин на живот, што можеби те спречуваат да посегнеш по златото?"
+      },
+      "think": {
+        "en": "What “gain” in your life would be hardest to count as loss for Christ, and why?",
+        "mk": "Која „придобивка“ во твојот живот најтешко би ја сметал за загуба заради Христос, и зошто?"
+      }
+    },
+    {
+      "id": "PHP-3-12",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 12
+      },
+      "end": {
+        "c": 3,
+        "v": 21
+      },
+      "reference": {
+        "en": "Philippians 3:12–21",
+        "mk": "Филипјаните 3,12–21"
+      },
+      "heading": {
+        "en": "Pressing Toward the Goal",
+        "mk": "Трчање кон целта"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 12,
+          "en": "Not that I have already obtained, or am already made perfect; but I press on, that I may take hold of that for which also I was taken hold of by Christ Jesus.",
+          "mk": "Велам така не затоа што веќе достигнав, или дека веќе постигнав совршенство, туку се стремам да го достигнам она со кое Христос ме достигна мене."
+        },
+        {
+          "c": 3,
+          "v": 13,
+          "en": "Brothers, I don’t regard myself as yet having taken hold, but one thing I do: forgetting the things which are behind and stretching forward to the things which are before,",
+          "mk": "Браќа, јас не мислам дека сум го достигнал тоа; но едно правам: го заборавам она што е зад мене, а се стремам кон она што е пред мене,"
+        },
+        {
+          "c": 3,
+          "v": 14,
+          "en": "I press on toward the goal for the prize of the high calling of God in Christ Jesus.",
+          "mk": "трчам кон целта – кон наградата на горното призвание од Бога во Исус Христос."
+        },
+        {
+          "c": 3,
+          "v": 15,
+          "en": "Let us therefore, as many as are perfect, think this way. If in anything you think otherwise, God will also reveal that to you.",
+          "mk": "Ние, кои сме, пак, совршени, мислиме така; ако, пак нешто инаку мислите, Бог и тоа ќе ви го открие."
+        },
+        {
+          "c": 3,
+          "v": 16,
+          "en": "Nevertheless, to the extent that we have already attained, let’s walk by the same rule. Let’s be of the same mind.",
+          "mk": "Но, само да го држиме она до кое достигнавме, да бидеме едномислени и по истото правило да продолжиме."
+        },
+        {
+          "c": 3,
+          "v": 17,
+          "en": "Brothers, be imitators together of me, and note those who walk this way, even as you have us for an example.",
+          "mk": "Следете го мојот пример, браќа, и гледајте ги оние што живеат според образецот што го имате во вас."
+        },
+        {
+          "c": 3,
+          "v": 18,
+          "en": "For many walk, of whom I told you often, and now tell you even weeping, as the enemies of the cross of Christ,",
+          "mk": "Зашто мнозина, за кои често сум ви зборувал, а сега дури и со солзи говорам, постапуваат како непријатели на крстот Христов;"
+        },
+        {
+          "c": 3,
+          "v": 19,
+          "en": "whose end is destruction, whose god is the belly, and whose glory is in their shame, who think about earthly things.",
+          "mk": "нивниот крај е погибел, нивниот бог – стомакот, а славата – во нивниот срам; тие мислат за земните работи."
+        },
+        {
+          "c": 3,
+          "v": 20,
+          "en": "For our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ,",
+          "mk": "А нашето жителство е на небесата, од каде што Го очекуваме и Спасителот, нашиот Господ Исус Христос."
+        },
+        {
+          "c": 3,
+          "v": 21,
+          "en": "who will change the body of our humiliation to be conformed to the body of his glory, according to the working by which he is able even to subject all things to himself.",
+          "mk": "Тој ќе го преобрази нашето понизено тело да стане подобно на Неговото славно тело, со силата преку која Тој може да потчинува под Себе сѐ."
+        }
+      ],
+      "commentary": {
+        "en": "**Not there yet.** Even Paul, after decades as an apostle, says: “Not that I have already attained, or am already perfected; but I press on.” He uses the picture of a runner: “forgetting those things which are behind and reaching forward to those things which are ahead, I press toward the goal for the prize of the upward call of God in Christ Jesus.” St John Chrysostom draws a sharp lesson: “For the runner reckons not up how many circuits he has finished, but how many are left.” And again: “what made him reach forward unto the things which are before, was his forgetting the things that are behind.” Do not rest on past good deeds; do not drown in past failures either. Keep running.\n\n**Maturity.** The mature, Paul says, think this way. And if anyone thinks differently, “God will reveal even this to you”. Meanwhile, “let us walk by the same rule”.\n\n**Imitate.** “Join in following my example.” We learn the Christian life by watching people who live it. This is why the Orthodox Church gives us the lives of the saints, and why spiritual fathers and mothers matter.\n\n**Enemies of the cross.** Paul speaks “even weeping” of those who are “enemies of the cross of Christ: whose end is destruction, whose god is their belly, and whose glory is in their shame”. Chrysostom observes: “To some their wealth, and to others their belly is a god.” Their god is their appetite, whatever they crave. They boast of things they should be ashamed of. They “set their mind on earthly things”.\n\n**Citizens of heaven.** “For our citizenship is in heaven, from which we also eagerly wait for the Savior, the Lord Jesus Christ, who will transform our lowly body that it may be conformed to His glorious body.” The Philippians were proud Roman citizens, living in a colony far from Rome. Paul says Christians are a colony of heaven on earth. Our true home is elsewhere, and our King is coming. Chrysostom urges: “Let us not then seek for ease here; there do we shine, where also our citizenship is.” And note: Christ will transform our body. Orthodox Christianity does not hope merely for souls floating in the sky, but for the resurrection of the body, glorified like Christ’s.\n\n**A saint who never thinks he has \"arrived.\"** Right after his soaring confession of knowing Christ, Paul adds an astonishingly humble disclaimer: \"Not that I have already obtained this or am already perfect, but I press on to make it my own, because Christ Jesus has made me His own.\" St Gregory of Nyssa builds his entire theology of *epektasis* (endless spiritual stretching toward God) on these very verses! Because God is infinite, growth in love and holiness never hits a ceiling—not even for the great Apostle Paul! So Paul shares the secret of a healthy spiritual race: \"One thing I do: forgetting what lies behind and straining forward to what lies ahead, I press on toward the goal for the prize of the upward call of God in Christ Jesus.\" St John Chrysostom notes the brilliance of \"forgetting what lies behind\": both past sins (once confessed and forgiven, they must not paralyze us with despair!) and past spiritual achievements (resting on yesterday's laurels makes a runner slow down and lose the race!).\n\n**Walking together in mature humility.** Paul invites all who are spiritually mature to share this same forward-leaning mindset—and if anyone sees something differently on a secondary point, trust God to make it clear in time! \"Only let us hold true to what we have attained.\" Then he invites them to imitate him and keep their eyes on faithful believers who walk by this pattern. Why? Because, Paul says with actual tears in his eyes, many walk as \"enemies of the cross of Christ\"—people whose \"god is their belly,\" who glory in shameful self-indulgence, and whose minds are glued exclusively to earthly things! St Theophylact of Ochrid pauses over Paul's *tears*: a true Christian never gloats over the ruin of worldly or rebellious people; he weeps for them and prays for their awakening.\n\n**Citizens of heaven awaiting the transfiguration of our bodies.** Against that tragic earthbound life, Paul lifts our eyes straight to the sky: \"But our citizenship is in heaven, and from it we await a Saviour, the Lord Jesus Christ, who will transform our lowly body to be like His glorious body, by the power that enables Him even to subject all things to Himself.\" Remember how proud Philippi was of being a Roman colony whose citizens lived under Rome's laws far from Italy! Paul tells Christians: *you* are heaven's colony on earth—even while living in Macedonia, Australia, or anywhere else, your true homeland, laws, and King are in heaven! And notice the glorious Orthodox hope of the Resurrection: Christ will not discard our physical bodies; He will transfigure them into radiant, imperishable glory like His own risen body on Mount Tabor and Easter morning!\n\n**Running with hope instead of exhaustion.** Knowing that Christ already \"made us His own\" and that our true citizenship awaits in heaven fills our daily race with joyful energy rather than anxious striving.\n\n**Living it.** The Church’s calendar of fasts is like a training program for runners. Great Lent is called “the arena of the virtues” in our hymns, a stadium where we race towards Pascha. Every year we start again, forgetting what is behind.\n\n**Everyday example.** Athletes in training do not spend hours rewatching last season’s highlights; they focus on the next race. If you did something you are ashamed of, confess it, receive forgiveness, and then stop replaying it. If you did something good, thank God and keep going. The finish line is not this weekend’s party or this year’s exams; it is “the upward call of God in Christ Jesus”.",
+        "mk": "**Уште не сум стигнал.** Дури и Павле, по децении апостолска служба, вели: не дека веќе сум достигнал или дека сум веќе совршен, туку се стремам. Тој ја користи сликата на тркач: заборавајќи го она што е зад мене и стремејќи се кон она што е пред мене, трчам кон целта, за наградата на горниот повик Божји во Христос Исус. Св. Јован Златоуст извлекува остра поука: тркачот не брои колку кругови поминал, туку колку му остануваат. И пак: она што го правело да се стреми кон она што е пред него, било токму заборавањето на она што е зад него. Не се одмарај на минатите добри дела; ниту дави се во минатите падови. Продолжи да трчаш.\n\n**Зрелост.** Зрелите, вели Павле, мислат вака. А ако некој мисли поинаку, Бог ќе му го открие и тоа. Во меѓувреме, да одиме по истото правило.\n\n**Подражавајте.** Бидете мои подражатели, браќа. Христијанскиот живот го учиме гледајќи ги луѓето што го живеат. Затоа Православната Црква ни ги дава житијата на светителите, и затоа се важни духовните отци и мајки.\n\n**Непријатели на крстот.** Павле со солзи зборува за оние што се непријатели на Христовиот крст: нивниот крај е пропаст, нивниот бог е стомакот, а нивната слава е во нивниот срам. Златоуст забележува: за некои бог им е богатството, а за други стомакот. Нивниот бог е нивниот апетит, што и да посакуваат. Се фалат со она за што треба да се срамат. Мислат на земното.\n\n**Граѓани на небото.** А нашето живеалиште е на небесата, од каде што Го очекуваме и Спасителот, Господ Исус Христос, Кој ќе го преобрази нашето смирено тело за да биде соообразно со Неговото славно тело. Филипјаните биле горди римски граѓани, кои живееле во колонија далеку од Рим. Павле вели дека христијаните се колонија на небото на земјата. Нашиот вистински дом е на друго место, а нашиот Цар доаѓа. Златоуст поттикнува: да не бараме удобност тука; таму ќе светиме, каде што е и нашето граѓанство. И забележи: Христос ќе го преобрази нашето тело. Православието не се надева само на души што лебдат на небото, туку на воскресение на телото, прославено како Христовото.\n\n**Светител кој никогаш не мисли дека „веќе стигнал“.** Веднаш по својата возвишена исповед, Павле додава чудесно смирена реченица: „Не дека веќе го достигнав тоа или дека веќе сум совршен, туку се стремам да го постигнам, зашто и мене ме постигна Христос Исус.“ Свети Григориј Ниски го гради целото свое учење за бескрајниот духовен раст (*епектасис*) токму врз овие стихови! Бидејќи Бог е бесконечен, растот во љубовта и светоста никогаш нема крај. Затоа Павле ја открива тајната на духовната трка: „Заборавајќи го она што е зад мене и стремејќи се кон она што е пред мене, трчам кон целта, кон наградата на горниот повик Божји во Христа Исуса.“ Свети Јован Златоуст објаснува дека треба да ги оставиме зад себе и исповеданите минати гревови (за да не нè парализираат со очај) и минатите успеси (за да не нè успијат во гордост).\n\n**Одење заедно во зрело смирение.** Павле ги повикува сите духовно зрели да го имаат истото расположение, а ако некој размислува поинаку за споредни прашања, Бог со време ќе му го открие вистинското. Потоа ги поттикнува да се угледуваат на него и на верните примери во Црквата — зашто, вели тој со солзи во очите, мнозина живеат како „непријатели на Крстот Христов“, на кои „бог им е стомакот“ и кои мислат само на земното. Свети Теофилакт Охридски застанува пред Павловите *солзи*: вистинскиот христијанин никогаш не се сити на туѓиот пад, туку тагува и се моли за нивното освестување.\n\n**Граѓани на небото во очекување на преображението на телото.** Наспроти земната себичност, Павле ни го крева погледот кон небото: „Нашето жителство е на небесата, од каде што Го очекуваме Спасителот, Господа Исуса Христа, Кој ќе го преобрази нашето понижено тело, за да стане слично на Неговото славно тело.“ Филипи се гордеел што бил римска колонија; Павле им вели на христијаните дека тие се небесна колонија на земјата! А нашата надеж не е напуштање на телото, туку негово воскресенско преображение во нераспадлива слава како Христовото тело на Тавор и на Велигден!\n\n**Трка исполнета со надеж наместо со исцрпеност.** Кога знаеме дека Христос веќе нè прифатил како Свои и дека нашата вистинска татковина е на небото, секојдневниот духовен подвиг не е тежок товар, туку радосен чекор напред.\n\n**Поглед вперен кон вечната награда.** Свети Василиј Велики потсетува дека оној што живее како граѓанин на небото не станува рамнодушен кон земјата, туку внесува небесна чистота, мир и милосрдие во секој свој ден, чекајќи Го Господа со будно и благодарно срце. Затоа секое утро е нова покана да се исправиме, да го оставиме минатото во Божјата милост и со свежа ревност да чекориме кон Христа, Кој со Својата семоќна љубов ги преобразува нашите слабости во нераспадлива слава.\n\n**Како да се живее.** Црковниот календар на постите е како програма за тренирање тркачи. Во нашите песни Великиот пост се нарекува „поприште на добродетелите“, стадион на кој трчаме кон Велигден. Секоја година почнуваме одново, заборавајќи го она што е зад нас.\n\n**Пример од секојдневието.** Спортистите на тренинг не поминуваат часови гледајќи ги најдобрите моменти од минатата сезона; тие се фокусираат на следната трка. Ако си направил нешто за што се срамиш, исповедај го, прими прошка, а потоа престани да го премотуваш. Ако си направил нешто добро, заблагодари Му на Бога и продолжи. Целта не е забавата овој викенд ниту овогодишните испити; тоа е „горниот повик Божји во Христос Исус“."
+      },
+      "think": {
+        "en": "Is there something in your past, good or bad, that you keep looking back at instead of running forward? What would “forgetting what is behind” look like for you?",
+        "mk": "Дали има нешто во твоето минато, добро или лошо, во кое постојано гледаш наназад наместо да трчаш напред? Како би изгледало за тебе „заборавање на она што е зад тебе“?"
+      }
+    },
+    {
+      "id": "PHP-4-1",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 1
+      },
+      "end": {
+        "c": 4,
+        "v": 9
+      },
+      "reference": {
+        "en": "Philippians 4:1–9",
+        "mk": "Филипјаните 4,1–9"
+      },
+      "heading": {
+        "en": "Rejoice, Pray, Think",
+        "mk": "Слога, радост, мир"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 1,
+          "en": "Therefore, my brothers, beloved and longed for, my joy and crown, stand firm in the Lord in this way, my beloved.",
+          "mk": "И така, браќа мои возљубени и многу пожелни, радост моја и венец, стојте цврсто во Господ, возљубени!"
+        },
+        {
+          "c": 4,
+          "v": 2,
+          "en": "I exhort Euodia, and I exhort Syntyche, to think the same way in the Lord.",
+          "mk": "Ја молам Еводија, ја молам и Синтихија да бидат едномислени во Господа;"
+        },
+        {
+          "c": 4,
+          "v": 3,
+          "en": "Yes, I beg you also, true partner, help these women, for they labored with me in the Good News with Clement also, and the rest of my fellow workers, whose names are in the book of life.",
+          "mk": "а те молам и тебе, искрен сотрудниче, помагај им на оние што се грижеа во Евангелието заедно со мене и со Климент и со другите мои сотрудници, чии имиња се во Книгата на животот."
+        },
+        {
+          "c": 4,
+          "v": 4,
+          "en": "Rejoice in the Lord always! Again I will say, “Rejoice!”",
+          "mk": "Радувајте се секогаш во Господа, и пак ќе речам: радувајте се!"
+        },
+        {
+          "c": 4,
+          "v": 5,
+          "en": "Let your gentleness be known to all men. The Lord is at hand.",
+          "mk": "Кротоста ваша нека им биде позната на сите луѓе! Господ е близу!"
+        },
+        {
+          "c": 4,
+          "v": 6,
+          "en": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+          "mk": "За ништо не грижете се, туку во сѐ преку молитва и молба со благодарност изнесувајте ги пред Бога своите барања,"
+        },
+        {
+          "c": 4,
+          "v": 7,
+          "en": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+          "mk": "и мирот Божји, што надвишува секој ум, ќе ги запази вашите срца и вашите мисли во Исус Христос."
+        },
+        {
+          "c": 4,
+          "v": 8,
+          "en": "Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report: if there is any virtue and if there is anything worthy of praise, think about these things.",
+          "mk": "Понатаму, браќа мои, на она што е вистинско, што е чесно, што е праведно, што е чисто, што е љубезно, што е достојно за слава, на она што е добродетел, што е за пофалба, само на тоа мислете!"
+        },
+        {
+          "c": 4,
+          "v": 9,
+          "en": "Do the things which you learned, received, heard, and saw in me, and the God of peace will be with you.",
+          "mk": "И она што го научивте, примивте, чувте и видовте во мене, тоа правете го, – и Бог на мирот ќе биде со вас!"
+        }
+      ],
+      "commentary": {
+        "en": "**Stand fast.** Paul calls the Philippians “my joy and crown”. He loves them deeply, and so he urges them to “stand fast in the Lord”.\n\n**Two women.** “I implore Euodia and I implore Syntyche to be of the same mind in the Lord.” Two faithful women who had “labored with me in the gospel” were in conflict, and Paul names them in a letter to be read aloud to the whole church! He asks a “true companion” to help them reconcile. Even good, hardworking Christians can fall out. Reconciliation is part of the Gospel, not an extra.\n\n**Rejoice always.** “Rejoice in the Lord always. Again I will say, rejoice!” Paul repeats it as if he knows we will need to hear it twice.\n\n**Gentleness.** “Let your gentleness be known to all men. The Lord is at hand.” The word means graciousness, a willingness not to insist on your own rights. St John Chrysostom comments: “There is this for one consolation, the Lord is at hand.” Because the Lord is near, we do not need to fight for every inch.\n\n**Do not worry; pray.** “Be anxious for nothing, but in everything by prayer and supplication, with thanksgiving, let your requests be made known to God; and the peace of God, which surpasses all understanding, will guard your hearts and minds through Christ Jesus.” Paul gives a recipe for anxiety: pray about everything, specifically, with thanksgiving. The promise is not that every problem vanishes, but that God’s peace stands guard over your heart, like a soldier at a gate.\n\n**Think on these things.** “Whatever things are true, whatever things are noble, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report, if there is any virtue and if there is anything praiseworthy—meditate on these things.” Chrysostom says Paul “wills us ever to be in these things, to care for these things, to think on these things.” The Desert Fathers taught that we cannot always stop a bad thought from coming, but we can choose whether to entertain it. Fill your mind with good things and there is less room for the rest. And then put it into practice: “The things which you learned and received and heard and saw in me, these do, and the God of peace will be with you.”\n\n**A pastor healing a quiet rift between two faithful women.** Chapter four opens with overwhelming affection—Paul calls the Philippians \"my brothers, whom I love and long for, my joy and crown\"—and then gently steps into a real-life parish conflict: \"I entreat Euodia and I entreat Syntyche to agree in the Lord.\" Notice how tactfully Paul handles this! St John Chrysostom remarks that he does not scold them harshly or take sides; instead, he honours them publicly as women \"who have laboured side by side with me in the gospel\" whose names are written in the Book of Life, and asks a trusted co-worker (\"true companion\") to help them reconcile! Even dedicated, saintly church workers can clash over personalities or plans, and the Orthodox way is always patient, loving mediation so unity is restored.\n\n**\"Rejoice in the Lord always\"—even from a prison cell.** Then comes the famous refrain of the entire epistle: \"Rejoice in the Lord always; again I will say, rejoice! Let your reasonableness [gentleness] be known to everyone. The Lord is at hand.\" Wait—how can someone sitting in chains tell other people to rejoice *always*? Notice the three words that unlock the secret: *in the Lord*! St John Chrysostom explains that worldly happiness rises and falls like the weather—good news makes us smile, bad news wrecks us. Christian joy is anchored in the unchanging presence of the risen Lord (\"The Lord is at hand!\"), which no prison wall, illness, or loss can take away. And that deep joy naturally produces *epieikeia*—gracious gentleness and forbearance toward everyone around us.\n\n**The divine cure for anxiety: prayer soaked in thanksgiving.** Next Paul offers one of the greatest remedies for worry ever written: \"Do not be anxious about anything, but in everything by prayer and supplication *with thanksgiving* let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.\" St Theophylact of Ochrid loves the military image in the verb *guard* (*phrouresai*): God's peace stands like an armed sentinel outside the doorway of your heart and mind, turning back panic and racing thoughts! Notice the vital ingredient Paul slips in: *with thanksgiving*. Even before God answers our request, thanking Him for His past faithfulness shifts our mind from fear to trust.\n\n**Choosing what feeds the mind.** Finally, Paul gives a timeless mental hygiene rule for every age—and especially our noisy digital world! Whatever is true, honourable, just, pure, lovely, commendable, excellent, and worthy of praise—\"think about these things!\" St Basil the Great reminds us that the human mind becomes like whatever it habitually feeds on. When we intentionally fill our minds with Scripture, the lives of the saints, beauty, gratitude, and truth—and put into practice what we have learned from the apostolic tradition—the God of peace Himself walks right beside us.\n\n**Peace that flows from worship into daily relationships.** St John Chrysostom adds that when a church truly rejoices in the Lord, prays with gratitude, and guards the mind with whatever is pure and lovely, petty tensions like the rift between Euodia and Syntyche naturally dissolve in Christ's gentle peace.\n\n**Living it.** Philippians 4:4–9 is the Epistle on Palm Sunday, when we hold palms and branches and greet Christ as King with “Hosanna”. It fits: the King is at hand, so rejoice. Orthodox spirituality is full of this kind of quiet joy, called “joyful sorrow” by the Fathers: sorrow for our sins mixed with deep joy in God’s mercy.\n\n**Everyday example.** Exams, money, relationships, the future: anxiety is one of the biggest struggles for young people today. Try Paul’s method tonight: write down three things you are worried about, pray about each by name, and then write three things you are thankful for. Seeing a counsellor or doctor when you need one is also wise; God works through them too. But do not skip the prayer. And notice what you let into your mind: is what you watch true, noble, pure and lovely?",
+        "mk": "**Стојте цврсто.** Павле ги нарекува Филипјаните „моја радост и венец“. Длабоко ги сака, и затоа ги поттикнува да стојат цврсто во Господ.\n\n**Две жени.** Ги молам Еводија и Синтихија да бидат едномислени во Господ. Две верни жени, кои се труделе заедно со Павле во Евангелието, биле во судир, а Павле ги спомнува по име во писмо што ќе се чита гласно пред целата црква! Тој бара од еден „верен соработник“ да им помогне да се помират. Дури и добри и вредни христијани можат да се скараат. Помирувањето е дел од Евангелието, а не додаток.\n\n**Радувајте се секогаш.** Радувајте се секогаш во Господ; пак велам: радувајте се! Павле го повторува тоа како да знае дека ќе ни треба да го слушнеме двапати.\n\n**Кроткост.** Вашата кроткост нека им биде позната на сите луѓе. Господ е близу. Зборот значи благост, подготвеност да не инсистираш на своите права. Св. Јован Златоуст коментира: ова е една утеха, Господ е близу. Бидејќи Господ е близу, не мора да се бориме за секој педа.\n\n**Не грижете се; молете се.** За ништо не грижете се, туку во сè со молитва и молба, со благодарност, кажувајте ги своите барања пред Бога; и Божјиот мир, кој го надминува секој ум, ќе ги чува вашите срца и мисли во Христос Исус. Павле дава рецепт против вознемиреноста: моли се за сè, конкретно, со благодарност. Ветувањето не е дека секој проблем ќе исчезне, туку дека Божјиот мир ќе стои на стража над твоето срце, како војник пред порта.\n\n**Мислете на ова.** Што е вистинито, што е чесно, што е праведно, што е чисто, што е мило, што е со добар глас, ако има некоја добродетел и пофалба, за тоа размислувајте. Златоуст вели дека Павле сака секогаш да бидеме во овие работи, да се грижиме за нив, да мислиме на нив. Пустинските отци учеле дека не можеме секогаш да спречиме лоша помисла да дојде, но можеме да избереме дали ќе ја угостиме. Исполни го умот со добри работи, и ќе има помалку место за другото. А потоа примени го во живот: она што го научивте, примивте, слушнавте и видовте во мене, тоа правете, и Богот на мирот ќе биде со вас.\n\n**Пастирска нежност во помирувањето на две верни жени.** Четвртото поглавје започнува со преголема љубов — Павле ги нарекува Филипјаните „моја радост и венец“ — а потоа тактично решава еден реален парохиски спор: „Ја молам Еводија и ја молам Синтихија да бидат едномислени во Господа.“ Свети Јован Златоуст забележува колку мудро постапува Павле: не ги укорува сурово и не зазема страна, туку јавно ги почитува како жени кои „се бореле заедно со мене за Евангелието“ и чии имиња се запишани во Книгата на животот, молејќи еден верен соработник да им помогне да се помират! Дури и ревносни верници можат да имаат недоразбирања, а црковниот пат е секогаш кротко помирување.\n\n**„Радувајте се секогаш во Господа“ — дури и од затвор.** Потоа одекнува познатиот припев на целото послание: „Радувајте се секогаш во Господа; и пак ќе речам: радувајте се! Вашата благост нека им биде позната на сите луѓе. Господ е близу!“ Како може човек во окови да повикува на постојана радост? Клучот е во зборовите *во Господа*! Златоуст објаснува дека световната среќа се менува како времето, додека христијанската радост е вкотвена во непроменливата близина на воскреснатиот Господ, која ниеден затвор ниту загуба не може да ја одземе.\n\n**Божествениот лек против вознемиреност: молитва со благодарност.** Павле го нуди најдлабокиот лек за човечкиот страв: „Не грижете се за ништо, туку во сè преку молитва и молба *со благодарност* искажувајте ги своите барања пред Бога; и мирот Божји, кој го надминува секој ум, ќе ги запази вашите срца и вашите мисли во Христа Исуса.“ Свети Теофилакт Охридски ја истакнува војничката слика во глаголот *ќе ги запази*: Божјиот мир стои како верен стражар пред вратата на срцето и умот, одбивајќи ги паниката и темните мисли! А *благодарноста* уште пред да дојде одговорот го префрла умот од страв во доверба.\n\n**Избирање со што го храниме својот ум.** На крајот Павле дава вечно правило за духовна хигиена, толку потребно и во нашиот бучен свет: сè што е вистинито, чесно, праведно, чисто, љубезно, достојно за пофалба — „за тоа мислете!“ Свети Василиј Велики потсетува дека умот станува сличен на она со што постојано се храни.\n\n**Богот на мирот со оние што го живеат Евангелието.** Павле не нè повикува само да размислуваме за доброто, туку и да го исполнуваме на дело она што сме го научиле од апостолското предание. Кога молитвата, благодарноста, чистите мисли и кротоста ќе станат наш секојдневен ритам, самиот Бог на мирот живее во нашите срца и домови. Свети Јован Златоуст додава дека радоста во Господа, молитвата со благодарност и чистото размислување се најубавиот лек за сите меѓучовечки недоразбирања. Кога умот и срцето се чувани од Божјиот мир, горчината и вознемиреноста исчезнуваат, а нашата кротост и трпение стануваат видливо сведоштво за Христовата близина пред секој човек што нè опкружува во домот, на работа и во парохијата. Така Божјиот мир го чува нашето срце во секој миг и нè исполнува со благодарна љубов.\n\n**Како да се живее.** Филипјаните 4,4–9 е Апостолот на Цветници, кога држиме гранчиња и Го пречекуваме Христос како Цар со „Осана“. Тоа одговара: Царот е близу, затоа радувајте се. Православната духовност е полна со ваква тивка радост, што Отците ја нарекуваат „радосна тага“: тага за нашите гревови измешана со длабока радост во Божјата милост.\n\n**Пример од секојдневието.** Испити, пари, врски, иднината: вознемиреноста е една од најголемите борби на младите денес. Пробај го Павловиот метод вечерва: запиши три работи поради кои се грижиш, помоли се за секоја по име, а потоа запиши три работи за кои си благодарен. Да отидеш кај советник или лекар кога ти треба исто така е мудро; Бог дејствува и преку нив. Но не ја прескокнувај молитвата. И внимавај што пушташ во својот ум: дали она што го гледаш е вистинито, чесно, чисто и мило?"
+      },
+      "think": {
+        "en": "What are you most anxious about right now, and how could you bring it to God “with thanksgiving” today?",
+        "mk": "Поради што си најмногу вознемирен во моментов, и како би можел денес да Му го однесеш на Бога „со благодарност“?"
+      }
+    },
+    {
+      "id": "PHP-4-10",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 10
+      },
+      "end": {
+        "c": 4,
+        "v": 23
+      },
+      "reference": {
+        "en": "Philippians 4:10–23",
+        "mk": "Филипјаните 4,10–23"
+      },
+      "heading": {
+        "en": "Contentment and Final Greetings",
+        "mk": "Задоволство и последни поздрави"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 10,
+          "en": "But I rejoice in the Lord greatly that now at length you have revived your thought for me; in which you did indeed take thought, but you lacked opportunity.",
+          "mk": "Јас се зарадував необично многу во Господа, зашто најпосле расцветавте во вашата грижа за мене; вие и порано се грижевте за мене, но немавте згодна пригода."
+        },
+        {
+          "c": 4,
+          "v": 11,
+          "en": "Not that I speak because of lack, for I have learned in whatever state I am, to be content in it.",
+          "mk": "Ова го велам не поради скудност од нешто, бидејќи се научив да се задоволувам со она што го имам."
+        },
+        {
+          "c": 4,
+          "v": 12,
+          "en": "I know how to be humbled, and I also know how to abound. In any and all circumstances I have learned the secret both to be filled and to be hungry, both to abound and to be in need.",
+          "mk": "Знам да живеам и во скудност, знам да живеам и во изобилство; научен сум на сѐ и сешто, и сит да бидам, и глад да трпам, и во изобилие да сум и во немаштија."
+        },
+        {
+          "c": 4,
+          "v": 13,
+          "en": "I can do all things through Christ who strengthens me.",
+          "mk": "Сѐ можам преку Исус Христос, Кој ме крепи."
+        },
+        {
+          "c": 4,
+          "v": 14,
+          "en": "However you did well that you shared in my affliction.",
+          "mk": "Но, добро направивте што зедовте учество во мојата скрб."
+        },
+        {
+          "c": 4,
+          "v": 15,
+          "en": "You yourselves also know, you Philippians, that in the beginning of the Good News, when I departed from Macedonia, no assembly shared with me in the matter of giving and receiving but you only.",
+          "mk": "А знаете и вие, Филипјани, дека во почетокот на проповедањето на Евангелието, кога отпатував од Македонија, немаше ниту една црква нешто да ми даде или нешто да примам освен од вас;"
+        },
+        {
+          "c": 4,
+          "v": 16,
+          "en": "For even in Thessalonica you sent once and again to my need.",
+          "mk": "зашто и во Солун, еднаш, и по вторпат ми пративте нужни работи."
+        },
+        {
+          "c": 4,
+          "v": 17,
+          "en": "Not that I seek for the gift, but I seek for the fruit that increases to your account.",
+          "mk": "Ова го велам не дека сакам да ми давате, туку го барам плодот кој се умножува во ваша полза."
+        },
+        {
+          "c": 4,
+          "v": 18,
+          "en": "But I have all things and abound. I am filled, having received from Epaphroditus the things that came from you, a sweet-smelling fragrance, an acceptable and well-pleasing sacrifice to God.",
+          "mk": "Добив сѐ и имам во изобилие, се пренаполнив со блага, кога го примив од вас испратениот дар преку Епафродит, кој е мирис сладок, жртва пријатна, благоугодна на Бога."
+        },
+        {
+          "c": 4,
+          "v": 19,
+          "en": "My God will supply every need of yours according to his riches in glory in Christ Jesus.",
+          "mk": "Мојот Бог, по Своето богатство, нека ја исполни секоја ваша потреба, за слава преку Христос Исус."
+        },
+        {
+          "c": 4,
+          "v": 20,
+          "en": "Now to our God and Father be the glory forever and ever! Amen.",
+          "mk": "А на Бога, нашиот Отец, слава во вечни векови. Амин!"
+        },
+        {
+          "c": 4,
+          "v": 21,
+          "en": "Greet every saint in Christ Jesus. The brothers who are with me greet you.",
+          "mk": "Поздравете го секој светија во Христос Исус! Ве поздравуваат браќата што се со мене."
+        },
+        {
+          "c": 4,
+          "v": 22,
+          "en": "All the saints greet you, especially those who are of Caesar’s household.",
+          "mk": "Ве поздравуваат сите светии, а особено оние што се од Цезаревиот дом."
+        },
+        {
+          "c": 4,
+          "v": 23,
+          "en": "The grace of the Lord Jesus Christ be with you all. Amen.",
+          "mk": "Благодатта на нашиот Господ Исус Христос нека биде со сите вас. Амин!"
+        }
+      ],
+      "commentary": {
+        "en": "**The secret of contentment.** The Philippians had sent Paul another gift, and he thanks them warmly. But he wants them to know he is not complaining about need: “I have learned in whatever state I am, to be content.” He has known hunger and plenty, being “abased” and abounding. “I have learned both to be full and to be hungry.” Contentment is learned, like a skill. Then comes the famous line: “I can do all things through Christ who strengthens me.” In context, this is not about winning a football match or acing an exam. It means: whatever my situation, rich or poor, free or in chains, Christ gives me strength to remain faithful and at peace.\n\n**A fragrant offering.** Paul praises their generosity: they alone supported him when he first left Macedonia. Notice: the Philippians lived in Macedonia, the Roman province, and Paul calls them by that name in verse 15. Their gift is “a sweet-smelling aroma, an acceptable sacrifice, well pleasing to God”. Paul says he seeks not the gift itself, but “the fruit that abounds to your account”. St John Chrysostom often stressed that giving to the poor and to God’s servants benefits the giver more than the receiver.\n\n**God will supply.** “And my God shall supply all your need according to His riches in glory by Christ Jesus.” Not all your wants, but all your need.\n\n**Greetings.** “All the saints greet you, but especially those who are of Caesar’s household.” Even in Nero’s palace, the Gospel had reached people. Paul ends as always with grace: “The grace of our Lord Jesus Christ be with you all. Amen.”\n\n**Macedonia.** It is a joy for Macedonian Orthodox Christians that Paul’s warmest letter was written to a church in Macedonia, and that Philippi and Thessalonica were among the first places in Europe to receive the Gospel, after Paul saw a vision of a man saying, “Come over to Macedonia and help us” (Acts 16:9).\n\n**Learning the quiet secret of contentment.** As Paul thanks the Philippians for the generous financial gift Epaphroditus brought him, he shares one of the most liberating lessons in human life: \"I have learned in whatever situation I am to be content. I know how to be brought low, and I know how to abound. In any and every circumstance, I have learned the secret of facing plenty and hunger, abundance and need.\" Notice that Paul says \"I have *learned*\"—contentment is not an automatic personality trait you are born with, as St John Chrysostom reminds us; it is a spiritual art learned through walking with Christ in both sunny days and lean winters! And notice that Paul knows how to handle *abundance* as well as hunger—because prosperity can spoil a soul just as easily as poverty can discourage it!\n\n**\"I can do all things through Him who strengthens me.\"** Here sits one of the most quoted—and most often out-of-context—verses in the Bible! Paul is not talking about winning a sports trophy or getting whatever material wish we want; he is talking about the supernatural inner strength to remain joyful, faithful, generous, and at peace whether we have plenty or nothing at all, because Christ Himself infuses His strength into us! St Theophylact of Ochrid explains that \"all things\" means enduring every trial and fulfilling every Christian duty without collapsing into greed, envy, or despair.\n\n**Generosity as fragrant incense before God's altar.** Even though Paul is completely content in Christ, he deeply treasures the Philippians' kindness—reminding them that in the early days after he left Macedonia, *no church* partnered with him in giving and receiving except Philippi alone! Yet look at what makes Paul happiest about their gift: \"Not that I seek the gift, but I seek the fruit that increases to your credit.\" Calling their donation \"a fragrant offering, a sacrifice acceptable and pleasing to God,\" Paul lifts ordinary material generosity right up onto the heavenly altar! And he responds with a glowing promise: \"And my God will supply every need of yours according to His riches in glory in Christ Jesus.\"\n\n**Saints even inside Caesar's palace.** Look at the astonishing final greeting Paul sends from Rome: \"All the saints greet you, especially those of Caesar's household!\" Right under Nero's own roof—among palace servants, clerks, and guards—the Gospel had already taken root and formed a living fellowship of saints! For Macedonian Orthodox believers, Philippians remains a uniquely treasured homecoming letter: the very first European church, planted on Macedonian soil, praised forever by St Paul for its partnership, generosity, and unshakeable joy in Christ.\n\n**Living it.** St Nikolai Velimirovich, who loved Ohrid and served as bishop there, wrote that the person who is grateful in little is rich in everything. The Orthodox prayer after meals begins, “We thank You, O Christ our God.” A thankful heart is a contented heart.\n\n**Everyday example.** Social media constantly shows us what we do not have: holidays, cars, clothes, bodies. Discontent is the fuel of advertising. Paul’s secret is not having more, but needing less, because Christ is enough. Try this: for one week, before scrolling, thank God for three things you already have. And look for one chance to give, like the Philippians, to someone in need.",
+        "mk": "**Тајната на задоволството.** Филипјаните му испратиле на Павле уште еден дар, и тој топло им благодари. Но сака да знаат дека не се жали поради немаштија: научив да бидам задоволен со она што го имам. Познал и глад и изобилие, и понижување и изобилство. Научив и сит да бидам и да гладувам. Задоволството се учи, како вештина. Потоа следи познатата реченица: сè можам преку Христос, Кој ме зајакнува. Во контекстот ова не е за победа на фудбалски натпревар или одлична оценка на испит. Значи: каква и да е мојата состојба, богат или сиромав, слободен или во окови, Христос ми дава сила да останам верен и во мир.\n\n**Мирисен принос.** Павле ја пофалува нивната дарежливост: само тие го поддржувале кога за прв пат ја напуштил Македонија. Забележи: Филипјаните живееле во Македонија, римската провинција, и Павле ги нарекува така во стих 15. Нивниот дар е мирис благоуханен, жртва пријатна и благоугодна на Бога. Павле вели дека не го бара самиот дар, туку плодот што се умножува во нивна корист. Св. Јован Златоуст често нагласувал дека давањето на сиромасите и на Божјите служители му користи повеќе на дарителот отколку на примателот.\n\n**Бог ќе обезбеди.** А мојот Бог ќе ви ја исполни секоја потреба според Своето богатство во слава, во Христос Исус. Не сите желби, туку секоја потреба.\n\n**Поздрави.** Ве поздравуваат сите светии, а особено оние од царскиот дом. Дури и во палатата на Нерон Евангелието стигнало до луѓето. Павле завршува, како секогаш, со благодат: благодатта на нашиот Господ Исус Христос нека биде со сите вас. Амин.\n\n**Македонија.** Радост е за македонските православни христијани што најтоплото Павлово послание е напишано до црква во Македонија, и што Филипи и Солун биле меѓу првите места во Европа што го примиле Евангелието, откако Павле видел во видение човек што го молел: „Премини во Македонија и помогни ни“ (Дела 16,9).\n\n**Учење на тивката тајна на задоволноста.** Благодарејќи им на Филипјаните за дарежливиот дар што им го донел Епафродит, Павле споделува една од најослободувачките животни поуки: „Јас научив да бидам задоволен со она што го имам. Знам да живеам и во оскудност, знам да живеам и во изобилство; во сè и при секакви околности научив и да бидам сит и да гладувам, и да имам изобилство и да трпам немаштија.“ Свети Јован Златоуст забележува дека Павле вели „*научив*“ — внатрешната задоволност не е вродена особина, туку духовна вештина што се учи преку одењето со Христа и во добри и во тешки денови! Изобилството знае да ја расипе душата исто колку што сиромаштијата знае да ја обесхрабри.\n\n**„Сè можам преку Христа Кој ми дава сила.“** Овој прочуен стих во својот вистински контекст не значи остварување на секоја световна амбиција, туку чудесната внатрешна сила да останеш радосен, верен, дарежлив и мирен без оглед дали имаш многу или малку — зашто самиот Христос ја влева Својата сила во нас! Свети Теофилакт Охридски објаснува дека „сè“ значи издржување на секое искушение и исполнување на секоја христијанска должност без алчност, завист или очај.\n\n**Дарежливоста како пријатно благоухание пред Божјиот олтар.** Иако Павле е целосно задоволен во Христа, тој длабоко ја цени добрината на Филипјаните, потсетувајќи ги дека по неговото заминување од Македонија ниедна друга црква не учествувала со него во давање и примање освен Филипи! Но Павле се радува не заради самиот дар, туку заради духовниот плод што се умножува во нивна корист, нарекувајќи ја нивната помош „пријатно благоухание, жртва пријатна и угодна на Бога“. И одговара со светло ветување: „А мојот Бог ќе ја исполни секоја ваша потреба според Своето богатство во слава, во Христа Исуса.“\n\n**Светии дури и во дворецот на цезарот.** Погледнете го чудесниот завршен поздрав од Рим: „Ве поздравуваат сите светии, а особено оние од домот на цезарот!“ Под самиот покрив на римскиот император, Евангелието веќе пуштило корени!\n\n**Особена гордост и благослов за македонските верници.** За православните христијани во Македонија, Посланието до Филипјаните останува особено драго писмо: првата европска црква, засадена на македонско тло, засекогаш пофалена од Свети Павле за нејзината љубов, дарежливост и непоколеблива радост во Господа. Истата благодат што го крепела Павле во изобилство и немаштија продолжува да нè крепи и нас денес, учејќи нè да бидеме благодарни, дарежливи и мирни во секоја животна околност, под сигурната грижа на нашиот небесен Отец.\n\n**Како да се живее.** Св. Николај Велимировиќ, кој ја сакал Охрид и служел таму како епископ, пишувал дека човекот што е благодарен за малкуто е богат во сè. Православната молитва по јадење почнува со: „Ти благодариме, Христе Боже наш.“ Благодарното срце е задоволно срце.\n\n**Пример од секојдневието.** Социјалните мрежи постојано ни покажуваат што немаме: одмори, автомобили, облека, тела. Незадоволството е горивото на рекламите. Тајната на Павле не е да имаш повеќе, туку да ти треба помалку, зашто Христос е доволен. Пробај го ова: една недела, пред да почнеш да листаш, заблагодари Му на Бога за три работи што веќе ги имаш. И побарај една прилика да дадеш, како Филипјаните, некому што има потреба."
+      },
+      "think": {
+        "en": "What would help you to be content with what you have, and who could you give to this week as the Philippians gave to Paul?",
+        "mk": "Што би ти помогнало да бидеш задоволен со она што го имаш, и на кого би можел да му дадеш оваа недела, како што Филипјаните му дадоа на Павле?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "St John Chrysostom, Homilies on Philippians (NPNF 1st series, vol. 13; New Advent).",
+      "Blessed Theophylact of Ohrid, Explanation of the Epistle to the Philippians (paraphrased).",
+      "St Justin Popović, Commentary on the Epistles of St Paul (paraphrased).",
+      "St Nikolai Velimirovich, homilies and Prologue of Ohrid (paraphrased).",
+      "St Seraphim of Sarov, Conversation with Motovilov (paraphrased).",
+      "The Sayings of the Desert Fathers (Apophthegmata Patrum).",
+      "The Divine Liturgy of St John Chrysostom; the Paschal service."
+    ],
+    "mk": [
+      "Св. Јован Златоуст, Беседи на Посланието до Филипјаните.",
+      "Блажениот Теофилакт Охридски, Толкување на Посланието до Филипјаните (парафразирано).",
+      "Св. Јустин Поповиќ, Толкување на посланијата на Св. апостол Павле (парафразирано).",
+      "Св. Николај Велимировиќ, беседи и Охридски пролог (парафразирано).",
+      "Св. Серафим Саровски, Разговор со Мотовилов (парафразирано).",
+      "Изреки на пустинските отци (Патерик).",
+      "Божествена Литургија на Св. Јован Златоуст; Велигденската служба."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}
