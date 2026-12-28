@@ -1,0 +1,301 @@
+{
+  "books": [
+    {
+      "code": "MAT",
+      "order": 1,
+      "group": "gospels",
+      "chapters": 28,
+      "name": {
+        "en": "Matthew",
+        "mk": "Матеј"
+      },
+      "file": "MAT.json"
+    },
+    {
+      "code": "MRK",
+      "order": 2,
+      "group": "gospels",
+      "chapters": 16,
+      "name": {
+        "en": "Mark",
+        "mk": "Марко"
+      },
+      "file": "MRK.json"
+    },
+    {
+      "code": "LUK",
+      "order": 3,
+      "group": "gospels",
+      "chapters": 24,
+      "name": {
+        "en": "Luke",
+        "mk": "Лука"
+      },
+      "file": "LUK.json"
+    },
+    {
+      "code": "JHN",
+      "order": 4,
+      "group": "gospels",
+      "chapters": 21,
+      "name": {
+        "en": "John",
+        "mk": "Јован"
+      },
+      "file": "JHN.json"
+    },
+    {
+      "code": "ACT",
+      "order": 5,
+      "group": "acts",
+      "chapters": 28,
+      "name": {
+        "en": "Acts",
+        "mk": "Дела на апостолите"
+      },
+      "file": "ACT.json"
+    },
+    {
+      "code": "ROM",
+      "order": 6,
+      "group": "pauline",
+      "chapters": 16,
+      "name": {
+        "en": "Romans",
+        "mk": "Посланието до Римјаните"
+      },
+      "file": "ROM.json"
+    },
+    {
+      "code": "1CO",
+      "order": 7,
+      "group": "pauline",
+      "chapters": 16,
+      "name": {
+        "en": "1 Corinthians",
+        "mk": "Првото послание до Коринтјаните"
+      },
+      "file": "1CO.json"
+    },
+    {
+      "code": "2CO",
+      "order": 8,
+      "group": "pauline",
+      "chapters": 13,
+      "name": {
+        "en": "2 Corinthians",
+        "mk": "Второто послание до Коринтјаните"
+      },
+      "file": "2CO.json"
+    },
+    {
+      "code": "GAL",
+      "order": 9,
+      "group": "pauline",
+      "chapters": 6,
+      "name": {
+        "en": "Galatians",
+        "mk": "Галатјаните"
+      },
+      "file": "GAL.json"
+    },
+    {
+      "code": "EPH",
+      "order": 10,
+      "group": "pauline",
+      "chapters": 6,
+      "name": {
+        "en": "Ephesians",
+        "mk": "Ефесјаните"
+      },
+      "file": "EPH.json"
+    },
+    {
+      "code": "PHP",
+      "order": 11,
+      "group": "pauline",
+      "chapters": 4,
+      "name": {
+        "en": "Philippians",
+        "mk": "Филипјаните"
+      },
+      "file": "PHP.json"
+    },
+    {
+      "code": "COL",
+      "order": 12,
+      "group": "pauline",
+      "chapters": 4,
+      "name": {
+        "en": "Colossians",
+        "mk": "Колосјаните"
+      },
+      "file": "COL.json"
+    },
+    {
+      "code": "1TH",
+      "order": 13,
+      "group": "pauline",
+      "chapters": 5,
+      "name": {
+        "en": "1 Thessalonians",
+        "mk": "1 Солунјаните"
+      },
+      "file": "1TH.json"
+    },
+    {
+      "code": "2TH",
+      "order": 14,
+      "group": "pauline",
+      "chapters": 3,
+      "name": {
+        "en": "2 Thessalonians",
+        "mk": "2 Солунјаните"
+      },
+      "file": "2TH.json"
+    },
+    {
+      "code": "1TI",
+      "order": 15,
+      "group": "pauline",
+      "chapters": 6,
+      "name": {
+        "en": "1 Timothy",
+        "mk": "1 Тимотеј"
+      },
+      "file": "1TI.json"
+    },
+    {
+      "code": "2TI",
+      "order": 16,
+      "group": "pauline",
+      "chapters": 4,
+      "name": {
+        "en": "2 Timothy",
+        "mk": "2 Тимотеј"
+      },
+      "file": "2TI.json"
+    },
+    {
+      "code": "TIT",
+      "order": 17,
+      "group": "pauline",
+      "chapters": 3,
+      "name": {
+        "en": "Titus",
+        "mk": "Тит"
+      },
+      "file": "TIT.json"
+    },
+    {
+      "code": "PHM",
+      "order": 18,
+      "group": "pauline",
+      "chapters": 1,
+      "name": {
+        "en": "Philemon",
+        "mk": "Филимон"
+      },
+      "file": "PHM.json"
+    },
+    {
+      "code": "HEB",
+      "order": 19,
+      "group": "pauline",
+      "chapters": 13,
+      "name": {
+        "en": "Hebrews",
+        "mk": "Евреите"
+      },
+      "file": "HEB.json"
+    },
+    {
+      "code": "JAS",
+      "order": 20,
+      "group": "general",
+      "chapters": 5,
+      "name": {
+        "en": "James",
+        "mk": "Јаков"
+      },
+      "file": "JAS.json"
+    },
+    {
+      "code": "1PE",
+      "order": 21,
+      "group": "general",
+      "chapters": 5,
+      "name": {
+        "en": "1 Peter",
+        "mk": "1 Петар"
+      },
+      "file": "1PE.json"
+    },
+    {
+      "code": "2PE",
+      "order": 22,
+      "group": "general",
+      "chapters": 3,
+      "name": {
+        "en": "2 Peter",
+        "mk": "2 Петар"
+      },
+      "file": "2PE.json"
+    },
+    {
+      "code": "1JN",
+      "order": 23,
+      "group": "general",
+      "chapters": 5,
+      "name": {
+        "en": "1 John",
+        "mk": "1 Јован"
+      },
+      "file": "1JN.json"
+    },
+    {
+      "code": "2JN",
+      "order": 24,
+      "group": "general",
+      "chapters": 1,
+      "name": {
+        "en": "2 John",
+        "mk": "2 Јован"
+      },
+      "file": "2JN.json"
+    },
+    {
+      "code": "3JN",
+      "order": 25,
+      "group": "general",
+      "chapters": 1,
+      "name": {
+        "en": "3 John",
+        "mk": "3 Јован"
+      },
+      "file": "3JN.json"
+    },
+    {
+      "code": "JUD",
+      "order": 26,
+      "group": "general",
+      "chapters": 1,
+      "name": {
+        "en": "Jude",
+        "mk": "Јуда"
+      },
+      "file": "JUD.json"
+    },
+    {
+      "code": "REV",
+      "order": 27,
+      "group": "revelation",
+      "chapters": 22,
+      "name": {
+        "en": "Revelation",
+        "mk": "Откровение"
+      },
+      "file": "REV.json"
+    }
+  ]
+}

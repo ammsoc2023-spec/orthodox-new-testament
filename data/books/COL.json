@@ -1,0 +1,881 @@
+{
+  "book": {
+    "code": "COL",
+    "order": 12,
+    "name": {
+      "en": "Colossians",
+      "mk": "Колосјаните"
+    },
+    "chapters": 4
+  },
+  "intro": {
+    "en": "**Colossians** was written by St Paul from prison (probably Rome, around AD 60–62) to the church at Colossae in Asia Minor, founded by his co-worker Epaphras. Paul had never visited it. A false teaching had crept in, mixing Jewish food and festival rules, the worship of angels, visions and “philosophy”, as though Christ were not enough. Paul answers with one of the greatest passages about Christ in the New Testament (1:15–20): Christ is the image of the invisible God, the Creator of all things, the Head of the Church, in whom “all the fullness of the Godhead” dwells bodily. Because Christians have died and risen with Him in baptism, they are to seek “the things above” and put on the new self, in the Church and in the Christian home. The letter was carried by Tychicus with Onesimus, whose story is told in Philemon. St John Chrysostom’s twelve Homilies on Colossians are the main guide for this commentary.",
+    "mk": "**Посланието до Колосјаните** Св. апостол Павле го напишал од затвор (најверојатно во Рим, околу 60–62 година) до црквата во Колос во Мала Азија, основана од неговиот соработник Епафрас. Павле никогаш не ја посетил. Се вовлекло лажно учење, мешавина од еврејски правила за храна и празници, обожавање ангели, видении и „филозофија“, како Христос да не е доволен. Павле одговара со еден од највеличествените делови за Христос во Новиот Завет (1,15–20): Христос е образ на невидливиот Бог, Создател на сè, Глава на Црквата, во Кого телесно живее „сета полнота на Божеството“. Бидејќи христијаните умреле и воскреснале со Него во крштевањето, тие треба да го бараат „горното“ и да го облечат новиот човек, во Црквата и во христијанскиот дом. Посланието го однеле Тихик и Онисим, чија приказна е раскажана во Посланието до Филимон. Главен водич за овој коментар се дванаесетте Беседи на Посланието до Колосјаните од Св. Јован Златоуст."
+  },
+  "sections": [
+    {
+      "id": "COL-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 14
+      },
+      "reference": {
+        "en": "Colossians 1:1–14",
+        "mk": "Колосјаните 1,1–14"
+      },
+      "heading": {
+        "en": "Thanksgiving and Prayer",
+        "mk": "Благодарност и молитва"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother,",
+          "mk": "Павле, по волјата Божја апостол на Исус Христос, и братот Тимотеј,"
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "to the saints and faithful brothers in Christ at Colossae: Grace to you and peace from God our Father and the Lord Jesus Christ.",
+          "mk": "до светиите и верните браќа во Исус Христос што се во Колоси: благодат вам и мир од Бога нашиот Отец и Господ Христос!"
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "We give thanks to God the Father of our Lord Jesus Christ, praying always for you,",
+          "mk": "Му благодариме на Бога и Отецот на нашиот Господ Исус Христос, секогаш кога се молиме за вас,"
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "having heard of your faith in Christ Jesus and of the love which you have toward all the saints,",
+          "mk": "бидејќи слушнавме за вашата вера во Христос Исус и за љубовта ваша, која ја имате кон сите светии,"
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "because of the hope which is laid up for you in the heavens, of which you heard before in the word of the truth of the Good News",
+          "mk": "поради надежта која се чува за вас на небесата, за која порано сте слушнале од словото на вистината – Евангелието,"
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "which has come to you, even as it is in all the world and is bearing fruit and growing, as it does in you also, since the day you heard and knew the grace of God in truth,",
+          "mk": "кое е во вас, како и во целиот свет, и принесува плод и расте, како и меѓу вас од оној ден кога ја чувте и познавте Божјата благодат во вистината;"
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "even as you learned from Epaphras our beloved fellow servant, who is a faithful servant of Christ on your behalf,",
+          "mk": "како што и научивте од Епафрас, нашиот возљубен соработник, кој е верен служител Христов заради вас,"
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "who also declared to us your love in the Spirit.",
+          "mk": "и кој нѐ извести за вашата љубов во Духот."
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "For this cause, we also, since the day we heard this, don’t cease praying and making requests for you, that you may be filled with the knowledge of his will in all spiritual wisdom and understanding,",
+          "mk": "Затоа и ние, од оној ден кога го чувме тоа, непрестано се молиме и сакаме да се исполните со познание на Неговата волја во секоја мудрост и духовно разбирање,"
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "that you may walk worthily of the Lord, to please him in all respects, bearing fruit in every good work and increasing in the knowledge of God,",
+          "mk": "та да постапувате достојно за Бога, угодувајќи Му во сѐ, принесувајќи плод во секое добро дело и да растете во познанието на Бога,"
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "en": "strengthened with all power, according to the might of his glory, for all endurance and perseverance with joy,",
+          "mk": "укрепувајќи се со секаква сила преку Неговата славна моќ за секаква трпеливост и великодушност со радост,"
+        },
+        {
+          "c": 1,
+          "v": 12,
+          "en": "giving thanks to the Father, who made us fit to be partakers of the inheritance of the saints in light,",
+          "mk": "благодарејќи Му на Бога и Отецот, Кој нѐ направи способни да учествуваме во наследството на светиите во светлината,"
+        },
+        {
+          "c": 1,
+          "v": 13,
+          "en": "who delivered us out of the power of darkness, and translated us into the Kingdom of the Son of his love,",
+          "mk": "нѐ избави од власта на темнината и нѐ воведе во царството на Својот возљубен Син,"
+        },
+        {
+          "c": 1,
+          "v": 14,
+          "en": "in whom we have our redemption, the forgiveness of our sins.",
+          "mk": "во Кого имаме откуп преку крвта Негова и простување на гревовите."
+        }
+      ],
+      "commentary": {
+        "en": "**Colossae.** Colossae was a small town in the Lycus valley, in today’s Turkey, near Laodicea and Hierapolis. Paul had never visited it. The church was founded by Epaphras, one of Paul’s co-workers. Now Paul, writing from prison, hears that strange teachings are creeping in, a mix of Jewish rules, angel-worship and “philosophy” that made Christ seem not quite enough. His answer, in one word: Christ is everything.\n\n**Faith, love, hope.** Paul thanks God for their “faith in Christ Jesus”, their “love for all the saints”, and “the hope which is laid up for you in heaven”. These three appear together again and again in Paul’s letters. Faith looks to Christ, love reaches out to others, hope looks forward to heaven.\n\n**A growing Gospel.** The Gospel is “bringing forth fruit” in “all the world”. Like a living plant, it spreads and grows wherever it is planted. St John Chrysostom notes Paul’s tactful praise of Epaphras, “a faithful minister of Christ”, so that the Colossians will trust their own teacher.\n\n**A full prayer.** Paul prays that they may be “filled with the knowledge of His will in all wisdom and spiritual understanding”, so that they “walk worthy of the Lord, fully pleasing Him, being fruitful in every good work”. Knowledge is not for showing off; it is for living well. He asks that they be “strengthened with all might… for all patience and longsuffering with joy”. Strength in the Christian life often looks less like dramatic heroism and more like patience.\n\n**Giving thanks.** We give thanks to the Father “who has qualified us to be partakers of the inheritance of the saints in the light”. We did not qualify ourselves; God did.\n\n**Rescued.** “He has delivered us from the power of darkness and conveyed us into the kingdom of the Son of His love, in whom we have redemption through His blood, the forgiveness of sins.” The picture is of a whole population being rescued from an occupying tyrant and transferred into a new kingdom. That is what happened at your baptism: you changed kingdoms.\n\n**A church Paul never visited, yet loves like his own.** St John Chrysostom opens his homilies on Colossians by pointing out a heartwarming detail: Paul had never personally set foot in the small Phrygian town of Colossae! The church there had been planted by Epaphras, one of Paul's faithful co-workers from his Ephesus mission, who later travelled to visit Paul in prison and bring news of their growing faith—along with a warning about strange spiritual teachings creeping into the area. Notice how Paul immediately affirms their genuine Orthodox foundation: he thanks God for their *faith* in Christ Jesus, their *love* for all the saints, and the *hope* laid up for them in heaven! Those three classic Christian virtues—faith, love, and hope—always anchor a healthy parish.\n\n**The Gospel as a living, fruit-bearing tree.** Paul reminds the Colossians that the word of the truth, the Gospel, is not a local secret club; across the entire world \"it is bearing fruit and increasing—as it also does among you, since the day you heard it and understood the grace of God in truth.\" St Theophylact of Ochrid observes that *bearing fruit* refers to inner holiness and virtue, while *increasing* refers to the outward spread of the Church to new hearts and nations. Epaphras is praised as a \"beloved fellow servant\" and \"faithful minister of Christ\" who told Paul of their \"love in the Spirit\"—showing how genuine Christian affection is never mere human sentimentality, but a gift breathed by the Holy Spirit.\n\n**A prayer for full spiritual wisdom and joyful endurance.** Look at the rich, balanced prayer Paul lifts up for them: that they may be filled with the knowledge of God's will in all spiritual wisdom and understanding, so as to \"walk in a manner worthy of the Lord, fully pleasing to Him: bearing fruit in every good work and increasing in the knowledge of God.\" Notice the beautiful circle St John Chrysostom highlights: knowing God produces good works, and walking in good works deepens our knowledge of God! Paul also prays that they be strengthened with all power according to God's glorious might—not for flashy displays, but \"for all endurance and patience with joy\"!\n\n**Rescued from darkness into the Kingdom of the Beloved Son.** Paul's prayer swells into a triumphant thanksgiving to the Father, who has qualified us to share in the inheritance of the saints in light: \"He has delivered us from the domain of darkness and transferred us to the kingdom of His beloved Son, in whom we have redemption, the forgiveness of sins.\" St Cyril of Alexandria notes the Exodus imagery here: just as God rescued Israel from Pharaoh's tyranny and led them into the Promised Land, through baptism and Christ's blood the Father has transferred us out of Satan's dark dominion straight into the radiant Kingdom of His Son!\n\n**Living it.** At every Divine Liturgy the priest begins, “Blessed is the Kingdom of the Father and of the Son and of the Holy Spirit.” Every Sunday we step into the Kingdom Paul describes in verse 13, the kingdom of light. Many Orthodox Christians also pray each morning: “Having risen from sleep, we thank You, O Holy Trinity.” Thanksgiving begins the day.\n\n**Everyday example.** Notice how Paul prays for people he has never met. You can do the same: pray for persecuted Christians in other countries, or for a parish across Sydney, or for a student in your class. You do not need to know them to love them in prayer. And when you feel weak, remember that God’s strength is given “for all patience”. Sometimes simply not giving up is the victory.",
+        "mk": "**Колос.** Колос бил мал град во долината на реката Лик, во денешна Турција, близу Лаодикија и Јерапол. Павле никогаш не го посетил. Црквата ја основал Епафрас, еден од Павловите соработници. Сега Павле, пишувајќи од затвор, слуша дека се вовлекуваат чудни учења, мешавина од еврејски правила, обожавање ангели и „филозофија“ што правела Христос да изгледа како да не е сосема доволен. Неговиот одговор, во еден збор: Христос е сè.\n\n**Вера, љубов, надеж.** Павле Му благодари на Бога за нивната вера во Христос Исус, за нивната љубов кон сите светии и за надежта што им е приготвена на небесата. Овие три постојано се појавуваат заедно во Павловите посланија. Верата гледа кон Христос, љубовта посегнува кон другите, надежта гледа напред кон небото.\n\n**Евангелие што расте.** Евангелието принесува плод во целиот свет. Како живо растение, тоа се шири и расте каде и да се посади. Св. Јован Златоуст ја забележува тактичната пофалба на Павле за Епафрас, „верен служител Христов“, за Колосјаните да имаат доверба во својот учител.\n\n**Целосна молитва.** Павле се моли тие да се исполнат со познанието на Божјата волја во секаква мудрост и духовно разбирање, за да живеат достојно на Господ, угодувајќи Му во сè, принесувајќи плод во секое добро дело. Знаењето не е за фалење; тоа е за добар живот. Тој бара да бидат зајакнати со секаква сила за секакво трпение и долготрпение со радост. Силата во христијанскиот живот често помалку личи на драматично херојство, а повеќе на трпение.\n\n**Благодарност.** Му благодариме на Отецот, Кој нѐ оспособи да учествуваме во наследството на светиите во светлината. Не се оспособивме сами; Бог тоа го направи.\n\n**Избавени.** Тој нѐ избави од власта на темнината и нѐ пренесе во царството на Својот возљубен Син, во Кого имаме откуп преку Неговата крв, простување на гревовите. Сликата е на цел народ што е избавен од окупаторски тиранин и пренесен во ново царство. Тоа се случило при твоето крштевање: го промени царството.\n\n**Црква што Павле никогаш не ја посетил, но ја љуби како своја.** Свети Јован Златоуст на почетокот од своите беседи врз Посланието до Колосјаните забележува еден трогателен детал: Павле никогаш лично не бил во малиот град Колоса! Црквата таму ја основал Епафрас, негов верен соработник, кој дошол да го посети Павле во затворот, носејќи вест за нивната вера, но и загриженост поради чудни лажни учења што почнале да се шират. Павле веднаш го утврдува нивниот вистински темел, благодарејќи Му на Бога за нивната *вера* во Христа Исуса, за нивната *љубов* кон сите светии и за *надежта* што им се чува на небесата — трите неразделни столба на секоја здрава христијанска заедница.\n\n**Евангелието како живо дрво што постојано раѓа плод.** Павле ги потсетува Колосјаните дека Евангелието не е тајна наука за избрани, туку слово на вистината што низ целиот свет „раѓа плод и расте, како и меѓу вас, од денот кога чувте и ја познавте Божјата благодат во вистина“. Свети Теофилакт Охридски објаснува дека *раѓањето плод* значи внатрешен раст во светост и добродетели, а *растењето* значи ширење на Црквата кон нови души и народи. Павле со почит го нарекува Епафрас „возљубен соработник и верен служител Христов“, кој му раскажал за нивната љубов во Духот.\n\n**Молитва за духовна мудрост и радосна истрајност.** Погледнете ја длабоката молитва што Павле непрестајно ја вознесува за нив: да се исполнат со познавање на Божјата волја во сета духовна мудрост и разум, за да живеат достојно за Господа, „раѓајќи плод во секое добро дело и растејќи во познавањето на Бога“. Златоуст го истакнува овој прекрасен духовен круг: познавањето на Бога раѓа добри дела, а одењето во добри дела уште повеќе го продлабочува нашето познавање на Бога! Павле се моли и да се зајакнат со Божјата сила — за „секакво трпение и долготрпеливост со радост“.\n\n**Избавени од темнината во Царството на Возљубениот Син.** Молитвата прераснува во победничка благодарност кон Отецот, Кој нè удостои за учество во наследството на светиите во светлината: „Он нè избави од власта на темнината и нè пренесе во Царството на Својот возљубен Син, во Кого имаме искупување и простување на гревовите.“ Свети Кирил Александриски овде ја гледа сликата на Излезот: како што Бог го избави Израел од египетското ропство, така преку крштението и Христовата крв Отецот нè пренесе од мрачната власт на злото во светлото Царство на Својот Син!\n\n**Благодарно срце што го чува вистинското учење.** Свети Василиј Велики потсетува дека кога христијанинот длабоко ја чувствува оваа благодарност за своето избавување и секојдневно бара духовна мудрост во молитва, ниту една лажна филозофија не може да го измами, зашто тој веќе ја вкусил полнотата на светлината во Христа.\n\n**Како да се живее.** На секоја Божествена Литургија свештеникот почнува: „Благословено е Царството на Отецот и Синот и Светиот Дух.“ Секоја недела влегуваме во Царството што Павле го опишува во стих 13, царството на светлината. Многу православни христијани и секое утро се молат: „Станувајќи од сон, Ти благодариме, Света Троице.“ Благодарноста го започнува денот.\n\n**Пример од секојдневието.** Забележи како Павле се моли за луѓе што никогаш не ги сретнал. Можеш и ти да го правиш истото: моли се за прогонуваните христијани во други земји, за некоја парохија на другиот крај на Сиднеј или за некој ученик во твојот клас. Не мора да ги познаваш за да ги сакаш во молитва. А кога се чувствуваш слаб, сети се дека Божјата сила се дава „за секакво трпение“. Понекогаш едноставно да не се откажеш е победа."
+      },
+      "think": {
+        "en": "Who could you start praying for regularly, even someone you have never met, as Paul prayed for the Colossians?",
+        "mk": "За кого би можел да почнеш редовно да се молиш, дури и за некого што никогаш не си го сретнал, како што Павле се молеше за Колосјаните?"
+      }
+    },
+    {
+      "id": "COL-1-15",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 15
+      },
+      "end": {
+        "c": 1,
+        "v": 23
+      },
+      "reference": {
+        "en": "Colossians 1:15–23",
+        "mk": "Колосјаните 1,15–23"
+      },
+      "heading": {
+        "en": "The Supremacy of Christ",
+        "mk": "Личноста и делото на Христос"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 15,
+          "en": "He is the image of the invisible God, the firstborn of all creation.",
+          "mk": "Тој е слика на невидливиот Бог, првороден пред секое создание;"
+        },
+        {
+          "c": 1,
+          "v": 16,
+          "en": "For by him all things were created in the heavens and on the earth, visible things and invisible things, whether thrones or dominions or principalities or powers. All things have been created through him and for him.",
+          "mk": "бидејќи преку Него е создадено сѐ што е на небесата и што е на земјата, видливо и невидливо; било престоли, било господства, било началства, било власти – сѐ е преку Него и за Него создадено."
+        },
+        {
+          "c": 1,
+          "v": 17,
+          "en": "He is before all things, and in him all things are held together.",
+          "mk": "Тој е пред сѐ, и сѐ во Него стои."
+        },
+        {
+          "c": 1,
+          "v": 18,
+          "en": "He is the head of the body, the assembly, who is the beginning, the firstborn from the dead, that in all things he might have the preeminence.",
+          "mk": "И Тој е глава на телото, односно на Црквата. Тој е почеток, првороден од мртвите, за да има првенство во сѐ."
+        },
+        {
+          "c": 1,
+          "v": 19,
+          "en": "For all the fullness was pleased to dwell in him,",
+          "mk": "Бидејќи во Него благоволи Отецот да ја насели сета полнота,"
+        },
+        {
+          "c": 1,
+          "v": 20,
+          "en": "and through him to reconcile all things to himself by him, whether things on the earth or things in the heavens, having made peace through the blood of his cross.",
+          "mk": "и преку Него да измири сѐ со Себе, или земно, или небесно, творејќи мир со крвта на Неговиот крст."
+        },
+        {
+          "c": 1,
+          "v": 21,
+          "en": "You, being in past times alienated and enemies in your mind in your evil deeds,",
+          "mk": "И вас, кои некогаш бевте отуѓени од Бога, и непријатели поради помислите кон лоши дела,"
+        },
+        {
+          "c": 1,
+          "v": 22,
+          "en": "yet now he has reconciled in the body of his flesh through death, to present you holy and without defect and blameless before him,",
+          "mk": "сега ве примири во телото на Неговото тело, преку Неговата смрт, за да ве претстави пред Себе свети, непорочни и без вина,"
+        },
+        {
+          "c": 1,
+          "v": 23,
+          "en": "if it is so that you continue in the faith, grounded and steadfast, and not moved away from the hope of the Good News which you heard, which was proclaimed in all creation under heaven, of which I, Paul, was made a servant.",
+          "mk": "само ако останете во верата тврди и непоколебливи, и бидете неотклонливи од надежта на Евангелието што го чувте, кое е проповедано на секое поднебесно создание, и Кому што јас, Павле, му станав слуга."
+        }
+      ],
+      "commentary": {
+        "en": "**The image of the invisible God.** Here Paul gives one of the greatest descriptions of Christ in Scripture, probably drawn from an early Christian hymn. Christ “is the image of the invisible God, the firstborn over all creation”. God the Father cannot be seen, but in Christ He is made visible. This verse is at the heart of why Orthodox Christians paint icons: because the invisible God became visible in Christ, we may depict Him. St John of Damascus defended icons on exactly this ground.\n\n**”Firstborn.”** Some ancient heretics, the Arians, used this verse to claim Christ was the first thing God created. St John Chrysostom answers simply: “he said not first created, but firstborn.” “Firstborn” means first in rank, the heir, the one with all rights, not someone made at a point in time. As the Creed says, He is “begotten of the Father before all ages… begotten, not made”.\n\n**Creator of everything.** “For by Him all things were created that are in heaven and that are on earth, visible and invisible, whether thrones or dominions or principalities or powers.” The Colossians were tempted to worship angels; Paul says the angels too were made by Christ. “All things were created through Him and for Him. And He is before all things, and in Him all things consist.” He holds the universe together, from galaxies to atoms.\n\n**Head of the Church.** “And He is the head of the body, the church, who is the beginning, the firstborn from the dead.” He is first in creation and first in the new creation, the Resurrection. “That in all things He may have the preeminence.”\n\n**Fullness and peace.** “For it pleased the Father that in Him all the fullness should dwell.” Christ is not one helper among many; all of God’s fullness lives in Him. Through Him God reconciles “all things to Himself… having made peace through the blood of His cross”. The cross heals not only human beings but the whole broken creation.\n\n**You too.** “And you, who once were alienated and enemies in your mind by wicked works, yet now He has reconciled.” The purpose: to present you “holy, and blameless, and above reproach in His sight”, provided you “continue in the faith, grounded and steadfast”. Salvation is a gift we must not walk away from.\n\n**The greatest cosmic hymn to Jesus Christ in Scripture.** To dismantle every false teaching in Colossae that tried to demote Jesus to one angel or spiritual intermediary among many, Paul breaks into one of the most majestic Christological hymns in the entire Bible. Every single phrase here became a pillar of the Nicene Creed! \"He is the *image of the invisible God*, the *firstborn of all creation*.\" St Athanasius the Great, St Basil the Great, and St John Chrysostom carefully explain both titles against Arian errors: an \"image\" (*eikon*) here is not a flat painting or faint copy, but the living, exact, consubstantial Radiance of the Father—seeing the Son is seeing the Father! And \"firstborn of all creation\" (*prototokos*) does *not* mean Christ was the first creature God made—Paul immediately proves that in the very next line! Rather, \"firstborn\" is a royal biblical title of supreme rank, authority, and inheritance over all creation (just as Psalm 89 calls David God's \"firstborn, the highest of the kings of the earth\").\n\n**Creator and Sustainer of every visible and invisible realm.** Listen to why Christ stands infinitely above all angels and cosmic powers: \"For by Him *all things* were created, in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities—all things were created through Him and for Him. And He is before all things, and in Him all things hold together.\" St John of Damascus and St Cyril of Alexandria point out the airtight logic: if *all things*—including every rank of angels—were created by Him, through Him, and for Him, then Christ Himself is uncreated God, the eternal Creator! Even more tenderly, \"in Him all things hold together\": the universe does not run on autopilot; every atom, every galaxy, and every heartbeat is held in existence moment by moment by the loving power of Jesus Christ.\n\n**Head of the Church and Firstborn from the dead.** The hymn now moves from the first creation to the new creation: \"And He is the head of the body, the church. He is the beginning, the firstborn from the dead, that in everything He might be pre-eminent. For in Him all the fullness of God was pleased to dwell.\" Just as He is Lord of the cosmos, He is the living Head of the Church and the first to rise from the grave into immortal, never-dying life—opening the tomb for all of us!\n\n**Reconciling heaven and earth by the blood of His Cross.** How did Christ heal the cosmic fracture caused by human sin? \"Making peace by the blood of His cross\"—reconciling all things on earth and in heaven! And Paul brings this vast cosmic drama straight home to the Colossians' own hearts: you who were once alienated and hostile in mind, doing evil deeds, He has now reconciled \"in His body of flesh by His death,\" in order to present you holy, blameless, and above reproach—provided you continue steadfast and grounded in the faith, never shifting from the hope of the Gospel!\n\n**Living it.** Look at the dome of an Orthodox church: Christ the Pantocrator, the “Ruler of All”, looks down holding the Gospel. That icon is Colossians 1:15–20 in paint. Everything in the church, and everything in the universe, is under Him and held together by Him.\n\n**Everyday example.** Many people today treat Jesus as one option on a spiritual menu: a good teacher, alongside meditation apps, horoscopes and self-help. Colossians says He is not one option among many. He is the Creator, the One who holds your life together. When everything feels like it is falling apart, remember verse 17: “in Him all things consist.”",
+        "mk": "**Образ на невидливиот Бог.** Тука Павле дава еден од највеличествените описи на Христос во Писмото, најверојатно земен од рана христијанска химна. Христос е образ на невидливиот Бог, роден пред секое создание. Бог Отецот не може да се види, но во Христос Тој станува видлив. Овој стих е во срцето на тоа зошто православните христијани сликаат икони: бидејќи невидливиот Бог стана видлив во Христос, смееме да Го изобразуваме. Св. Јован Дамаскин ги бранел иконите токму врз оваа основа.\n\n**„Првороден“.** Некои древни еретици, аријаните, го користеле овој стих за да тврдат дека Христос е првото нешто што Бог го создал. Св. Јован Златоуст одговара едноставно: Павле не рекол „прв создаден“, туку „првороден“. „Првороден“ значи прв по чест, наследник, оној што ги има сите права, а не некој создаден во одреден миг. Како што вели Символот на верата, Тој е „роден од Отецот пред сите векови… роден, а не создаден“.\n\n**Создател на сè.** Зашто преку Него е создадено сè што е на небото и на земјата, видливото и невидливото, било престоли, господства, началства или власти. Колосјаните биле во искушение да обожаваат ангели; Павле вели дека и ангелите се создадени од Христос. Сè е создадено преку Него и за Него. Тој е пред сè, и сè постои преку Него. Тој ја држи вселената заедно, од галаксиите до атомите.\n\n**Глава на Црквата.** И Тој е Глава на телото, на Црквата; Тој е почетокот, првороден од мртвите. Тој е прв во создавањето и прв во новото создание, Воскресението. За да биде Он прв во сè.\n\n**Полнота и мир.** Зашто на Отецот Му беше угодно во Него да живее сета полнота. Христос не е еден помошник меѓу многумина; сета Божја полнота живее во Него. Преку Него Бог го помирува сè со Себе, воспоставувајќи мир преку крвта на Неговиот крст. Крстот ги исцелува не само луѓето, туку целото скршено создание.\n\n**И вие.** И вас, кои некогаш бевте отуѓени и непријатели по своите мисли и лоши дела, сега ве помири. Целта: да ве претстави свети, непорочни и беспрекорни пред Себе, ако останете во верата, втемелени и цврсти. Спасението е дар од кој не смееме да се оддалечиме.\n\n**Највеличествената вселенска химна за Исуса Христа во Писмото.** За да го разбие секое лажно учење во Колоса што се обидувало да Го сведе Исуса на еден ангел или посредник меѓу многумина, Павле избувнува во една од највозвишените христолошки химни во целата Библија — темел на Никејскиот Символ на верата! „Он е *образ на невидливиот Бог*, *првороден пред секое создание*.“ Свети Атанасиј Велики, Свети Василиј Велики и Свети Јован Златоуст јасно ги објаснуваат двете титули против аријанските заблуди: „образ“ (*икона*) не значи бледа копија, туку жив, совршен, едносуштен Отсјај на Отецот! А „првороден пред секое создание“ *не* значи дека Христос е првото создадено битие — тоа Павле веднаш го побива во следната реченица! „Првороден“ е библиска царска титула за врховен авторитет и првенство над целата творба.\n\n**Создател и Седржител на видливиот и невидливиот свет.** Слушнете зошто Христос стои бескрајно над сите ангели и космички сили: „Зашто преку Него е создадено *сè* што е на небесата и на земјата, видливо и невидливо, било престоли, било господства, било началства, било власти — сè е создадено преку Него и за Него. И Он е пред сè, и сè во Него опстојува.“ Свети Јован Дамаскин и Свети Кирил Александриски ја нагласуваат непобитната вистина: ако *сè* — вклучително и сите ангелски чинови — е создадено преку Него, тогаш Христос е несоздаден Бог! И уште понежно, „сè во Него опстојува“: секоја ѕвезда и секој наш здив постојат миг по миг благодарение на Неговата љубовна сила.\n\n**Глава на Црквата и Првороден од мртвите.** Химната преминува од првото создавање кон новото создавање: „Он е Глава на Телото, на Црквата; Он е почеток, првороден од мртвите, за да има првенство во сè. Зашто во Него благоволи да живее сета полнота.“ Како што е Господар на вселената, така е и жива Глава на Црквата и прв Кој воскресна во бесмртен живот, отворајќи го гробот за сите нас!\n\n**Помирување на небото и земјата преку крвта на Крстот.** Како Христос ја исцели вселенската рана на гревот? „Воспоставувајќи мир преку крвта на Својот крст“, помирувајќи сè на земјата и на небесата! И Павле ја спушта оваа вселенска драма право во срцата на Колосјаните: вас, кои некогаш бевте отуѓени и непријатели по мислите и злите дела, сега ве помири преку Својата смрт во плотско тело, за да ве претстави свети и непорочни.\n\n**Останување цврсти и вкоренети во верата.** Свети Теофилакт Охридски потсетува на важниот услов на крајот: да останеме утврдени и непоколебливи во верата, не отстапувајќи од надежта на Евангелието. Кога знаеме дека Христос е и Создател и Искупител на сè, веќе немаме потреба да бараме никаков друг посредник, туку со мир и благодарност се потпираме единствено на Него.\n\n**Како да се живее.** Погледни во куполата на православната црква: Христос Седржител, „Вседржителот“, гледа надолу држејќи го Евангелието. Таа икона е Колосјаните 1,15–20 во бои. Сè во црквата, и сè во вселената, е под Него и Тој го држи заедно.\n\n**Пример од секојдневието.** Многу луѓе денес Го гледаат Исус како една опција на духовното мени: добар учител, покрај апликациите за медитација, хороскопите и книгите за самопомош. Посланието до Колосјаните вели дека Тој не е една опција меѓу многу. Тој е Создателот, Оној што го држи твојот живот заедно. Кога сè изгледа дека се распаѓа, сети се на стих 17: сè постои преку Него."
+      },
+      "think": {
+        "en": "Is Christ the centre of your life, or one option among many? What would change if He had “the preeminence” in everything?",
+        "mk": "Дали Христос е средиштето на твојот живот, или една опција меѓу многу? Што би се променило ако Тој е „прв во сè“?"
+      }
+    },
+    {
+      "id": "COL-1-24",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 24
+      },
+      "end": {
+        "c": 2,
+        "v": 5
+      },
+      "reference": {
+        "en": "Colossians 1:24–2:5",
+        "mk": "Колосјаните 1,24–2,5"
+      },
+      "heading": {
+        "en": "Paul's Service to the Church",
+        "mk": "Павловата служба на Црквата"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 24,
+          "en": "Now I rejoice in my sufferings for your sake, and fill up on my part that which is lacking of the afflictions of Christ in my flesh for his body’s sake, which is the assembly,",
+          "mk": "Сега се радувам во своите страдања за вас и го пополнувам недостигот од Христовите маки во моето тело за телото Негово, кое е Црквата."
+        },
+        {
+          "c": 1,
+          "v": 25,
+          "en": "of which I was made a servant according to the stewardship of God which was given me toward you to fulfill the word of God,",
+          "mk": "Нејзе ѝ станав служител по Божја наредба што ми е наложена мене за вас, за да го исполнам словото Божјо,"
+        },
+        {
+          "c": 1,
+          "v": 26,
+          "en": "the mystery which has been hidden for ages and generations. But now it has been revealed to his saints,",
+          "mk": "тајната, скриена од векови и родови, а сега откриена на Неговите светии,"
+        },
+        {
+          "c": 1,
+          "v": 27,
+          "en": "to whom God was pleased to make known what are the riches of the glory of this mystery among the Gentiles, which is Christ in you, the hope of glory.",
+          "mk": "на кои Бог пожела да им покаже какво богатство на слава има во таа тајна за незнабошците, односно дека Христос, надежта на славата, е во нас."
+        },
+        {
+          "c": 1,
+          "v": 28,
+          "en": "We proclaim him, admonishing every man and teaching every man in all wisdom, that we may present every man perfect in Christ Jesus;",
+          "mk": "Него ние го проповедаме, вразумувајќи ги сите луѓе и учејќи ги со сета мудрост, за да го претставуваме секој човек совршен во Христос;"
+        },
+        {
+          "c": 1,
+          "v": 29,
+          "en": "for which I also labor, striving according to his working, which works in me mightily.",
+          "mk": "затоа се трудам и се борам. Зашто Неговата сила со голема моќ дејствува во мене."
+        },
+        {
+          "c": 2,
+          "v": 1,
+          "en": "For I desire to have you know how greatly I struggle for you and for those at Laodicea, and for as many as have not seen my face in the flesh;",
+          "mk": "Сакам да знаете во каква голема борба сум заради вас и заради оние што се во Лаодикија и во Јерапол, и поради сите, кои не ме видоа лично."
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "en": "that their hearts may be comforted, they being knit together in love, and gaining all riches of the full assurance of understanding, that they may know the mystery of God, both of the Father and of Christ,",
+          "mk": "Нека се охрабрат срцата нивни та, соединети во љубов во секое богатство, со потполно разбирање, да ја познаат тајната на Бога и Отецот и на Христос,"
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "en": "in whom all the treasures of wisdom and knowledge are hidden.",
+          "mk": "во Кого се скриени сите сокровишта на мудроста и знаењето."
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "en": "Now I say this that no one may delude you with persuasiveness of speech.",
+          "mk": "А ова ви го велам за да не ве измами некој со лукави зборови;"
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "en": "For though I am absent in the flesh, yet I am with you in the spirit, rejoicing and seeing your order, and the steadfastness of your faith in Christ.",
+          "mk": "зашто, макар и да сум отсутен со телото, со духот сум при вас, радувајќи се и гледајќи го вашиот ред и цврстината на вашата вера во Христа."
+        }
+      ],
+      "commentary": {
+        "en": "**1:24: Rejoicing in suffering.** “I now rejoice in my sufferings for you, and fill up in my flesh what is lacking in the afflictions of Christ, for the sake of His body, which is the church.” This is a puzzling verse. Was something missing from Christ’s sacrifice? No. The Fathers explain that Christ’s sufferings were complete for our salvation, but because the Church is His Body, He continues to suffer in His members. St John Chrysostom explains that Christ regards the sufferings of His servants as His own; when Paul is beaten for the Church, Christ is suffering in him. Remember Christ’s words to Saul on the road to Damascus: “Why are you persecuting Me?”\n\n**1:25–27: The mystery.** Paul’s job is “to fulfill the word of God, the mystery which has been hidden from ages and from generations, but now has been revealed to His saints”. And what is it? “Christ in you, the hope of glory.” Not just Christ beside you, or above you, but in you. This is the heart of Orthodox spirituality: Christ dwelling within us by the Holy Spirit, transforming us from the inside.\n\n**1:28–29: Every person.** “Him we preach, warning every man and teaching every man in all wisdom, that we may present every man perfect in Christ Jesus.” Notice “every man” three times. The Gospel is not for a spiritual elite. Every person is meant for perfection in Christ, and Paul works for it “according to His working which works in me mightily”.\n\n**2:1–3: Hidden treasures.** Paul labours in prayer for people he has never seen, that their hearts may be “knit together in love”, reaching “the full assurance of understanding”. In Christ “are hidden all the treasures of wisdom and knowledge”. You do not need secret knowledge or special techniques beyond Christ; every treasure is in Him.\n\n**2:4–5: Do not be fooled.** Paul writes this “lest anyone should deceive you with persuasive words”. He rejoices to see their “good order and the steadfastness of your faith in Christ”. “Good order” is a military term: soldiers standing in their ranks.\n\n**Filling up what is lacking in Christ's afflictions—what does Paul mean?** One verse here often puzzles readers at first glance: \"Now I rejoice in my sufferings for your sake, and in my flesh I am filling up what is lacking in Christ's afflictions for the sake of His body, that is, the church.\" Does Paul mean Christ's sacrifice on the Cross was somehow incomplete? Absolutely not! St John Chrysostom and St Theophylact of Ochrid explain this crystal clearly: Christ's redeeming sacrifice on Golgotha was 100 percent complete and needs nothing added to it! What remains \"lacking\"—still ongoing in history—is the *missionary suffering* of the Church, Christ's Body, as apostles and believers carry that finished Cross out to every nation and endure persecution for love of their neighbours. Because Christ is united with His Church as Head to Body (remember what Jesus told Paul on the Damascus road: \"Saul, why are you persecuting *Me*?\"), every hardship Paul bears for the flock is Christ's own loving endurance continuing through His members!\n\n**\"Christ in you, the hope of glory!\"** Paul describes his calling as a steward entrusted to make the word of God fully known—the mystery hidden for ages and generations, now revealed to the saints. And what is the dazzling core of this mystery among the Gentiles? Five unforgettable words: \"**Christ in you, the hope of glory!**\" St Cyril of Alexandria and St Gregory Palamas marvel at this Orthodox truth: salvation is not merely a legal pardon stamped in a distant courtroom; it is the living Christ Himself coming to dwell inside human hearts by the Holy Spirit, filling us even now with the sure hope of eternal glory!\n\n**Presenting *every person* mature in Christ.** Notice the stunning word Paul repeats three times in a single sentence: \"Him we proclaim, warning *everyone* and teaching *everyone* with all wisdom, that we may present *everyone* mature in Christ.\" Against elitist sects in Colossae that reserved \"higher secrets\" for a tiny club of spiritual VIPs, Paul insists that the full wisdom of Christ belongs to *every single believer*—young or old, educated or simple, slave or free! And how does Paul toil for their maturity? \"Struggling with all His energy that He powerfully works within me\"—another golden portrait of Orthodox *synergy*, where human effort and divine grace (*energeia*) work together as one.\n\n**All the treasures of wisdom hidden in Christ.** Looking ahead to the Colossians and nearby Laodiceans—whom he has never even met face to face—Paul tells them how intensely he struggles in prayer for them, so that their hearts may be knit together in love and reach full assurance of understanding in Christ, \"in whom are hidden all the treasures of wisdom and knowledge.\" Why? So that no one may delude them with slick, plausible-sounding arguments! When you already possess the treasure chest itself—Christ—you never need to chase hollow spiritual fads.\n\n**Living it.** At Holy Communion we receive Christ into our very bodies. That is “Christ in you” in the most literal way. Before Communion we pray, “I believe, O Lord, and I confess that You are truly the Christ, the Son of the living God.” St Gregory Palamas taught that through the Mysteries and prayer, Christ truly makes His home in us.\n\n**Everyday example.** Sometimes faith is costly: friends think you are odd for going to church, or you miss something fun because of a fast or a service. Paul says such sufferings are joined to Christ’s. Nothing offered to Him is wasted. When it is hard, whisper verse 27 to yourself: ‘Christ in me, the hope of glory.’",
+        "mk": "**1,24: Радост во страдањата.** Сега се радувам во своите страдања за вас и го дополнувам во своето тело она што недостасува од Христовите маки, заради Неговото тело, кое е Црквата. Ова е загатлив стих. Дали нешто недостасувало во Христовата жртва? Не. Отците објаснуваат дека Христовите страдања се совршени за нашето спасение, но бидејќи Црквата е Негово Тело, Тој продолжува да страда во Своите членови. Св. Јован Златоуст објаснува дека Христос ги смета страдањата на Своите слуги за Свои; кога Павле е тепан заради Црквата, Христос страда во него. Сети се на Христовите зборови до Савле на патот за Дамаск: „Зошто Ме гониш?“\n\n**1,25–27: Тајната.** Задачата на Павле е да го исполни Божјото слово, тајната што била скриена од вековите и од родовите, а сега им е откриена на Неговите светии. А што е таа? „Христос во вас, надежта на славата.“ Не само Христос покрај тебе или над тебе, туку во тебе. Тоа е срцето на православната духовност: Христос што живее во нас преку Светиот Дух и нѐ преобразува одвнатре.\n\n**1,28–29: Секој човек.** Него Го проповедаме, опоменувајќи го секој човек и поучувајќи го секој човек во секаква мудрост, за да го претставиме секој човек совршен во Христос Исус. Забележи „секој човек“ три пати. Евангелието не е за духовна елита. Секој човек е повикан на совршенство во Христос, а Павле се труди за тоа според Неговата сила што силно дејствува во него.\n\n**2,1–3: Скриени богатства.** Павле се подвизува во молитва за луѓе што никогаш не ги видел, нивните срца да се соединат во љубов и да стигнат до полнотата на разбирањето. Во Христос се скриени сите богатства на мудроста и знаењето. Не ти треба тајно знаење или посебни техники надвор од Христос; секое богатство е во Него.\n\n**2,4–5: Не дозволувајте да ве измамат.** Павле го пишува ова за никој да не ги измами со убедливи зборови. Се радува кога го гледа нивниот ред и цврстината на нивната вера во Христос. „Ред“ е воен израз: војници што стојат во своите редови.\n\n**Дополнување на Христовите страдања — што навистина значи ова?** Еден стих овде често ги збунува читателите на прв поглед: „Сега се радувам во своите страдања за вас и го дополнувам во своето тело она што недостига од маките Христови за Неговото Тело, кое е Црквата.“ Дали Павле вели дека Христовата жртва на Крстот била нецелосна? Никако! Свети Јован Златоуст и Свети Теофилакт Охридски јасно објаснуваат: искупителната жртва на Голгота е стопроцентно совршена и ништо не ѝ недостига! Она што продолжува во историјата се *мисионерските страдања* на Црквата додека Евангелието се носи до сите народи. Бидејќи Христос е неразделно соединет со Своето Тело (сети се на зборовите „Савле, зошто *Ме* гониш?“), секоја мака што апостолот ја трпи од љубов кон верниците е продолжение на Христовото сострадално служење во Неговите членови.\n\n**„Христос во вас, надежта на славата!“** Павле се опишува како верен домоуправител на Божјото слово — тајната скриена со векови, а сега откриена на светиите. А што е блескавото срце на оваа тајна меѓу народите? Пет незаборавни збора: „**Христос во вас, надежта на славата!**“ Свети Кирил Александриски и Свети Григориј Палама истакнуваат дека спасението не е само далечна правна пресуда, туку самиот жив Христос Кој се вселува во човечките срца преку Светиот Дух и уште сега нè исполнува со сигурната надеж за вечна слава.\n\n**Да се претстави *секој човек* совршен во Христа.** Забележете го зборот што Павле го повторува трипати во една реченица: „Него Го проповедаме, вразумувајќи го *секој човек* и поучувајќи го *секој човек* со сета мудрост, за да го претставиме *секој човек* совршен во Христа.“ Наспроти елитистичките секти што чувале „тајни знаења“ само за мала група избрани, Павле објавува дека полнотата на Христовата мудрост му припаѓа на секој верник! А за таа цел тој се труди и се бори според Христовата сила (*енергија*) што моќно дејствува во него — уште една прекрасна слика на православната синергија.\n\n**Сите ризници на мудроста скриени во Христа.** Дури и за Колосјаните и Лаодикијците кои никогаш не му го виделе лицето, Павле се бори во молитва, за нивните срца да се утешат и соединат во љубов и да дојдат до полно разбирање на Христа, „во Кого се скриени сите ризници на мудроста и знаењето“.\n\n**Заштита од слаткоречиви измами.** Павле го пишува ова за никој да не ги измами со убедливи, но празни зборови. Свети Василиј Велики потсетува: кога во Христа веќе ја имаш целата ризница на божествената мудрост и љубов, и кога стоиш во црковен ред и цврста вера, ниедна модерна духовна измама не може да те оддалечи од вистината.\n\n**Како да се живее.** Во Светата Причест Го примаме Христос во самото наше тело. Тоа е „Христос во вас“ на најбуквален начин. Пред Причест се молиме: „Верувам, Господи, и исповедувам дека Ти си навистина Христос, Синот на живиот Бог.“ Св. Григориј Палама учел дека преку светите тајни и молитвата Христос навистина се вселува во нас.\n\n**Пример од секојдневието.** Понекогаш верата чини: другарите мислат дека си чуден затоа што одиш в црква, или пропушташ нешто забавно поради пост или служба. Павле вели дека таквите страдања се соединети со Христовите. Ништо што Му е принесено Нему не е залудно. Кога е тешко, шепни си го стих 27: „Христос во мене, надежта на славата.“"
+      },
+      "think": {
+        "en": "What difference does it make to you that Christ is not only with you but “in you”?",
+        "mk": "Каква разлика прави за тебе тоа што Христос не е само со тебе, туку „во тебе“?"
+      }
+    },
+    {
+      "id": "COL-2-6",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 6
+      },
+      "end": {
+        "c": 2,
+        "v": 15
+      },
+      "reference": {
+        "en": "Colossians 2:6–15",
+        "mk": "Колосјаните 2,6–15"
+      },
+      "heading": {
+        "en": "Not Philosophy but Christ",
+        "mk": "Полнота на животот во Христос"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 6,
+          "en": "As therefore you received Christ Jesus the Lord, walk in him,",
+          "mk": "Поради тоа, како што Го примивте Господ Исус Христос, така и одете по Него,"
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "en": "rooted and built up in him and established in the faith, even as you were taught, abounding in it in thanksgiving.",
+          "mk": "вкоренети и утврдени во Него и укрепени во верата, како што сте научени, изобилувајќи во неа со благодарност."
+        },
+        {
+          "c": 2,
+          "v": 8,
+          "en": "Be careful that you don’t let anyone rob you through his philosophy and vain deceit, after the tradition of men, after the elemental spirits of the world, and not after Christ.",
+          "mk": "Браќа, пазете некој да не ве заведе со филозофија и со празна измама што се потпира на човечкото предание, на стихиите на светот, а не по Христос;"
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "en": "For in him all the fullness of the Deity dwells bodily,",
+          "mk": "зашто во Него телесно живее сета полнота на Божеството,"
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "en": "and in him you are made full, who is the head of all principality and power.",
+          "mk": "и вие да бидете исполнети во Него, Кој е глава на секое началство и власт;"
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "en": "In him you were also circumcised with a circumcision not made with hands, in the putting off of the body of the sins of the flesh, in the circumcision of Christ,",
+          "mk": "во Него сте и обрезани преку неракотворено обрезание, откако го соблековте гревовното тело на плотта преку обрезанието Христово;"
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "en": "having been buried with him in baptism, in which you were also raised with him through faith in the working of God, who raised him from the dead.",
+          "mk": "откако се погребавте со Него во крштевањето, во кое заедно со Него и воскреснавте преку вера во силата на Бога, Кој Го воскресна од мртвите."
+        },
+        {
+          "c": 2,
+          "v": 13,
+          "en": "You were dead through your trespasses and the uncircumcision of your flesh. He made you alive together with him, having forgiven us all our trespasses,",
+          "mk": "И вас, кои бевте мртви во гревовите и во необрезанието на вашето тело, Тој заедно со Него ве оживи, простувајќи ви ги сите гревови;"
+        },
+        {
+          "c": 2,
+          "v": 14,
+          "en": "wiping out the handwriting in ordinances which was against us. He has taken it out of the way, nailing it to the cross.",
+          "mk": "извршувајќи го ракописаниот закон, кој со своите прописи стана наш непријател, кого Тој го зеде од средината и го прикова на крстот;"
+        },
+        {
+          "c": 2,
+          "v": 15,
+          "en": "Having stripped the principalities and the powers, he made a show of them openly, triumphing over them in it.",
+          "mk": "и, откако ја зграби силата од началствата и властите, Тој ги изложи јавно на позор и славејќи ја во Себе победата над нив."
+        }
+      ],
+      "commentary": {
+        "en": "**Keep walking.** “As you therefore have received Christ Jesus the Lord, so walk in Him, rooted and built up in Him and established in the faith.” Paul mixes images: a tree with roots, a building on foundations, a walker on a path. The Christian life began with receiving Christ; it continues by staying in Him. And the atmosphere is gratitude: “abounding in it with thanksgiving”.\n\n**Empty philosophy.** “Beware lest anyone cheat you through philosophy and empty deceit, according to the tradition of men, according to the basic principles of the world, and not according to Christ.” Paul is not against thinking; the Church Fathers were brilliant thinkers, and St Basil and St Gregory studied philosophy in Athens. He is against ideas that take you captive and lead you away from Christ. The word “cheat” literally means “to carry off as plunder”. Some ideas kidnap the soul.\n\n**All the fullness.** “For in Him dwells all the fullness of the Godhead bodily; and you are complete in Him.” This is one of the clearest statements in Scripture that Jesus is fully God, and “bodily”, truly human. And because He is full, “you are complete in Him”. You do not need to add anything: not secret knowledge, not angel-worship, not extra rules.\n\n**The true circumcision is baptism.** Believers have received “the circumcision made without hands”, “buried with Him in baptism, in which you also were raised with Him through faith in the working of God”. The Fathers saw baptism as the Christian fulfilment of circumcision. Just as Jewish boys were circumcised as infants on the eighth day, so the Orthodox Church baptises infants, bringing them into the covenant. In the Orthodox baptismal service, the child is plunged three times into the water: buried with Christ, and raised with Him.\n\n**The debt cancelled.** God “made alive together with Him” those who were “dead in your trespasses”, “having forgiven you all trespasses, having wiped out the handwriting of requirements that was against us… having nailed it to the cross.” The picture is of an IOU, a signed record of debt. Christ took it and nailed it to the cross. Paid in full.\n\n**Triumph.** “Having disarmed principalities and powers, He made a public spectacle of them, triumphing over them in it.” A Roman general returning from war would parade his defeated enemies through the streets in a “triumph”. On the cross, which looked like defeat, Christ was actually leading the devil and his powers in chains. St John Chrysostom loves this paradox: the cross, an instrument of shame, became the trophy of victory.\n\n**Keep walking in the same Christ you received.** Paul now directly addresses the spiritual confusion knocking at Colossae's door, starting with a simple, grounding rule: \"Therefore, as you received Christ Jesus the Lord, so walk in Him, rooted and built up in Him and established in the faith, just as you were taught, abounding in thanksgiving.\" Notice the four vivid images St John Chrysostom highlights: *walking* (steady daily movement), *rooted* (like a deep tree anchored in good soil), *built up* (like a stone house rising on solid bedrock), and *abounding in thanksgiving* (the surest mark of a healthy Orthodox soul!).\n\n**Beware of hollow \"philosophy\" when you already have the Fullness.** \"See to it that no one takes you captive by philosophy and empty deceit, according to human tradition, according to the elemental spirits of the world, and not according to Christ.\" St Basil the Great and St John Chrysostom clarify that Paul is not attacking honest reason, medicine, or sound learning; he is exposing pretentious religious systems in Colossae that mixed pagan astrology, mystical speculation, and human rules to claim you needed extra cosmic passwords beyond Jesus Christ! Paul demolishes that entire illusion in two thunderous sentences: \"For in Him the whole fullness of deity dwells bodily, and you have been filled in Him, who is the head of all rule and authority.\" Read that again! The entire fullness of God's own divine nature dwells *bodily* in the Incarnate Christ—and by being united to Him, we already share in His fullness! Looking for spiritual \"upgrades\" outside Christ is like leaving an ocean to hunt for drops in a dry puddle.\n\n**Baptism: the true circumcision of the heart.** What about teachers pressuring Gentiles to undergo physical circumcision? Paul explains that in Christ believers have already received a far deeper circumcision—\"made without hands, by putting off the body of the flesh, by the circumcision of Christ, having been buried with Him in baptism, in which you were also raised with Him through faith in the powerful working of God, who raised Him from the dead.\" St Cyril of Jerusalem and St Theophylact of Ochrid point to this passage as the classic Orthodox explanation of Holy Baptism: going down into the baptismal water is a real mystical burial with Christ, and rising out of it is a real resurrection into His new life!\n\n**The debt nailed to the Cross and the enemy disarmed.** Paul ends this section with one of the most thrilling victory scenes in Scripture. Every human sin stood like a signed IOU—a \"record of debt\" (*cheirographon*) with its legal demands accusing us before God. What did Christ do with that crushing bill? He \"set it aside, nailing it to the cross\"! Even more, He \"disarmed the rulers and authorities\"—the demonic powers that held humanity hostage through guilt and fear of death—\"and put them to open shame, by triumphing over them in Him [or in the Cross].\" On Golgotha, the Cross looked like Rome's execution stake; in reality, it was Christ's royal triumphal chariot shattering Satan's kingdom forever!\n\n**Walking steadily in gratitude and freedom.** St John Chrysostom reminds us that remembering our baptism—buried with Christ, raised with Him, and set free from the cancelled debt nailed to His Cross—keeps us completely immune to spiritual anxiety or superstitious fear, anchoring our daily life in joyful thanksgiving.\n\n**Living it.** In the icon of the Resurrection, Christ stands on the broken gates of Hades, with locks and chains scattered below, pulling Adam and Eve out of their tombs. That is Colossians 2:15 painted. “Christ is risen from the dead, trampling down death by death!”\n\n**Everyday example.** At uni, online or among friends you will meet many “philosophies”: you are just a random collection of atoms; truth is whatever you feel; success is everything. Some contain bits of truth. But ask: does this idea lead me towards Christ or away from Him? You are allowed to ask hard questions; the Orthodox tradition has deep answers. But do not let anyone carry you off as plunder.",
+        "mk": "**Продолжете да одите.** Како што Го примивте Господ Исус Христос, така и живејте во Него, вкоренети и изградени во Него и утврдени во верата. Павле меша слики: дрво со корени, зграда на темели, патник на пат. Христијанскиот живот почнал со примање на Христос; продолжува со останување во Него. А атмосферата е благодарност: изобилувајте во неа со благодарност.\n\n**Празна филозофија.** Пазете некој да не ве заведе со филозофија и празна измама според човечкото предание, според стихиите на светот, а не според Христос. Павле не е против размислувањето; црковните Отци биле брилијантни мислители, а Св. Василиј и Св. Григориј студирале филозофија во Атина. Тој е против идеите што те заробуваат и те одведуваат од Христос. Зборот „заведе“ буквално значи „да однесе како плен“. Некои идеи ја киднапираат душата.\n\n**Сета полнота.** Зашто во Него телесно живее сета полнота на Божеството, и вие сте исполнети во Него. Ова е една од најјасните изјави во Писмото дека Исус е целосно Бог и, „телесно“, вистински човек. А бидејќи Тој е полн, вие сте исполнети во Него. Не треба ништо да додаваш: ниту тајно знаење, ниту обожавање ангели, ниту дополнителни правила.\n\n**Вистинското обрезание е крштевањето.** Верниците го примија обрезанието што не е направено со раце, погребани со Него во крштевањето, во кое и воскреснаа со Него преку верата во силата Божја. Отците го гледале крштевањето како христијанско исполнување на обрезанието. Како што еврејските момчиња биле обрежувани како бебиња во осмиот ден, така и Православната Црква ги крштева бебињата, воведувајќи ги во заветот. Во православниот чин на крштевањето детето се потопува три пати во водата: погребано со Христос и воскреснато со Него.\n\n**Долгот е избришан.** Бог ги оживеа со Него оние што беа мртви во престапите, простувајќи им ги сите престапи, бришејќи го ракописот на долгот што беше против нас… приковувајќи го на крстот. Сликата е на признаница, потпишан запис за долг. Христос го зеде и го прикова на крстот. Целосно платено.\n\n**Триумф.** Откако ги разоружа началствата и властите, јавно ги изложи на срам, триумфирајќи над нив преку крстот. Римски војсководец што се враќал од војна ги водел своите победени непријатели низ улиците во „триумф“. На крстот, што изгледал како пораз, Христос всушност ги водел ѓаволот и неговите сили во окови. Св. Јован Златоуст го сака овој парадокс: крстот, оруѓе на срамот, стана трофеј на победата.\n\n**Продолжете да одите во истиот Христос Кого Го примивте.** Павле директно се соочува со духовната збунетост во Колоса, започнувајќи со едноставно и цврсто правило: „Како што Го примивте Христа Исуса Господа, така и живејте во Него — вкоренети и назидани во Него, утврдени во верата, како што сте научени, изобилувајќи со благодарност.“ Свети Јован Златоуст ги истакнува четирите живи слики: *одење* (постојан секојдневен чекор), *вкоренетост* (како длабоко дрво), *назиданост* (како куќа на карпа) и *изобилување во благодарност* — најсигурниот знак на здрава православна душа!\n\n**Чувајте се од празна „филозофија“ кога ја имате Полнотата.** „Гледајте никој да не ве зароби со филозофија и празна измама, по човечко предание, по стихиите на светот, а не по Христа.“ Свети Василиј Велики и Златоуст појаснуваат дека Павле не го напаѓа здравиот разум или науката, туку лажните духовни системи во Колоса што мешале астрологија, мистични измислици и човечки правила, тврдејќи дека покрај Христа се потребни дополнителни тајни клучеви! Павле го урива сето тоа со две силни реченици: „Зашто во Него живее сета полнота на Божеството телесно, и вие сте исполнети во Него, Кој е Глава на секое началство и власт.“ Кога целата полнота на Бога живее телесно во Христа и ние сме исполнети во Него, барањето духовни „додатоци“ надвор од Христа е како да го оставиш океанот за да бараш вода во сува бара.\n\n**Крштението — вистинското обрезание на срцето.** Павле објаснува дека во Христа верниците веќе примиле подлабоко, неракотворено обрезание — „погребани со Него во крштението, во кое и воскреснавте со Него преку верата во силата на Бога Кој Го воскресна од мртвите“. Свети Кирил Ерусалимски и Свети Теофилакт Охридски во овие зборови го гледаат класичното православно учење за Светото Крштение: слегувањето во водата е вистинско погребување со Христа, а излегувањето е вистинско воскресение во нов живот!\n\n**Долгот прикован на Крстот и разоружаниот непријател.** Павле завршува со величествена слика на победа: нашето „ракописание“ (*хирографон* — списокот на нашите гревови и долгови) Христос го избриша и го прикова на Крстот! И уште повеќе, ги разоружа темните демонски сили што нè држеа во страв од смртта и јавно ги посрами, триумфирајќи над нив преку Крстот!\n\n**Радосна слобода на искупените.** Затоа во Православната Црква Крстот не е знак на пораз, туку победничка кочија на нашиот Цар Кој ја искина пресудата против нас и нè оживе заедно со Себе во простување, слобода и вечна надеж. Свети Јован Златоуст потсетува дека живото сеќавање на нашето крштение — погребани со Христа, воскреснати со Него и ослободени од долгот прикован на Крстот — нè чува од секој духовен страв и суеверие. Кога остануваме вкоренети во Христа, во Кого живее сета полнота на Божеството телесно, веќе не нè заведуваат празни човечки учења, туку чекориме секој ден во благодарност, слобода и цврста вера во нашиот победнички Господ. Во таа благодарна слобода, секој верник расте сигурно и мирно во живото заедништво на Црквата.\n\n**Како да се живее.** На иконата на Воскресението Христос стои врз скршените порти на адот, со брави и синџири расфрлани под Него, и ги извлекува Адам и Ева од нивните гробови. Тоа е Колосјаните 2,15 насликано. „Христос воскресна од мртвите, со смртта смртта ја победи!“\n\n**Пример од секојдневието.** На факултет, на интернет или меѓу другарите ќе сретнеш многу „филозофии“: ти си само случаен збир атоми; вистина е она што го чувствуваш; успехот е сè. Некои содржат делчиња вистина. Но прашај се: дали оваа идеја ме води кон Христос или подалеку од Него? Смееш да поставуваш тешки прашања; православното предание има длабоки одговори. Но не дозволувај некој да те однесе како плен."
+      },
+      "think": {
+        "en": "What idea or “philosophy” from the world around you most challenges your faith, and where could you look for an Orthodox answer?",
+        "mk": "Која идеја или „филозофија“ од светот околу тебе најмногу ја предизвикува твојата вера, и каде би можел да побараш православен одговор?"
+      }
+    },
+    {
+      "id": "COL-2-16",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 16
+      },
+      "end": {
+        "c": 2,
+        "v": 23
+      },
+      "reference": {
+        "en": "Colossians 2:16–23",
+        "mk": "Колосјаните 2,16–23"
+      },
+      "heading": {
+        "en": "Not Legalism but Christ",
+        "mk": "Да се умре и да се живее во Христос"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 16,
+          "en": "Let no one therefore judge you in eating or drinking, or with respect to a feast day or a new moon or a Sabbath day,",
+          "mk": "Па така, никој нека не ве осудува за јадење или пиење, или за некој празник, или за млад месец или саботи;"
+        },
+        {
+          "c": 2,
+          "v": 17,
+          "en": "which are a shadow of the things to come; but the body is Christ’s.",
+          "mk": "тоа е само сенка на она што доаѓа, а телото е Христос."
+        },
+        {
+          "c": 2,
+          "v": 18,
+          "en": "Let no one rob you of your prize by self-abasement and worshiping of the angels, dwelling in the things which he has not seen, vainly puffed up by his fleshly mind,",
+          "mk": "Никој своеволно да не ве мами со смиреномудрост и служење на ангелите, впуштајќи се во она што не го видел, гордеејќи се залудо со својот телесен ум,"
+        },
+        {
+          "c": 2,
+          "v": 19,
+          "en": "and not holding firmly to the Head, from whom all the body, being supplied and knit together through the joints and ligaments, grows with God’s growth.",
+          "mk": "и не се придружи кон Главата, од Која целото тело, поддржано преку зглобови и врски, расте со растење според Бога."
+        },
+        {
+          "c": 2,
+          "v": 20,
+          "en": "If you died with Christ from the elemental spirits of the world, why, as though living in the world, do you subject yourselves to ordinances,",
+          "mk": "И така, ако вие со Христос умревте за почетоците на светот, тогаш зошто се препирате, како уште да живеете во светот;"
+        },
+        {
+          "c": 2,
+          "v": 21,
+          "en": "“Don’t handle, nor taste, nor touch”",
+          "mk": "„Не се фаќај, не вкусувај, не пипај!“"
+        },
+        {
+          "c": 2,
+          "v": 22,
+          "en": "(all of which perish with use), according to the precepts and doctrines of men?",
+          "mk": "Сите тие се определени за распаѓање – кога се управуваат според човечките заповеди и учења."
+        },
+        {
+          "c": 2,
+          "v": 23,
+          "en": "These things indeed appear like wisdom in self-imposed worship, humility, and severity to the body, but aren’t of any value against the indulgence of the flesh.",
+          "mk": "Тие само наликуваат на мудрост во своеволното богослужење, во лажните понизности и во нештедењето на телото, но тоа нема никаква вредност, освен што го заситуваат телото."
+        }
+      ],
+      "commentary": {
+        "en": "**Shadow and substance.** “So let no one judge you in food or in drink, or regarding a festival or a new moon or sabbaths, which are a shadow of things to come, but the substance is of Christ.” A shadow tells you something real is nearby, but you would not hug a shadow when the person is standing in front of you. The Old Testament rules about food and holy days pointed to Christ. St John Chrysostom compares them to the way a teacher uses simple letters with small children: good for a stage, but meant to lead beyond themselves.\n\n**Wait, but we fast!** Someone might ask: does this mean Orthodox fasting is wrong? No. Paul is warning against rules imposed as a way to earn salvation, or as superstition about “unclean” foods. Orthodox fasting is different: it is not because food is bad (we feast joyfully afterwards!), but as training in self-control, freely chosen in love, together with prayer and almsgiving. The question is always whether a practice brings us closer to Christ or replaces Him.\n\n**False humility and angel worship.** The false teachers boasted of visions and “worship of angels” and a showy “false humility”. But such a person is “vainly puffed up by his fleshly mind, and not holding fast to the Head”. The Orthodox Church honours the angels, especially on the feast of the Archangels Michael and Gabriel (8/21 November), but worships God alone. Everything must be connected to Christ the Head, from whom “all the body… grows with the increase that is from God”.\n\n**“Do not touch!”** If you “died with Christ from the basic principles of the world”, why live by rules like “Do not touch, do not taste, do not handle”? Chrysostom notes that Paul is almost mocking the false teachers, as if they were nervously avoiding great dangers, when these are things “things which perish with the using”. Food goes into the stomach and is gone; it cannot make you holy or unholy by itself.\n\n**An appearance of wisdom.** Such rules “have an appearance of wisdom in self-imposed religion, false humility, and neglect of the body, but are of no value against the indulgence of the flesh”. Strict-looking rules, cut off from Christ, cannot actually change the heart. Only grace, received in the Church, transforms us.\n\n**Shadow versus substance—why Christ is the reality.** Because Christ has cancelled our debt and triumphed over every cosmic power, Paul tells the Colossians to refuse intimidation from self-appointed spiritual policemen: \"Therefore let no one pass judgment on you in questions of food and drink, or with regard to a festival or a new moon or a Sabbath. These are a shadow of the things to come, but the substance belongs to Christ.\" St John Chrysostom loves the painter's metaphor here! Before an artist paints a portrait in full colour, he sketches a rough outline or shadow on the canvas; once the radiant finished portrait arrives, you do not throw away the painting to stare at the preliminary pencil sketch! In the same way, the Old Covenant kosher rules, new moons, and Sabbath shadows served their noble purpose pointing forward to Christ—now that Christ Himself has come, the living Body (*soma*, \"substance\") is right in front of us!\n\n**Why Orthodox fasting is the opposite of Colossian legalism.** A thoughtful reader might ask: \"Wait—if Paul warns against judging over food and drink, why does the Orthodox Church keep Lent and Wednesday/Friday fasts?\" St Basil the Great and St John Chrysostom answer clearly! The false teachers in Colossae treated certain foods as ritually *impure* or evil in themselves, or claimed abstaining from them magically earned cosmic favour with angels. Orthodox fasting is the exact opposite: we never call meat, dairy, or wine \"evil\"—God created all food good, and we feast joyfully on Pascha and Sundays! Rather, Orthodox fasting is gentle, voluntary spiritual training (*askesis*)—like an athlete training the body so our appetites serve Christ instead of ruling us, always paired with mercy, prayer, and humility, and never with judgmental pride!\n\n**Unmasking fake humility, angel-worship, and harsh self-made rules.** Look at the strange cocktail of errors Paul exposes next: \"Let no one disqualify you, insisting on asceticism [literally fake humility] and worship of angels, going on in detail about visions, puffed up without reason by his sensuous mind, and not holding fast to the Head.\" St Theophylact of Ochrid explains that certain teachers claimed God was too distant to approach directly, so people had to worship intermediary angels and follow superstitious taboos—\"Do not handle, Do not taste, Do not touch!\" Notice the stark Orthodox distinction: the Church joyfully *honours* and asks the intercession of the holy angels as fellow servants of God, yet *worship* (*latreia*) belongs to the Holy Trinity alone!\n\n**Why self-made rules cannot heal the heart.** Paul exposes the fatal flaw of harsh, human-invented asceticism disconnected from Christ: such rules have \"an appearance of wisdom\" in promoting self-made religion and severity to the body, \"but they are of no value in stopping the indulgence of the flesh!\" Rules without union with Christ the Head only inflate spiritual pride while leaving selfish passions untouched. Real healing comes only by staying firmly connected to Christ the Head, from whom the whole Body is nourished and grows with a growth that is from God.\n\n**Living it.** The Desert Fathers were famous for strict fasting, but they constantly warned against pride in it. One elder said it is better to eat meat than to devour your brother with criticism. Our fasting is meant to make us humble and loving, not proud and judgemental. That is the difference between ascetic struggle in Christ and empty legalism.\n\n**Everyday example.** Imagine someone at church who never misses a fast, but looks down on others who struggle, or gossips about who ate what. That is the “appearance of wisdom” without the substance. Fast if you can, as the Church asks, but do it quietly, as Christ says in Matthew 6, and never judge another’s plate. Hold fast to the Head.",
+        "mk": "**Сенка и суштина.** Никој да не ве осудува за јадење или пиење, или за празник, млада месечина или сабота, кои се сенка на идното, а телото е Христос. Сенката ти кажува дека нешто вистинско е блиску, но не би гушнал сенка кога личноста стои пред тебе. Старозаветните правила за храната и светите денови покажувале кон Христос. Св. Јован Златоуст ги споредува со начинот на кој учителот ги учи малите деца на едноставни букви: добро за еден стадиум, но наменето да води понатаму.\n\n**Чекај, но ние постиме!** Некој може да праша: значи ли ова дека православниот пост е погрешен? Не. Павле предупредува против правила наметнати како начин да се заработи спасението, или како суеверие за „нечисти“ храни. Православниот пост е различен: не постиме затоа што храната е лоша (по постот радосно празнуваме!), туку како вежба во воздржливост, слободно избрана од љубов, заедно со молитва и милостина. Прашањето е секогаш дали некоја практика нѐ доближува до Христос или Го заменува.\n\n**Лажно смирение и обожавање ангели.** Лажните учители се фалеле со видении, со обожавање ангели и со показно лажно смирение. Но таков човек е залудно надуен од својот телесен ум и не се држи до Главата. Православната Црква ги почитува ангелите, особено на празникот на Архангелите Михаил и Гаврил (8/21 ноември), но се поклонува само на Бога. Сè мора да биде поврзано со Христос, Главата, од Кого целото тело… расте со растот што е од Бога.\n\n**„Не допирај!“** Ако умревте со Христос за стихиите на светот, зошто живеете по правила како „не допирај, не вкусувај, не пипај“? Златоуст забележува дека Павле речиси ги исмева лажните учители, како нервозно да избегнуваат големи опасности, а станува збор за работи што сите пропаѓаат со употребата. Храната влегува во стомакот и ја нема; таа сама по себе не може да те направи свет или несвет.\n\n**Привид на мудрост.** Таквите правила имаат привид на мудрост во самоволна побожност, лажно смирение и сурово однесување кон телото, но немаат никаква вредност против угодувањето на телото. Правилата што изгледаат строги, а се одвоени од Христос, не можат навистина да го променат срцето. Само благодатта, примена во Црквата, нѐ преобразува.\n\n**Сенката наспроти стварноста — зошто Христос е исполнувањето.** Бидејќи Христос го избриша нашиот долг и ги победи темните сили, Павле ги храбри Колосјаните да не дозволат самопрогласени духовни судии да ги заплашуваат: „Никој да не ве осудува за јадење или пиење, или за некој празник, или за млада месечина, или за сабота; тоа е сенка на она што требаше да дојде, а телото [стварноста] е Христов.“ Свети Јован Златоуст ја сака сликарската споредба: пред сликарот да го наслика портретот во полни бои, тој црта скица со молив; откако ќе дојде сјајната завршена слика, никој не ја остава сликата за да гледа во скицата! Старозаветните обредни сенки благородно укажуваа на Христа — а сега самата Стварност е пред нас!\n\n**Зошто православниот пост е спротивен на колосјанскиот легализам.** Некој може да праша: „А зошто тогаш Православната Црква пости?“ Свети Василиј Велики и Златоуст даваат јасен одговор! Лажните учители во Колоса сметале одредени храни за нечисти и зли сами по себе. Православниот пост е целосно спротивен: ние никогаш не ја нарекуваме храната зла — сè што Бог создал е добро, па радосно празнуваме на Велигден и во неделите! Православниот пост е доброволен духовен тренинг за срцето да не робува на страстите, секогаш соединет со молитва, милосрдие и смирение, а никогаш со осудување на другите!\n\n**Разобличување на лажното смирение и обожувањето ангели.** Павле предупредува никој да не ги мами со лажно смирение, „служење на ангели“ и фалење со виденија, надуени од својот телесен ум, а не држејќи се за Главата — Христа. Свети Теофилакт Охридски објаснува дека некои тврделе оти Бог е премногу далечен, па луѓето мора да им се поклонуваат на ангелите како на божества и да држат суеверни забрани: „Не фаќај, не вкусувај, не допирај!“ Православната Црква со љубов ги *почитува* светите ангели и бара нивно застапништво како сослужители, но *поклонението* му припаѓа единствено на Светата Троица!\n\n**Зошто самонаметнатите правила без Христа не го лекуваат срцето.** Павле ја открива нивната слабост: таквите човечки прописи имаат само „привид на мудрост“ во самоволна побожност и суровост кон телото, но немаат никаква вистинска сила да ги исцелат страстите на срцето!\n\n**Растење соединети со Главата — Христа.** Без жива врска со Христа, строгите правила само ја надувуваат духовната гордост. Вистинското исцеление доаѓа единствено кога остануваме цврсто соединети со Христа Главата, од Кого целото Тело на Црквата се храни, се поврзува и расте со Божји раст во љубов и слобода. Свети Кирил Александриски потсетува дека токму оваа разлика меѓу празниот формализам и живата вера го чува мирот на душата: христијанскиот подвиг и пост секогаш нè водат кон смирение, љубов и подлабоко соединување со Христа, а никогаш кон гордо осудување на ближните. Така цврсто држејќи се за Христа, остануваме слободни од секаква суета и страв.\n\n**Како да се живее.** Пустинските отци биле познати по строгиот пост, но постојано предупредувале против гордоста поради него. Еден старец рекол дека е подобро да јадеш месо отколку да го изедуваш брат си со осуди. Нашиот пост треба да нѐ прави смирени и љубезни, а не горди и осудувачки. Тоа е разликата меѓу подвигот во Христос и празното законство.\n\n**Пример од секојдневието.** Замисли некој во црквата што никогаш не пропушта пост, но ги гледа одозгора другите што се борат, или озборува кој што јадел. Тоа е „привидот на мудрост“ без суштината. Пости ако можеш, како што бара Црквата, но прави го тоа тивко, како што вели Христос во Матеј 6, и никогаш не суди туѓа чинија. Држи се до Главата."
+      },
+      "think": {
+        "en": "When you fast or keep church customs, is your focus on Christ or on the rules themselves? How can you tell the difference?",
+        "mk": "Кога постиш или ги чуваш црковните обичаи, дали твојот фокус е на Христос или на самите правила? Како можеш да ја препознаеш разликата?"
+      }
+    },
+    {
+      "id": "COL-3-1",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 1
+      },
+      "end": {
+        "c": 3,
+        "v": 11
+      },
+      "reference": {
+        "en": "Colossians 3:1–11",
+        "mk": "Колосјаните 3,1–11"
+      },
+      "heading": {
+        "en": "The New Life in Christ",
+        "mk": "Стариот и новиот живот"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 1,
+          "en": "If then you were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God.",
+          "mk": "И така, ако сте воскреснале заедно со Христа, барајте го она што е горе, каде што Христос седи оддесно на Бога;"
+        },
+        {
+          "c": 3,
+          "v": 2,
+          "en": "Set your mind on the things that are above, not on the things that are on the earth.",
+          "mk": "мислете за небесното, а не за земното."
+        },
+        {
+          "c": 3,
+          "v": 3,
+          "en": "For you died, and your life is hidden with Christ in God.",
+          "mk": "Зашто вие умревте, и вашиот живот е сокриен со Христос во Бога."
+        },
+        {
+          "c": 3,
+          "v": 4,
+          "en": "When Christ, our life, is revealed, then you will also be revealed with him in glory.",
+          "mk": "А кога ќе се јави Христос, вашиот живот, тогаш и вие ќе се јавите со Него во слава."
+        },
+        {
+          "c": 3,
+          "v": 5,
+          "en": "Put to death therefore your members which are on the earth: sexual immorality, uncleanness, depraved passion, evil desire, and covetousness, which is idolatry.",
+          "mk": "Затоа умртвете ги органите од земната природа во вас, односно блудството, нечистотата, сласта, лошата желба, лакомството, кое е идолопоклонство!"
+        },
+        {
+          "c": 3,
+          "v": 6,
+          "en": "For these things’ sake the wrath of God comes on the children of disobedience.",
+          "mk": "Поради тие пороци доаѓа гневот Божји врз синовите на непослушноста,"
+        },
+        {
+          "c": 3,
+          "v": 7,
+          "en": "You also once walked in those, when you lived in them,",
+          "mk": "меѓу кои некогаш се движевте и вие, кога живеевте во тие пороци."
+        },
+        {
+          "c": 3,
+          "v": 8,
+          "en": "but now you must put them all away: anger, wrath, malice, slander, and shameful speaking out of your mouth.",
+          "mk": "А сега и вие отфрлете сѐ од себе: гневот, лутината, злобата, хулењето, срамните зборови од својата уста!"
+        },
+        {
+          "c": 3,
+          "v": 9,
+          "en": "Don’t lie to one another, seeing that you have put off the old man with his doings,",
+          "mk": "Не лажете се еден со друг, зашто веќе го соблековте стариот човек заедно со неговите дела,"
+        },
+        {
+          "c": 3,
+          "v": 10,
+          "en": "and have put on the new man, who is being renewed in knowledge after the image of his Creator,",
+          "mk": "и се облековте во новиот, кој се обновува во познанието, според образот на својот Создател."
+        },
+        {
+          "c": 3,
+          "v": 11,
+          "en": "where there can’t be Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, bondservant, or free person; but Christ is all, and in all.",
+          "mk": "Тука нема повеќе ни Елини, ни Јудејци, ни обрезани, ни необрезани, ни варварин, ни скит, ни роб, ни слободен, а сѐ и во сѐ е Христос."
+        }
+      ],
+      "commentary": {
+        "en": "**Seek the things above.** “If then you were raised with Christ, seek those things which are above, where Christ is, sitting at the right hand of God. Set your mind on things above, not on things on the earth.” This does not mean ignoring daily life: Paul is about to talk about families and work. It means seeing everything from heaven’s point of view, with Christ as the centre.\n\n**Hidden life.** “For you died, and your life is hidden with Christ in God. When Christ who is our life appears, then you also will appear with Him in glory.” Your real life, your truest self, is kept safe in Christ. Others may not see it now; one day it will shine out. St Justin Popović loved to say that Christ is not just the giver of life but Life itself.\n\n**Put to death.** “Therefore put to death your members which are on the earth: fornication, uncleanness, passion, evil desire, and covetousness, which is idolatry.” St John Chrysostom notices the strength of the verb: “he said not Restrain, but Mortify (put to death), so that they never rise up more, and put them away.” Passions are not to be managed or negotiated with, but killed. Paul calls greed “idolatry”, because whatever we crave most becomes our god.\n\n**Take off the old clothes.** “But now you yourselves are to put off all these: anger, wrath, malice, blasphemy, filthy language out of your mouth. Do not lie to one another, since you have put off the old man with his deeds.” As in Ephesians, sins of the tongue get special attention. Words reveal the heart.\n\n**Put on the new.** We “have put on the new man who is renewed in knowledge according to the image of Him who created him”. This links back to Genesis: we were made in God’s image; sin damaged it; in Christ it is restored. The Orthodox Fathers describe salvation as the image being cleaned and renewed until we grow into God’s likeness.\n\n**Christ is all.** In this new humanity “there is neither Greek nor Jew, circumcised nor uncircumcised, barbarian, Scythian, slave nor free, but Christ is all and in all”. Scythians were considered the wildest barbarians of the ancient world. Even they are welcome. The Church is the one place where the deepest divisions are healed.\n\n**Setting our compass on the risen Christ.** Having dismantled empty rules that cannot heal the heart, Paul now gives the true engine of Orthodox holiness: \"If then you have been raised with Christ, seek the things that are above, where Christ is, seated at the right hand of God. Set your minds on things that are above, not on things that are on earth. For you have died, and your life is hidden with Christ in God.\" St John Chrysostom notes the uplifting power of this perspective: you do not defeat earthly temptations merely by staring at them and shouting \"No!\"; you defeat them by lifting your eyes to the risen Christ at the Father's right hand! Even right now, our deepest identity is \"hidden with Christ in God\"—like a priceless treasure tucked inside a vault—waiting to shine out in full splendour when Christ, who *is* our life, appears in glory!\n\n**Putting to death what belongs to the old life.** Notice how Paul's heavenly focus never makes a believer dreamy or passive—it immediately produces courageous, concrete repentance! \"Put to death therefore what is earthly in you: sexual immorality, impurity, passion, evil desire, and covetousness, which is idolatry.\" St Maximus the Confessor explains that we do not harm our God-given body; we starve and mortify the *disordered passions* that hijack our body and turn created pleasures into idols. Then Paul adds a second list of \"old clothes\" we must strip off just as decisively: anger, wrath, malice, slander, obscene talk, and lying to one another! St Theophylact of Ochrid observes that many people guard against blatant immorality while casually keeping anger, sarcasm, gossip, and little white lies in their wardrobe—yet Paul puts both lists under the exact same call to strip off the old self!\n\n**Renewed in the image of the Creator.** Why do we refuse to lie to one another? Because we \"have put off the old self with its practices and have put on the new self, which is being renewed in knowledge after the image of its Creator.\" Notice that continuous present tense again—*is being renewed*! In Orthodox theology, *theosis* is the ongoing restoration of God's living image inside us through grace, prayer, and repentance.\n\n**Christ is all, and in all.** Look at the breathtaking unity that crowns this renewal: \"Here there is not Greek and Jew, circumcised and uncircumcised, barbarian, Scythian, slave, free; but Christ is all, and in all.\" Even the \"Scythians\"—whom cultured Greeks looked down upon as the wildest, most uncivilized outsiders on earth—stand as full, equal brothers and sisters at Christ's altar! When Christ truly becomes our all, every wall of snobbery, ethnic contempt, and social pride collapses.\n\n**Living daily as citizens of the Resurrection.** St John Chrysostom reminds us that putting off anger, lying, and impure desires is never a gloomy burden when we remember that our true life is already safely hidden with Christ in God. Every honest word and every act of forgiveness lets the hidden glory of our baptism shine out into the world.\n\n**Living it.** After baptism, the newly baptised is clothed in a white garment while the choir sings: “Grant me a robe of light, O most merciful Christ our God, who clothe Yourself with light as with a garment.” Every confession is a return to that white robe, a taking off of the old and a putting on of the new.\n\n**Everyday example.** Try a “heavenly perspective” test this week. When you are stressed about a test result, a breakup, or what people are saying online, ask: ‘How much will this matter in eternity?’ Some things will matter a lot; many will not. Setting your mind on things above does not make earthly life less important. It puts it in its proper place, and frees you from being crushed by it.",
+        "mk": "**Барајте го горното.** Ако сте воскреснале со Христос, барајте го горното, каде што Христос седи од десната страна на Бога. Мислете за горното, а не за земното. Тоа не значи да се занемари секојдневниот живот: Павле наскоро ќе зборува за семејството и работата. Значи сè да гледаме од гледна точка на небото, со Христос во средиштето.\n\n**Скриен живот.** Зашто вие умревте, и вашиот живот е скриен со Христос во Бога. Кога ќе се јави Христос, нашиот живот, тогаш и вие ќе се јавите со Него во слава. Твојот вистински живот, твоето најдлабоко јас, е безбедно чуван во Христос. Другите можеби сега не го гледаат; еден ден ќе засвети. Св. Јустин Поповиќ сакал да вели дека Христос не е само давател на животот, туку самиот Живот.\n\n**Умртвете.** Затоа умртвете ги своите земни членови: блудот, нечистотата, страста, лошата похот и алчноста, која е идолопоклонство. Св. Јован Златоуст ја забележува силата на глаголот: Павле не рекол „воздржувајте ги“, туку „умртвете ги“, за никогаш повеќе да не станат, и отфрлете ги. Страстите не треба да се управуваат или со нив да се преговара, туку да се убијат. Павле алчноста ја нарекува идолопоклонство, зашто она што најмногу го посакуваме станува наш бог.\n\n**Соблечете ја старата облека.** А сега отфрлете го и сето ова: гневот, лутината, злобата, хулењето и срамните зборови од вашата уста. Не лажете еден друг, зашто го соблековте стариот човек со неговите дела. Како и во Посланието до Ефесјаните, гревовите на јазикот добиваат посебно внимание. Зборовите го откриваат срцето.\n\n**Облечете го новото.** Го облековме новиот човек, кој се обновува во познанието според образот на Оној Кој го создал. Ова се поврзува со Битие: создадени сме по Божји образ; гревот го оштетил; во Христос тој се обновува. Православните Отци го опишуваат спасението како чистење и обновување на образот додека не израснеме во Божјо подобие.\n\n**Христос е сè.** Во ова ново човештво нема ни Грк ни Евреин, ни обрезание ни необрезание, ни варварин, ни Скит, ни роб ни слободен, туку Христос е сè и во сè. Скитите се сметале за најдивите варвари во древниот свет. Дури и тие се добредојдени. Црквата е единственото место каде што се исцелуваат најдлабоките поделби.\n\n**Насочување на срцето кон воскреснатиот Христос.** Откако ги разобличи празните човечки правила што не можат да го излекуваат срцето, Павле го открива вистинскиот извор на православната светост: „Ако воскреснавте со Христа, барајте го она што е горе, каде што Христос седи оддесно на Бога; мислете за она што е горе, а не за земното. Зашто умревте, и вашиот живот е скриен со Христа во Бога.“ Свети Јован Златоуст ја истакнува оваа воздигнувачка сила: земните искушенија не се победуваат само со гледање во нив, туку со кревање на очите кон воскреснатиот Христос! Нашиот вистински живот е веќе скриен со Христа во Бога како бесценето богатство, чекајќи да засвети во слава кога ќе се јави Христос, нашиот живот!\n\n**Умртвување на страстите и соблекување на стариот човек.** Небесниот поглед никогаш не го прави христијанинот пасивен — тој веднаш раѓа храбро покајание! „Умртвете ги своите земни членови: блудот, нечистотата, страста, злата желба и користољубието, кое е идолопоклонство.“ Свети Максим Исповедник објаснува дека не го повредуваме телото создадено од Бога, туку ги умртвуваме *неуредните страсти* што создадените добра ги претвораат во идоли. Веднаш потоа Павле набројува втор список „стара облека“ што мораме да ја соблечеме: гнев, лутина, злоба, хула, срамни зборови и лажење еден со друг! Свети Теофилакт Охридски забележува дека мнозина се чуваат од груби гревови, но лесно задржуваат гнев, озборување и ситни лаги — а Павле ги става сите под истиот повик за покајание.\n\n**Обновување според образот на Создателот.** Зошто не смееме да се лажеме еден со друг? Бидејќи го соблековме стариот човек и се облековме во новиот, „кој се обновува во познание според образот на Оној Кој го создал“. Ова постојано обновување е самото срце на православното обожување — постепено враќање на Божјата убавина во човечката душа преку благодатта и Светите Тајни.\n\n**Христос е сè и во сите.** Погледнете го чудесното единство што го крунисува овој нов живот: „Таму нема ни Елин ни Јудеец, ни обрезание ни необрезание, ни варварин ни Скит, ни роб ни слободен, туку сè и во сите е Христос.“ Дури и „Скитите“ — кои античкиот свет ги сметал за најоддалечени туѓинци — стојат како рамноправни браќа пред Христовиот олтар!\n\n**Нов поглед кон секој ближен.** Кога Христос навистина станува наш живот, секој ѕид на надменост, национален презир или гордост паѓа, а нашето срце се отвора да Го препознае Христа во секој човек кого го среќаваме секојдневно. Свети Јован Златоуст потсетува дека отфрлањето на гневот, лагата и нечистите желби никогаш не е мрачен товар кога знаеме дека нашиот вистински живот веќе е безбедно скриен со Христа во Бога. Секој искрен збор и секое простување прави скриената светлина на нашето крштение да засвети пред луѓето и да го обнови светот околу нас. Така новиот човек во Христа станува жив сведок на воскресението во секој наш ден.\n\n**Како да се живее.** По крштевањето новокрстениот се облекува во бела облека додека хорот пее: „Дај ми облека светла, Ти што се облекуваш со светлина како со облека, премилостиви Христе Боже наш.“ Секоја исповед е враќање кон таа бела облека, соблекување на старото и облекување на новото.\n\n**Пример од секојдневието.** Пробај „небесна перспектива“ оваа недела. Кога си под стрес поради резултат од тест, раскинување или она што луѓето го зборуваат на интернет, прашај се: „Колку ќе значи ова во вечноста?“ Некои работи ќе значат многу; многу од нив нема. Да мислиш за горното не го прави земниот живот помалку важен. Го става на вистинското место и те ослободува да не бидеш смачкан од него."
+      },
+      "think": {
+        "en": "What earthly worry takes up most of your mind right now, and how does it look from the perspective of “things above”?",
+        "mk": "Која земна грижа најмногу ти го зафаќа умот во моментов, и како изгледа таа од перспективата на „горното“?"
+      }
+    },
+    {
+      "id": "COL-3-12",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 12
+      },
+      "end": {
+        "c": 3,
+        "v": 17
+      },
+      "reference": {
+        "en": "Colossians 3:12–17",
+        "mk": "Колосјаните 3,12–17"
+      },
+      "heading": {
+        "en": "The Character of the New Man",
+        "mk": "Облеката на новиот човек"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 12,
+          "en": "Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance;",
+          "mk": "И така, како избраници Божји, свети и возљубени, облечете се во милосрдност, доброта, смиреност, кротост и долготрпеливост;"
+        },
+        {
+          "c": 3,
+          "v": 13,
+          "en": "bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do.",
+          "mk": "трпете се еден со друг и проштавајте си. Ако некој има поплака на некого, како што Христос ви прости, така и вие направете!"
+        },
+        {
+          "c": 3,
+          "v": 14,
+          "en": "Above all these things, walk in love, which is the bond of perfection.",
+          "mk": "А над сето тоа облечете се во љубов, која сѐ сврзува во совршенството,"
+        },
+        {
+          "c": 3,
+          "v": 15,
+          "en": "And let the peace of God rule in your hearts, to which also you were called in one body, and be thankful.",
+          "mk": "и мир Божји да владее во срцата ваши, за што сте повикани во едно тело, и бидете благодарни!"
+        },
+        {
+          "c": 3,
+          "v": 16,
+          "en": "Let the word of Christ dwell in you richly; in all wisdom teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with grace in your heart to the Lord.",
+          "mk": "Словото Христово изобилно нека се всели во вас; во секоја мудрост да се учите и да се советувате еден друг со псалми и химни, и со духовни песни, пеејќи Му на Господ со благодарност во срцата ваши!"
+        },
+        {
+          "c": 3,
+          "v": 17,
+          "en": "Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him.",
+          "mk": "И сѐ што правите со збор или со дело, правете го во името на Господа Исуса Христа, благодарејќи Му преку Него на Бога и Отецот!"
+        }
+      ],
+      "commentary": {
+        "en": "**New clothes.** Having taken off the old, what do we put on? “As the elect of God, holy and beloved, put on tender mercies, kindness, humility, meekness, longsuffering; bearing with one another, and forgiving one another.” Notice the order: first we are told who we are, “chosen, holy, beloved”, and only then what to do. We do not earn God’s love by being kind; we become kind because we are loved. And the standard for forgiveness is high: “even as Christ forgave you, so you also must do.”\n\n**Love, the belt.** “But above all these things put on love, which is the bond of perfection.” Love is like the belt that holds all the other clothes in place. Without it, the other virtues fall apart. St John Chrysostom often said that love is the root and mother of all good things.\n\n**Peace as referee.** “And let the peace of God rule in your hearts, to which also you were called in one body; and be thankful.” The Greek word for “rule” means to act as umpire. When you face a decision, let God’s peace be the referee. If something steals your inner peace, the whistle is blowing. And again: “be thankful”.\n\n**The word dwelling richly.** “Let the word of Christ dwell in you richly in all wisdom, teaching and admonishing one another in psalms and hymns and spiritual songs, singing with grace in your hearts to the Lord.” The word of Christ should not visit occasionally like a guest; it should live in you like a family member, and richly. Chrysostom urged ordinary families to read the Scriptures at home, saying it was not only for monks.\n\n**Everything in His name.** “And whatever you do in word or deed, do all in the name of the Lord Jesus, giving thanks to God the Father through Him.” This turns every part of life into worship: study, sport, work, cooking, even chatting with friends. Nothing is too ordinary to be done for Christ.\n\n**Getting dressed every morning in Christ's own wardrobe.** After telling us what \"old rags\" to throw out, Paul shows us the radiant new garments of the baptized Christian: \"Put on then, as God's chosen ones, holy and beloved, compassionate hearts, kindness, humility, meekness, and patience, bearing with one another and, if one has a complaint against another, forgiving each other; as the Lord has forgiven you, so you also must forgive.\" St John Chrysostom notes the tender way Paul starts: before giving a single command, he reminds us who we are—*God's chosen ones, holy and beloved*! We do not practise kindness to beg for God's love; we practise kindness because we are already deeply loved and forgiven by Christ! And notice how realistic Paul is: he says \"if one has a complaint against another\"—even in good parishes and loving homes, people will genuinely annoy or hurt each other! The Christian response is not cold resentment or gossip, but forgiving right from the heart just as Christ forgave us.\n\n**Love as the belt that holds every virtue together.** \"And above all these put on love, which binds everything together in perfect harmony.\" St Theophylact of Ochrid explains that in ancient clothing, a wide outer sash held all the flowing robes neatly in place; without love, even humility or patience can fray apart or turn into stiff performance, whereas love knits every virtue into living harmony.\n\n**Letting Christ's peace serve as the umpire of your heart.** \"And let the peace of Christ rule in your hearts, to which indeed you were called in one body. And be thankful.\" The Greek verb for \"rule\" (*brabeueto*) literally means \"act as the referee or umpire\" at the athletic games! St John Chrysostom loves this image: whenever anger, jealousy, or panic flares up inside your chest and tempts you to fire off a cruel reply, let the peace of Christ blow the whistle and settle the call in your heart! And notice that Paul tacks on \"And be thankful\" almost like a musical refrain—he mentions thanksgiving *three times* in this short paragraph!\n\n**The word of Christ dwelling richly in worship and everyday life.** \"Let the word of Christ dwell in you richly, teaching and admonishing one another in all wisdom, singing psalms and hymns and spiritual songs, with thankfulness in your hearts to God.\" St Basil the Great points out how liturgical and communal early Christianity was: Scripture is not meant to gather dust on a shelf, but to live richly in our homes and parishes through prayer, wise encouragement, and joyful chanting. Then comes the golden rule that turns every ordinary task into worship: \"Whatever you do, in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through Him.\"\n\n**Living it.** Orthodox Christians traditionally make the sign of the cross before many ordinary actions: eating, leaving the house, starting a journey, beginning study, going to sleep. It is a simple way of doing “all in the name of the Lord Jesus”. The Psalter and the hymns of the Church are the “psalms and hymns and spiritual songs” Paul mentions, still sung in our churches today.\n\n**Everyday example.** Before you start your study session, a shift at work or a training run, try a quick prayer: “Lord Jesus, I do this for You. Help me.” Notice how it changes your attitude. And this week, try reading a short passage of the Gospel each day, maybe the daily reading from the Church calendar, so that the word of Christ starts to dwell in you richly.",
+        "mk": "**Нова облека.** Откако го соблековме старото, што облекуваме? Затоа, како Божји избраници, свети и возљубени, облечете се во милосрдие, добрина, смирение, кротост, долготрпение; поднесувајќи се еден со друг и простувајќи си еден на друг. Забележи го редоследот: прво ни се кажува кои сме, „избрани, свети, возљубени“, па дури потоа што да правиме. Не ја заработуваме Божјата љубов со тоа што сме добри; стануваме добри затоа што сме сакани. А мерилото за простувањето е високо: како што Христос ви прости вам, така и вие.\n\n**Љубовта, појасот.** А над сè облечете се во љубовта, која е сврзаноста на совршенството. Љубовта е како појас што ја држи целата друга облека на место. Без неа другите добродетели се распаѓаат. Св. Јован Златоуст често велел дека љубовта е корен и мајка на сите добра.\n\n**Мирот како судија.** И мирот Божји нека владее во вашите срца, на кој и сте повикани во едно тело; и бидете благодарни. Грчкиот збор за „владее“ значи да се суди како судија на натпревар. Кога стоиш пред одлука, нека Божјиот мир биде судија. Ако нешто ти го краде внатрешниот мир, свирката свири. И пак: бидете благодарни.\n\n**Словото што живее богато.** Словото Христово нека се всели во вас богато, со секаква мудрост; поучувајте се и советувајте се еден со друг со псалми, химни и духовни песни, пеејќи Му на Господ со благодат во своите срца. Христовото слово не треба да навраќа понекогаш како гостин; треба да живее во тебе како член на семејството, и тоа богато. Златоуст ги поттикнувал обичните семејства да го читаат Писмото дома, велејќи дека тоа не е само за монасите.\n\n**Сè во Неговото име.** И сè што правите со збор или дело, правете го во името на Господ Исус, благодарејќи Му на Бога Отецот преку Него. Ова го претвора секој дел од животот во богослужба: учењето, спортот, работата, готвењето, па дури и разговорот со другарите. Ништо не е премногу обично за да се направи за Христос.\n\n**Секојдневно облекување во Христовите добродетели.** Откако ни покажа која „стара облека“ треба да ја фрлиме, Павле ни ги подава светлите нови одежди на крстениот христијанин: „Облечете се, како избраници Божји, свети и возљубени, во милосрдно срце, благост, смирение, кротост, долготрпеливост, поднесувајќи се еден со друг и простувајќи си, ако некој има поплака против некого: како што Христос ви прости вам, така простувајте и вие.“ Свети Јован Златоуст ја истакнува нежноста на овој почеток: пред секоја заповед, Павле нè потсетува кои сме — *избрани, свети и возљубени од Бога*! Ние не сме добри за да ја купиме Божјата љубов, туку затоа што веќе сме љубени и простени од Христа.\n\n**Љубовта како појас што ги држи сите добродетели заедно.** „А над сето тоа облечете се во љубовта, која е врска на совршенството.“ Свети Теофилакт Охридски објаснува дека во античката облека појасот ги држел сите наметки уредно собрани; без љубов дури и трпението или скромноста можат да станат ладна форма, додека љубовта ги соединува сите добродетели во жива хармонија.\n\n**Мирот Христов како судија во срцето.** „И мирот Божји нека владее во вашите срца, кон кој сте и повикани во едно тело; и бидете благодарни!“ Грчкиот глагол за *владее* буквално значи „да суди како арбитар“ на натпревар! Златоуст ја сака оваа слика: кога во градите ќе се разбудат гнев, лутина или желба за остра одмазда, дозволи му на мирот Христов да свирне и да ја смири бурата во твоето срце! И забележете дека Павле трипати во овој краток дел нè повикува на *благодарност* — зашто благодарното срце е најплодната почва за мир.\n\n**Словото Христово што богато живее во нас.** „Словото Христово нека живее богато во вас со сета мудрост; поучувајте се и вразумувајте се еден со друг со псалми, химни и духовни песни, пеејќи Му на Господа во своите срца со благодат.“ Свети Василиј Велики истакнува колку литургиски и заеднички бил животот на раната Црква: Светото Писмо не е книга за прашна полица, туку живо слово што одекнува во молитвите, песните и мудрите разговори на верниците.\n\n**Сè во името на Господа Исуса.** Павле ја дава златната заповед што секоја обична работа ја претвора во богослужение: „И сè што правите со збор или со дело, правете го во името на Господа Исуса Христа, благодарејќи Му преку Него на Бога и Отецот.“ Кога учењето, работата, разговорот и грижата за ближните ги правиме со оваа благодарна свест, целиот наш ден станува жива молитва и светло сведоштво за Христа. Кога мирот Христов царува во нашите срца, а словото Божјо живее богато во нашите домови, целата парохија дише со љубов, трпение и искрена благодарност кон Отецот.\n\n**Како да се живее.** Православните христијани традиционално се прекрстуваат пред многу обични дејства: пред јадење, при излегување од дома, на почеток на патување, пред учење, пред спиење. Тоа е едноставен начин да се прави „сè во името на Господ Исус“. Псалтирот и црковните песни се „псалмите, химните и духовните песни“ што ги спомнува Павле, кои и денес се пеат во нашите цркви.\n\n**Пример од секојдневието.** Пред да почнеш да учиш, да одиш на смена на работа или на трчање, пробај кратка молитва: „Господи Исусе, ова го правам за Тебе. Помогни ми.“ Забележи како ти се менува ставот. А оваа недела обиди се секој ден да прочиташ краток дел од Евангелието, можеби дневното читање од црковниот календар, за Христовото слово да почне богато да живее во тебе."
+      },
+      "think": {
+        "en": "Which ordinary activity in your day could you begin to do consciously “in the name of the Lord Jesus”?",
+        "mk": "Која обична активност во твојот ден би можел свесно да почнеш да ја правиш „во името на Господ Исус“?"
+      }
+    },
+    {
+      "id": "COL-3-18",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 18
+      },
+      "end": {
+        "c": 4,
+        "v": 1
+      },
+      "reference": {
+        "en": "Colossians 3:18–4:1",
+        "mk": "Колосјаните 3,18–4,1"
+      },
+      "heading": {
+        "en": "The Christian Home",
+        "mk": "Христијанскиот дом"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 18,
+          "en": "Wives, be in subjection to your husbands, as is fitting in the Lord.",
+          "mk": "Вие, жените, покорувајте им се на мажите свои, како што прилега во името на Господ!"
+        },
+        {
+          "c": 3,
+          "v": 19,
+          "en": "Husbands, love your wives, and don’t be bitter against them.",
+          "mk": "Вие, мажите, сакајте ги жените свои и не огорчувајте ги!"
+        },
+        {
+          "c": 3,
+          "v": 20,
+          "en": "Children, obey your parents in all things, for this pleases the Lord.",
+          "mk": "Деца, на родителите свои бидете им послушни во сѐ, зашто тоа Му е благоугодно на Господ!"
+        },
+        {
+          "c": 3,
+          "v": 21,
+          "en": "Fathers, don’t provoke your children, so that they won’t be discouraged.",
+          "mk": "Татковци, не дразнете ги децата свои, за да не паѓаат со духот!"
+        },
+        {
+          "c": 3,
+          "v": 22,
+          "en": "Servants, obey in all things those who are your masters according to the flesh, not just when they are looking, as men pleasers, but in singleness of heart, fearing God.",
+          "mk": "Вие, слуги, во сѐ бидете им послушни на своите земни господари по тело, слугувајте им не само пред очи како оние што сакаат да се умилкуваат на луѓето, туку во простота на срцето, со страхопочит кон Бога!"
+        },
+        {
+          "c": 3,
+          "v": 23,
+          "en": "And whatever you do, work heartily, as for the Lord and not for men,",
+          "mk": "И сѐ што правите, правете го од душата, како за Господ, а не за луѓе,"
+        },
+        {
+          "c": 3,
+          "v": 24,
+          "en": "knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.",
+          "mk": "знаејќи дека како награда ќе добиете од Господ наследство, бидејќи на Господ Христос Му служите."
+        },
+        {
+          "c": 3,
+          "v": 25,
+          "en": "But he who does wrong will receive again for the wrong that he has done, and there is no partiality.",
+          "mk": "А кој врши неправда, ќе добие според неправдата своја; и нема да има пристрасност!"
+        },
+        {
+          "c": 4,
+          "v": 1,
+          "en": "Masters, give to your servants that which is just and equal, knowing that you also have a Master in heaven.",
+          "mk": "Вие, господари, бидете справедливи спрема слугите свои и давајте им го она што е правично, зашто знаете дека и вие имате Господар на небесата!"
+        }
+      ],
+      "commentary": {
+        "en": "**3:18–19: Wives and husbands.** “Wives, submit to your own husbands, as is fitting in the Lord. Husbands, love your wives and do not be bitter toward them.” This is a short version of what Paul wrote in Ephesians 5. The words “in the Lord” are key: the Christian home is ordered around Christ. And husbands are warned against bitterness, harshness and resentment. St John Chrysostom said a home where husband and wife live in love is stronger than a fortress.\n\n**3:20–21: Children and fathers.** “Children, obey your parents in all things, for this is well pleasing to the Lord. Fathers, do not provoke your children, lest they become discouraged.” Children obey; parents must not crush their children’s spirit. Constant criticism, unfair rules or harshness can leave a child “discouraged”, feeling that nothing they do is ever good enough. Paul cares about the emotional health of children, which was rare in the ancient world.\n\n**3:22–25: Servants.** Paul speaks to slaves, who were a large part of the early Church: obey “not with eyeservice, as men-pleasers, but in sincerity of heart, fearing God”. Then the key line, which applies to every worker today: “And whatever you do, do it heartily, as to the Lord and not to men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.” Even the lowliest job, done for Christ, has eternal value. And God is fair: “there is no partiality.”\n\n**4:1: Masters.** “Masters, give your bondservants what is just and fair, knowing that you also have a Master in heaven.” Paul does not just tell the weak to obey; he puts the powerful under God’s judgement too. In the letter to Philemon, carried alongside this one, he will go even further, asking a master to receive his runaway slave “as a beloved brother”.\n\n**The little church.** Chrysostom called the Christian family a “little church”. Each family member has a role, but all are under Christ, the true Head of the home. Orthodox families often have an icon corner where they pray together, and a lampada that is kept burning.\n\n**Bringing Christ's peace right through the front door.** Directly after telling believers to do everything in the name of the Lord Jesus, Paul steps inside the Christian home to show how the Gospel transforms our closest, most everyday relationships—marriage, parenting, and household work! Notice how concise yet balanced this household table is: every single group—wives and husbands, children and fathers, servants and masters—receives a direct, dignified word of accountability \"in the Lord.\"\n\n**Marriage rooted in fitting reverence and gentle love.** Paul calls wives to respect and submit to their husbands \"as is fitting in the Lord,\" and immediately commands husbands: \"Love your wives, and *do not be harsh [bitter] with them*.\" St John Chrysostom pauses over that sharp, deeply perceptive command to husbands—*do not be bitter*! Even when a husband is not physically violent, chronic coldness, sarcasm, impatience, or silent resentment poisons a home from the inside out. True Christian headship never bullies or snaps; it protects, listens, and cherishes with steady, Christ-like warmth.\n\n**Children and fathers: obedience without discouragement.** To children, Paul says: \"Obey your parents in everything, for this pleases the Lord\"—honouring the warmth and trust that holds a family together. Then he turns immediately to fathers: \"Fathers, do not provoke your children, lest they become discouraged [literally *broken in spirit*].\" St Theophylact of Ochrid notes the deep psychological insight here: constant nitpicking, unfair anger, or impossible perfectionism crushes a young person's heart and drives them away from both parents and faith. Wise Christian parents correct with patience, encouragement, and visible love so their children's spirits stay strong and hopeful.\n\n**Working from the soul for the true Master in heaven.** Addressing enslaved household workers—whose daily chores were often invisible and unappreciated—Paul lifts their work to astonishing spiritual dignity: \"Whatever you do, work heartily [literally *from the soul*], as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ!\" Notice the subtle liberation in that promise: Roman slaves could not legally own property or receive an inheritance, yet Paul tells them they are heirs of God's eternal Kingdom! And to masters he adds a firm check on power: \"Treat your bondservants justly and fairly, knowing that you also have a Master in heaven\"—with whom there is zero partiality! St John Chrysostom calls the Christian family \"the little church\" (*mikra ekklesia*): when justice, fairness, gentleness, and wholehearted service rule inside our homes and workplaces, the Kingdom of God becomes visible right where we live.\n\n**Living it.** In the Orthodox tradition, Macedonian families celebrate the slava or feast of their patron saint, and parents bless their children before they leave home. These customs are small ways of making the home a little church.\n\n**Everyday example.** “Whatever you do, do it heartily, as to the Lord.” Stacking shelves, waiting tables, cleaning your room, babysitting siblings: do it as if Christ were your boss, because He is. And if you ever become a manager or a parent, remember 4:1 and 3:21: never provoke, always be fair, because you also have a Master in heaven.",
+        "mk": "**3,18–19: Жени и мажи.** Жени, покорувајте им се на своите мажи, како што прилега во Господ. Мажи, сакајте ги своите жени и не бидете груби кон нив. Ова е кратка верзија на она што Павле го напиша во Ефесјаните 5. Зборовите „во Господ“ се клучни: христијанскиот дом е подреден околу Христос. А мажите се предупредени против огорченоста, грубоста и лутината. Св. Јован Златоуст велел дека дом во кој мажот и жената живеат во љубов е посилен од тврдина.\n\n**3,20–21: Деца и татковци.** Деца, слушајте ги родителите во сè, зашто тоа Му е угодно на Господ. Татковци, не раздразнувајте ги своите деца, за да не паднат духом. Децата слушаат; родителите не смеат да го кршат духот на своите деца. Постојаното критикување, неправедните правила или грубоста можат да го остават детето обесхрабрено, со чувство дека ништо што прави не е доволно добро. Павле се грижи за душевното здравје на децата, што било ретко во древниот свет.\n\n**3,22–25: Слуги.** Павле им зборува на робовите, кои биле голем дел од раната Црква: слушајте не само пред очи, како оние што им угодуваат на луѓето, туку со искрено срце, плашејќи се од Бога. Потоа клучната реченица, која важи за секој работник денес: сè што правите, правете го од срце, како за Господ, а не за луѓето, знаејќи дека од Господ ќе ја примите наградата на наследството; зашто Му служите на Господ Христос. Дури и најскромната работа, направена за Христос, има вечна вредност. А Бог е праведен: Тој не гледа на лице.\n\n**4,1: Господари.** Господари, давајте им на слугите што е праведно и еднакво, знаејќи дека и вие имате Господар на небото. Павле не им кажува само на слабите да слушаат; ги става и моќните под Божјиот суд. Во Посланието до Филимон, однесено заедно со ова, тој ќе оди уште подалеку, барајќи од господарот да го прими својот избеган роб „како возљубен брат“.\n\n**Малата црква.** Златоуст христијанското семејство го нарекувал „мала црква“. Секој член на семејството има своја улога, но сите се под Христос, вистинската Глава на домот. Православните семејства често имаат иконостасче каде што се молат заедно и кандило што постојано гори.\n\n**Внесување на Христовиот мир преку домашната врата.** Веднаш по повикот сè да правиме во името на Господа Исуса, Павле влегува во христијанскиот дом за да покаже како Евангелието ги преобразува нашите најблиски односи — бракот, родителството и работата! Секоја група — жени и мажи, деца и татковци, слуги и господари — добива јасен, достоинствен збор на одговорност „во Господа“.\n\n**Брак втемелен во почит и нежна љубов без горчина.** Павле ги повикува жените да ги почитуваат своите мажи „како што прилега во Господа“, а веднаш им заповеда на мажите: „Љубете ги своите жени и *не бидете огорчени [груби] кон нив*!“ Свети Јован Златоуст застанува врз ова длабоко предупредување: дури и без физичка грубост, постојаната ладност, сарказам, нетрпеливост и горчина го трујат бракот одвнатре. Вистинската христијанска љубов никогаш не понижува, туку слуша, штити и грее со Христова нежност.\n\n**Деца и татковци: послушност без обесхрабрување.** На децата Павле им вели да им бидат послушни на родителите во сè, зашто тоа Му е угодно на Господа. Потоа веднаш им се обраќа на татковците: „Татковци, не раздразнувајте ги своите деца, за да не паднат со духот.“ Свети Теофилакт Охридски ја истакнува длабоката мудрост на овие зборови: постојаното приговарање, неправедниот гнев и суровата строгост го кршат детското срце. Мудрите родители исправаат со трпение, поддршка и видлива љубов за децата да растат со силна и радосна душа.\n\n**Работа од срце за вистинскиот Господар на небесата.** Обраќајќи им се на слугите чија секојдневна работа често била невидлива и потценета, Павле ја воздигнува до небесно достоинство: „Сè што правите, правете го *од душа*, како за Господа, а не за луѓе, знаејќи дека од Господа ќе ја примите наградата на наследството; зашто Му служите на Господа Христа!“ Римските робови немале право на земно наследство, но Павле им објавува дека се наследници на Божјото Царство! А на господарите им заповеда да постапуваат праведно и чесно, знаејќи дека и тие имаат Господар на небесата кај Кого нема пристрасност.\n\n**Семејството како мала домашна црква.** Свети Јован Златоуст го нарекува христијанскиот дом „мала црква“ (*микра еклисија*): кога праведноста, кротоста, почитта и искрената работа владеат во нашите семејства и на работните места, Божјото Царство станува живо и видливо токму таму каде што живееме секој ден. Свети Василиј Велики додава дека токму во кругот на семејството се испитува и созрева нашата вистинска вера: нежноста без горчина, трпеливото воспитување без огрубување и чесната работа од душа го прават домот благословено светилиште на Христовата благодат. Кога секој во домот служи со љубов, целото семејство Го прославува Бога.\n\n**Како да се живее.** Во православното предание македонските семејства ја слават својата слава, празникот на својот светител заштитник, а родителите ги благословуваат децата пред да тргнат од дома. Овие обичаи се мали начини домот да стане мала црква.\n\n**Пример од секојдневието.** „Сè што правите, правете го од срце, како за Господ.“ Редење полици, служење маси, чистење на собата, чување помали браќа и сестри: прави го тоа како Христос да ти е шеф, зашто Тој и е. А ако некогаш станеш менаџер или родител, сети се на 4,1 и 3,21: никогаш не раздразнувај, секогаш биди праведен, зашто и ти имаш Господар на небото."
+      },
+      "think": {
+        "en": "What would it look like to do your study, job or chores this week “heartily, as to the Lord and not to men”?",
+        "mk": "Како би изгледало оваа недела твоето учење, работа или домашни обврски да ги правиш „од срце, како за Господ, а не за луѓето“?"
+      }
+    },
+    {
+      "id": "COL-4-2",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 2
+      },
+      "end": {
+        "c": 4,
+        "v": 18
+      },
+      "reference": {
+        "en": "Colossians 4:2–18",
+        "mk": "Колосјаните 4,2–18"
+      },
+      "heading": {
+        "en": "Final Exhortations and Greetings",
+        "mk": "Препораки и последни поздрави"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 2,
+          "en": "Continue steadfastly in prayer, watching in it with thanksgiving,",
+          "mk": "Бидете постојани во молитвата, бидете бодри во неа со благодарност!"
+        },
+        {
+          "c": 4,
+          "v": 3,
+          "en": "praying together for us also, that God may open to us a door for the word, to speak the mystery of Christ, for which I am also in bonds,",
+          "mk": "Молете се исто така и за нас, за да ни ја отвори Бог вратата на проповедта да ја разгласуваме Христовата тајна, поради која сум и во окови,"
+        },
+        {
+          "c": 4,
+          "v": 4,
+          "en": "that I may reveal it as I ought to speak.",
+          "mk": "та да ја откријам, како што треба да зборувам!"
+        },
+        {
+          "c": 4,
+          "v": 5,
+          "en": "Walk in wisdom toward those who are outside, redeeming the time.",
+          "mk": "Спрема надворешните однесувајте се благоразумно, ползувајќи го времето!"
+        },
+        {
+          "c": 4,
+          "v": 6,
+          "en": "Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one.",
+          "mk": "Зборот ваш секогаш да биде благодатен, зачинет со сол, за да знаете како треба на секого да му одговарате!"
+        },
+        {
+          "c": 4,
+          "v": 7,
+          "en": "All my affairs will be made known to you by Tychicus, the beloved brother, faithful servant, and fellow bondservant in the Lord.",
+          "mk": "Што се однесува до мене, сѐ ќе ви соопшти Тихик, љубениот брат и верен служител и соработник во Господ,"
+        },
+        {
+          "c": 4,
+          "v": 8,
+          "en": "I am sending him to you for this very purpose, that he may know your circumstances and comfort your hearts,",
+          "mk": "кого нарочно поради тоа го испратив кај вас за да разбере како сте и да ви ги утеши срцата ваши,"
+        },
+        {
+          "c": 4,
+          "v": 9,
+          "en": "together with Onesimus, the faithful and beloved brother, who is one of you. They will make known to you everything that is going on here.",
+          "mk": "заедно со Онисим, верниот и омилен наш брат, кој е од вас; тие ќе ви раскажат сѐ што станува овде."
+        },
+        {
+          "c": 4,
+          "v": 10,
+          "en": "Aristarchus, my fellow prisoner, greets you, and Mark the cousin of Barnabas (concerning whom you received instructions, “if he comes to you, receive him”),",
+          "mk": "Ве поздравува Аристарх, кој е затворен со мене, и Марко, внукот на Варнава – за кого добивте заповед: ако дојде кај вас, примете го."
+        },
+        {
+          "c": 4,
+          "v": 11,
+          "en": "and Jesus who is called Justus. These are my only fellow workers for God’s Kingdom who are of the circumcision, men who have been a comfort to me.",
+          "mk": "Исто така и Исус, наречен Јуст; тие се од обрезаните и единствени сотрудници за царството Божјо, кои ми беа утеха."
+        },
+        {
+          "c": 4,
+          "v": 12,
+          "en": "Epaphras, who is one of you, a servant of Christ, salutes you, always striving for you in his prayers, that you may stand perfect and complete in all the will of God.",
+          "mk": "Ве поздравува од вашите Епафрас, служител на Исус Христос, кој секогаш во молитвите свои се грижи, да бидете совршени и исполнети со секаква волја Божја."
+        },
+        {
+          "c": 4,
+          "v": 13,
+          "en": "For I testify about him that he has great zeal for you, and for those in Laodicea, and for those in Hierapolis.",
+          "mk": "Сведочам за него дека тој има голема ревност и грижа за вас и за оние што се во Лаодикија и Јерапол."
+        },
+        {
+          "c": 4,
+          "v": 14,
+          "en": "Luke the beloved physician and Demas greet you.",
+          "mk": "Ве поздравува Лука, возљубениот лекар, и Димас."
+        },
+        {
+          "c": 4,
+          "v": 15,
+          "en": "Greet the brothers who are in Laodicea, with Nymphas and the assembly that is in his house.",
+          "mk": "Поздравете ги браќата во Лаодикија, и Нимфана, и неговата домашна црква!"
+        },
+        {
+          "c": 4,
+          "v": 16,
+          "en": "When this letter has been read among you, cause it to be read also in the assembly of the Laodiceans, and that you also read the letter from Laodicea.",
+          "mk": "Откако ова послание ќе биде прочитано кај вас, потрудете се да биде прочитано и во лаодикиската црква, а она од Лаодикија да го прочитате и вие."
+        },
+        {
+          "c": 4,
+          "v": 17,
+          "en": "Tell Archippus, “Take heed to the ministry which you have received in the Lord, that you fulfill it.”",
+          "mk": "Кажете му на Архип: „Гледај ја службата, што си ја примил во Господ да ја извршуваш!“"
+        },
+        {
+          "c": 4,
+          "v": 18,
+          "en": "I, Paul, write this greeting with my own hand. Remember my chains. Grace be with you. Amen.",
+          "mk": "Своерачен поздрав од мене, Павле. Помнете ги оковите мои! Благодат меѓу сите вас. Амин!"
+        }
+      ],
+      "commentary": {
+        "en": "**Pray and be watchful.** “Continue earnestly in prayer, being vigilant in it with thanksgiving.” Prayer is not a one-off; it is something we “continue” in, like a habit. Paul asks for prayer for himself, not to be released from prison but that God would “open to us a door for the word”. Even in chains, his first concern is the Gospel.\n\n**Wisdom with outsiders.** “Walk in wisdom toward those who are outside, redeeming the time. Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one.” Salt gives flavour and preserves from decay. Our words should be gracious, interesting and wholesome, never bland, never rotten. St Peter similarly says to be ready to give a reason for your hope “with meekness and fear”. St John Chrysostom notes that gentle, gracious speech wins people far more than harsh argument.\n\n**Tychicus and Onesimus.** Tychicus, who also carried Ephesians, brings this letter. With him comes “Onesimus, a faithful and beloved brother, who is one of you”. Onesimus was the runaway slave of Philemon, a Christian in Colossae. Paul does not call him “the runaway” but “faithful and beloved brother”. The Gospel has transformed his identity. The Church remembers him as St Onesimus, later a bishop, on 15 February.\n\n**Friends in the faith.** Paul sends greetings from a team of co-workers: Aristarchus, his “fellow prisoner”; Mark, “the cousin of Barnabas”. This is the same Mark who once abandoned Paul (Acts 15:38) and was the cause of Paul’s split with Barnabas. Now he is restored and welcomed: second chances are real in Christ. Then Epaphras, who is “always laboring fervently for you in prayers”. Then “Luke the beloved physician”, author of the Gospel and Acts. And Demas, who later, sadly, deserted Paul “having loved this present world” (2 Tim 4:10).\n\n**House churches.** Paul greets Nymphas and “the church that is in his house”. The early Christians had no church buildings; they met in homes. He asks that this letter be read also in Laodicea, and gives a message for Archippus: “Take heed to the ministry which you have received in the Lord, that you may fulfill it.”\n\n**In his own hand.** “This salutation by my own hand—Paul. Remember my chains. Grace be with you. Amen.” Chrysostom says the Colossians would have looked at his handwriting with emotion. “Remember my chains”: the Gospel came to them at a cost.\n\n**Steadfast, wide-awake prayer wrapped in thanksgiving.** Paul opens the closing section of Colossians with a compact masterpiece on prayer: \"Continue steadfastly in prayer, being watchful in it with thanksgiving.\" Notice those three pillars that St John Chrysostom highlights: *steadfastness* (not praying only in sudden emergencies, but steadily every day), *watchfulness* (keeping the mind awake and attentive rather than mumbling distracted words), and *thanksgiving* (the warm breath that keeps prayer joyful and humble). And once again, the mighty apostle asks the Colossians to pray for *him*—not for an easy prison release, mind you, but \"that God may open to us a door for the word, to declare the mystery of Christ, on account of which I am in prison—that I may make it clear, which is how I ought to speak!\"\n\n**Wisdom and \"salt-seasoned\" grace toward outsiders.** Next Paul gives timeless advice on how Christians should relate to non-Christian neighbours, classmates, and colleagues: \"Walk in wisdom toward outsiders, making the best use of the time. Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person.\" St Theophylact of Ochrid loves that culinary image—\"seasoned with salt\"! Salt both preserves food from spoiling and brings out rich flavour without burning the mouth. Christian speech toward those outside the Church should never be bland, cowardly, or preachy and harsh; it should be warm, thoughtful, witty when fitting, honest, and tailored respectfully to each person's real questions!\n\n**A living album of real Christian friendship.** Look at the rich gallery of friends Paul names in his closing greetings—proving that the early Church was a deeply connected, multi-ethnic family! Tychicus carries the letter together with **Onesimus**—the very runaway slave from Colossae whom Paul calls \"our faithful and beloved brother, who is one of you,\" preparing the way for the tender letter to Philemon! Alongside Paul stand Jewish believers (Aristarchus, Mark the cousin of Barnabas—now lovingly restored after his earlier rift with Paul in Acts!—and Jesus called Justus) and Gentile believers (Epaphras, \"always struggling on your behalf in his prayers,\" \"Luke the beloved physician,\" and Demas). Notice too that Paul sends greetings to Nympha and the church meeting in her house in Laodicea, and instructs the two churches to swap and read each other's letters publicly in worship—an early glimpse of how St Paul's epistles were gathered and treasured across the entire Church as Scripture!\n\n**\"Remember my chains. Grace be with you.\"** Taking the pen in his own hand, Paul signs off with a brief, moving plea—\"Remember my chains\"—reminding them that the Gospel is worth every sacrifice, and sealing the whole epistle in the grace of Christ.\n\n**A closing portrait of the living Church.** St John Chrysostom loves how Colossians ends not with cold abstract theory, but with warm names, mutual prayers, shared letters, and gracious conversations with neighbours. Whether we are praying quietly at home, speaking kindly to a classmate or coworker, or supporting friends in hard times, we continue the very same apostolic fellowship that linked Paul, Tychicus, Onesimus, Epaphras, and Luke in the grace of Christ.\n\n**Living it.** In every Liturgy we pray for those in prison and for persecuted Christians. “Remember my chains” is still a call today; Christians in many countries suffer for their faith. The Orthodox Church honours all the people named here as saints of the Seventy Apostles: Tychicus, Onesimus, Aristarchus, Mark, Luke, Epaphras, Archippus.\n\n**Everyday example.** “Let your speech always be with grace, seasoned with salt.” Someone at school or work asks you, maybe mockingly, ‘Why do you still go to church?’ You do not need a perfect theological answer. A calm, kind, honest reply, maybe ‘Because I have found Christ there, and it gives my life meaning’, is seasoned with salt. And remember Mark: if you have let someone down, or someone has let you down, Christ can restore the friendship.",
+        "mk": "**Молете се и бидете будни.** Бидете постојани во молитвата, бдеејќи во неа со благодарност. Молитвата не е нешто еднократно; во неа се „постојува“, како навика. Павле бара молитва за себе, не за да биде ослободен од затвор, туку Бог да ни отвори врата за словото. Дури и во окови, неговата прва грижа е Евангелието.\n\n**Мудрост кон оние надвор.** Однесувајте се мудро кон оние што се надвор, откупувајќи го времето. Вашиот збор нека биде секогаш со благодат, зачинет со сол, за да знаете како треба да му одговорите на секого. Солта дава вкус и чува од расипување. Нашите зборови треба да бидат љубезни, интересни и здрави, никогаш блутави, никогаш гнили. И Св. Петар вели да бидеме подготвени да дадеме одговор за нашата надеж „со кроткост и страв“. Св. Јован Златоуст забележува дека благиот и љубезен говор ги придобива луѓето многу повеќе отколку грубата расправа.\n\n**Тихик и Онисим.** Тихик, кој го однесе и Посланието до Ефесјаните, го носи и ова писмо. Со него доаѓа Онисим, „верниот и возљубен брат, кој е од вас“. Онисим бил избеганиот роб на Филимон, христијанин во Колос. Павле не го нарекува „бегалецот“, туку „верен и возљубен брат“. Евангелието го преобразило неговиот идентитет. Црквата го спомнува како Св. Онисим, подоцна епископ, на 15 февруари.\n\n**Пријатели во верата.** Павле испраќа поздрави од цел тим соработници: Аристарх, неговиот „созатвореник“; Марко, „братучедот на Варнава“. Ова е истиот Марко што некогаш го напуштил Павле (Дела 15,38) и бил причина за разделбата на Павле со Варнава. Сега е обновен и добредојден: вториот шанс е вистински во Христос. Потоа Епафрас, кој „секогаш се подвизува за вас во молитвите“. Потоа „Лука, саканиот лекар“, авторот на Евангелието и Делата. И Димас, кој подоцна, за жал, го напуштил Павле, „засакувајќи го сегашниот век“ (2 Тим 4,10).\n\n**Домашни цркви.** Павле го поздравува Нимфан и „неговата домашна црква“. Првите христијани немале црковни згради; се собирале по домовите. Тој бара ова послание да се прочита и во Лаодикија, и праќа порака до Архип: внимавај на службата што ја прими во Господ, за да ја исполниш.\n\n**Со својата рака.** Поздравот е со мојата рака, Павлова. Сеќавајте се на моите окови. Благодатта нека биде со вас. Амин. Златоуст вели дека Колосјаните со возбуда гледале во неговиот ракопис. „Сеќавајте се на моите окови“: Евангелието стигнало до нив по цена.\n\n**Истрајна, будна молитва обвиена во благодарност.** Павле го отвора завршниот дел на посланието со кратко ремек-дело за молитвата: „Бидете постојани во молитвата, бдејќи во неа со благодарност.“ Свети Јован Златоуст ги истакнува трите столба: *постојаност* (молитва секој ден, не само во неволја), *будност* (внимателен ум наместо расеано повторување зборови) и *благодарност* (топлината што ја чува молитвата радосна и смирена). И повторно, големиот апостол ги моли Колосјаните да се молат за *него* — не за удобно ослободување, туку Бог да отвори врата за словото, за јасно и смело да ја објави тајната Христова заради која е во окови!\n\n**Мудрост и збор „зачинет со сол“ кон надворешните.** Потоа Павле дава вечен совет како христијаните треба да се однесуваат кон соседите, колегите и пријателите надвор од Црквата: „Однесувајте се мудро кон надворешните, користејќи го добро времето. Вашето слово секогаш нека биде со благодат, зачинето со сол, за да знаете како треба секому да му одговорите.“ Свети Теофилакт Охридски ја сака оваа слика: солта ја чува храната од расипување и ѝ дава вкус! Христијанскиот разговор не смее да биде ниту груб и наметлив, ниту блуткав и плашлив, туку полн со благодат, почит, разум и топлина за прашањата на секој човек.\n\n**Жив албум на вистинско христијанско пријателство.** Погледнете го кругот на пријатели што Павле ги поздравува на крајот — доказ дека раната Црква била топло, разнолико семејство! Тихик го носи писмото заедно со **Онисим** — некогашниот избеган роб од Колоса, кого Павле со љубов го нарекува „верен и возљубен брат, кој е од вас“! Со Павле се и верници од Јудејците (Аристарх, Марко — братучедот на Варнава, целосно помирен со Павле по поранешното недоразбирање — и Исус наречен Јуст) и од незнабошците (Епафрас, кој непрестајно се бори во молитва за нив, „возљубениот лекар Лука“ и Димас). Павле ја поздравува и Нимфа и црквата што се собира во нејзиниот дом, и ги упатува црквите во Колоса и Лаодикија да си ги разменат и јавно прочитаат посланијата — ран сведок како Павловите писма се собирале и читале низ целата Црква!\n\n**„Помнете ги моите окови. Благодатта нека биде со вас.“** Земајќи го перото во своја рака, Павле го затвора писмото со кротка молба да ги помнат неговите окови — потсетник дека вистината на Христа вреди за секоја жртва.\n\n**Семејство обединето во молитва и благодарност.** Свети Василиј Велики забележува дека овие завршни поздрави покажуваат оти Црквата никогаш не е студена институција, туку жива мрежа од пријатели, лекари, домаќини и молитвеници кои си ги носат товарите еден на друг во благодатта на Христа. Кога и ние денес остануваме постојани во молитвата со благодарност, зборуваме со благодат и мудрост кон сите луѓе и верно ги чуваме нашите братски врски во Црквата, го продолжуваме истото апостолско заедништво што ги обединувало Павле, Тихик, Онисим, Епафрас и Лука во љубовта Христова. Нека таквата будна молитва, благодарност и братска љубов секогаш го украсуваат нашиот живот во Црквата Христова, донесувајќи мир и утеха на секој ближен.\n\n**Како да се живее.** На секоја Литургија се молиме за затворените и за прогонуваните христијани. „Сеќавајте се на моите окови“ е повик и денес; христијаните во многу земји страдаат поради својата вера. Православната Црква ги почитува сите спомнати тука како светители од Седумдесетте апостоли: Тихик, Онисим, Аристарх, Марко, Лука, Епафрас, Архип.\n\n**Пример од секојдневието.** „Вашиот збор нека биде секогаш со благодат, зачинет со сол.“ Некој на училиште или на работа те прашува, можеби со потсмев: „Зошто уште одиш в црква?“ Не ти треба совршен богословски одговор. Мирен, љубезен и искрен одговор, можеби „Затоа што таму Го најдов Христос, и тоа му дава смисла на мојот живот“, е зачинет со сол. И сети се на Марко: ако си изневерил некого, или некој тебе, Христос може да го обнови пријателството."
+      },
+      "think": {
+        "en": "If someone asked you today why you are an Orthodox Christian, how could you answer “with grace, seasoned with salt”?",
+        "mk": "Ако некој денес те праша зошто си православен христијанин, како би можел да одговориш „со благодат, зачинет со сол“?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "St John Chrysostom, Homilies on Colossians (NPNF 1st series, vol. 13; New Advent).",
+      "Blessed Theophylact of Ohrid, Explanation of the Epistle to the Colossians (paraphrased).",
+      "St John of Damascus, On the Divine Images (paraphrased).",
+      "St Gregory Palamas, homilies (paraphrased).",
+      "St Justin Popović, Commentary on the Epistles of St Paul (paraphrased).",
+      "The Sayings of the Desert Fathers (Apophthegmata Patrum).",
+      "The Divine Liturgy of St John Chrysostom; the Orthodox service of Baptism; the Nicene Creed."
+    ],
+    "mk": [
+      "Св. Јован Златоуст, Беседи на Посланието до Колосјаните.",
+      "Блажениот Теофилакт Охридски, Толкување на Посланието до Колосјаните (парафразирано).",
+      "Св. Јован Дамаскин, За светите икони (парафразирано).",
+      "Св. Григориј Палама, беседи (парафразирано).",
+      "Св. Јустин Поповиќ, Толкување на посланијата на Св. апостол Павле (парафразирано).",
+      "Изреки на пустинските отци (Патерик).",
+      "Божествена Литургија на Св. Јован Златоуст; чинот на Крштевањето; Никејскиот Символ на верата."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}

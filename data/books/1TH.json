@@ -1,0 +1,815 @@
+{
+  "book": {
+    "code": "1TH",
+    "order": 13,
+    "name": {
+      "en": "1 Thessalonians",
+      "mk": "1 Солунјаните"
+    },
+    "chapters": 5
+  },
+  "intro": {
+    "en": "**First Thessalonians** is almost certainly the earliest surviving letter of St Paul (written from Corinth around AD 50–51) and one of the oldest writings in the New Testament. Paul had founded the church in Thessalonica, the capital of Roman Macedonia, only a short time before (Acts 17:1–9), but fierce opposition forced him to leave early. Worried about how these young Christians were holding up under persecution, he sent Timothy back to check on them. Timothy returned with joyful news: their faith and love were flourishing. Paul writes back with deep warmth, thanking God for them, reminding them of his own honest ministry, urging them to live pure and hardworking lives, comforting them with the sure hope of the resurrection of the dead, and calling them to stay spiritually awake for the Day of the Lord. St John Chrysostom’s eleven Homilies on First Thessalonians guide this commentary.",
+    "mk": "**Првото послание до Солунјаните** е речиси сигурно најраното сочувано послание на Св. апостол Павле (напишано од Коринт околу 50–51 година) и еден од најстарите списи во Новиот Завет. Павле кратко пред тоа ја основал црквата во Солун, главниот град на римска Македонија (Дела 17,1–9), но силното противење го принудило рано да си замине. Загрижен како овие млади христијани издржуваат под прогонство, го испратил Тимотеј да ги провери. Тимотеј се вратил со радосна вест: нивната вера и љубов цветале. Павле им пишува со длабока топлина, благодарејќи Му на Бога за нив, потсетувајќи ги на својата чесна служба, поттикнувајќи ги на чист и трудољубив живот, тешејќи ги со сигурната надеж во воскресението на мртвите и повикувајќи ги на духовна будност за Денот Господов. Главен водич за овој коментар се единаесетте Беседи на Првото послание до Солунјаните од Св. Јован Златоуст."
+  },
+  "sections": [
+    {
+      "id": "1TH-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 10
+      },
+      "reference": {
+        "en": "1 Thessalonians 1:1–10",
+        "mk": "1 Солунјаните 1,1–10"
+      },
+      "heading": {
+        "en": "The Faith of the Thessalonians",
+        "mk": "Животот и верата на Солуњаните"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ.",
+          "mk": "Од Павле, Силван и Тимотеј – до црквата на Солуњаните во Бог Отецот наш и во Господ Исус Христос, благодат вам и мир од Бог Отецот и Господ Исус Христос!"
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "We always give thanks to God for all of you, mentioning you in our prayers,",
+          "mk": "Секогаш Му благодариме на Бога за сите вас, сеќавајќи се на вас во молитвите наши, непрестано,"
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.",
+          "mk": "го споменуваме делото на вашата вера, трудот на вашата љубов и истрајноста во надежта ваша во нашиот Господ Исус Христос пред Бога и Отецот наш."
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "We know, brothers loved by God, that you are chosen,",
+          "mk": "Знаеме, возљубени браќа од Бога, дека сте избрани,"
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "and that our Good News came to you not in word only, but also in power, and in the Holy Spirit and with much assurance. You know what kind of men we showed ourselves to be among you for your sake.",
+          "mk": "зашто нашето Евангелие не дојде кај вас само со слово, туку и во сила и во Светиот Дух, и во полна увереност: сами знаете какви бевме меѓу вас заради вас."
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "You became imitators of us and of the Lord, having received the word in much affliction, with joy of the Holy Spirit,",
+          "mk": "И вие се угледавте на нас и на Господ, кога во големи маки го примивте словото со радост на Светиот Дух,"
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "so that you became an example to all who believe in Macedonia and in Achaia.",
+          "mk": "така што станавте образец за сите верници во Македонија и Ахаја."
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "For from you the word of the Lord has been declared, not only in Macedonia and Achaia, but also in every place your faith toward God has gone out, so that we need not say anything.",
+          "mk": "Зашто од вас одекна словото Господово не само во Македонија и Ахаја, туку и во секое место се пронесе славата за верата во Бога, така што нема потреба ние нешто да зборуваме."
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "For they themselves report concerning us what kind of a reception we had from you, and how you turned to God from idols to serve a living and true God,",
+          "mk": "Впрочем, верниците сами разгласуваат за нас, за нашето доаѓање кај вас, и како од идолите се обративте кон Бога за да Му служите на живиот и вистински Бог,"
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "and to wait for his Son from heaven, whom he raised from the dead: Jesus, who delivers us from the wrath to come.",
+          "mk": "и да Го очекувате од небесата Неговиот Син, Кого Тој Го воскресна од мртвите, Исус, Кој нѐ избавува од гневот што доаѓа."
+        }
+      ],
+      "commentary": {
+        "en": "**Thessalonica.** Thessalonica, today Thessaloniki, Solun to Macedonians, was the capital of the Roman province of Macedonia and a busy port on the Via Egnatia, the great road that ran across the Balkans through Ohrid. Paul came there after Philippi (Acts 17), preached for a few weeks, and was forced to flee by a mob. He worried for the young church, sent Timothy to check on them, and wrote this letter, probably around AD 50–51, when Timothy brought back good news. It may be the oldest book of the New Testament. Centuries later, Thessalonica gave the Slavs their apostles: Sts Cyril and Methodius were born there.\n\n**Faith, love, hope at work.** Paul remembers “your work of faith, labor of love, and patience of hope in our Lord Jesus Christ”. Each virtue produces something: faith produces work, love produces labour (hard, tiring effort), hope produces patience, the endurance to keep going. St John Chrysostom notes that when Paul gives thanks to God for them, he is praising both them and God, “as Himself having done it all.”\n\n**Not only words.** The Gospel did not come “in word only, but also in power, and in the Holy Spirit and in much assurance”. And Paul adds, “you know what kind of men we were among you.” The message was backed up by the lives of the messengers.\n\n**Joy in affliction.** They “received the word in much affliction, with joy of the Holy Spirit”. Persecution and joy at the same time: that is a sign of the Holy Spirit’s work. They became “examples to all in Macedonia and Achaia who believe”.\n\n**Turning to God.** Their faith “sounded forth” everywhere, like a trumpet or an echo. Paul sums up their conversion in three steps: they “turned to God from idols”, “to serve the living and true God”, and “to wait for His Son from heaven, whom He raised from the dead, even Jesus who delivers us from the wrath to come”. Turn, serve, wait: that is the Christian life in a nutshell.\n\n**The oldest surviving letter of the New Testament—written to Macedonia's great port city.** St John Chrysostom opens his homilies on First Thessalonians with deep admiration for this young Macedonian church. Written around AD 50–51—making it almost certainly the earliest book of the entire New Testament!—this letter goes to Thessalonica (modern-day Solun / Thessaloniki), the bustling capital of Roman Macedonia sitting right on the Via Egnatia. Paul, Silvanus (Silas), and Timothy had been forced out of town after only a few weeks because of violent mob opposition (as recorded in Acts 17), leaving behind a brand-new congregation facing immediate harassment. Yet when Timothy returns with news, Paul's heart overflows with gratitude!\n\n**Faith that works, love that labours, hope that endures.** Look at the three dynamic pairs Paul praises in his opening thanksgiving: your \"**work of faith**\" (not lazy lip-service, but faith active in daily deeds), your \"**labour of love**\" (love willing to sweat and sacrifice for others), and your \"**steadfastness of hope**\" in our Lord Jesus Christ! St Theophylact of Ochrid notes that those three virtues are the full anatomy of a healthy Christian life: faith looks up to God, love reaches out to our neighbour, and hope looks steadily forward to Christ's return without giving up under pressure.\n\n**Not in word only, but in power and the Holy Spirit.** Why did the Gospel take such instant, unshakeable root in Thessalonica? Because Paul's message came \"not only in word, but also in power and in the Holy Spirit and with full conviction\"—backed up by the transparent, humble lives of the apostles themselves! And the Thessalonians immediately became imitators of the apostles and of the Lord, receiving the word \"in much affliction, with the joy of the Holy Spirit.\" St John Chrysostom marvels at that combination: *much affliction* on the outside paired with *the joy of the Holy Spirit* on the inside—proof that Christian joy is a supernatural gift, not a mood dependent on easy circumstances!\n\n**A trumpet ringing out across Macedonia and Achaia.** Within months, the Thessalonians' courage had turned their church into a model for every believer across Macedonia and Greece! Everywhere Paul travelled, people were already talking about how the Thessalonians \"turned to God from idols to serve the living and true God, and to wait for His Son from heaven, whom He raised from the dead—Jesus who delivers us from the wrath to come.\" Notice how naturally Paul sums up conversion in three crystal-clear steps: turning decisively away from every false idol, serving the living God with gladness, and waiting eagerly for the risen Jesus!\n\n**A timeless witness for every parish.** St Basil the Great reminds us that when a congregation combines active faith, self-giving love, and joyful endurance in Christ, its silent example preaches louder than a thousand speeches, drawing neighbours to seek the living and true God.\n\n**Living it.** The Macedonian Orthodox Church honours the Thessalonian brothers Sts Cyril and Methodius (11/24 May) and their disciple St Clement of Ohrid, who taught thousands in Ohrid. Their faith, like the Thessalonians’, “sounded forth” across the Slavic world. The Gospel you hear in Macedonian at St Nicholas traces back, through them, to this very city.\n\n**Everyday example.** People notice how you live long before they listen to what you believe. The Thessalonians did not run a marketing campaign; their changed lives spoke for them. Ask yourself: if someone at school, uni or work watched you for a week, would they see “work of faith, labor of love, and patience of hope”? What one idol, something that takes God’s place, might you need to turn away from?",
+        "mk": "**Солун.** Солун бил главниот град на римската провинција Македонија и прометно пристаниште на Виа Игнација, големиот пат што минувал низ Балканот преку Охрид. Павле дошол таму по Филипи (Дела 17), проповедал неколку недели и бил принуден да побегне пред разбеснета толпа. Се грижел за младата црква, го испратил Тимотеј да види како се, и го напишал ова послание, најверојатно околу 50–51 година, кога Тимотеј донел добри вести. Можеби тоа е најстарата книга на Новиот Завет. Неколку века подоцна, Солун им ги дал на Словените нивните апостоли: Св. Кирил и Методиј се родени таму.\n\n**Вера, љубов и надеж на дело.** Павле се сеќава на нивното дело на верата, трудот на љубовта и трпението на надежта во нашиот Господ Исус Христос. Секоја добродетел произведува нешто: верата произведува дело, љубовта произведува труд (тежок, исцрпувачки напор), надежта произведува трпение, издржливост да се продолжи. Св. Јован Златоуст забележува дека кога Павле Му благодари на Бога за нив, ги пофалува и нив и Бога, како Тој да направил сè.\n\n**Не само со зборови.** Евангелието дошло не само со збор, туку и со сила, со Светиот Дух и со голема увереност. И Павле додава: знаете какви бевме меѓу вас. Пораката била поткрепена со животот на гласниците.\n\n**Радост во неволја.** Тие го примиле словото во голема неволја, со радоста на Светиот Дух. Гонење и радост во исто време: тоа е знак на делото на Светиот Дух. Станале пример за сите верници во Македонија и Ахаја.\n\n**Обраќање кон Бога.** Нивната вера „се разнесе“ насекаде, како труба или ехо. Павле го сумира нивното обраќање во три чекори: се обратија кон Бога од идолите, за да Му служат на живиот и вистински Бог, и да Го чекаат од небесата Неговиот Син, Кого Го воскресна од мртвите, Исус, Кој нѐ избавува од идниот гнев. Обрати се, служи, чекај: тоа е христијанскиот живот во кратки црти.\n\n**Најстарото зачувано послание во Новиот завет — упатено до големиот македонски град.** Свети Јован Златоуст ги започнува своите беседи врз Првото послание до Солунјаните со длабока почит кон оваа млада црква. Напишано околу 50–51 година — што го прави најраниот запишан текст во целиот Нов завет! — писмото е упатено до Солун, главниот град на римска Македонија. Павле, Сила и Тимотеј биле принудени да го напуштат градот по само неколку недели поради жестоки напади (како што читаме во Делата апостолски), оставајќи зад себе млада заедница среде неволји. Сепак, кога Тимотеј се враќа со вести, срцето на Павле прелива од благодарност!\n\n**Вера што дејствува, љубов што се труди и надеж што истрајува.** Погледнете ги трите живи добродетели што Павле ги спомнува во својата молитва: вашето „**дело на верата**“ (не празни зборови, туку жива вера на дело), вашиот „**труд на љубовта**“ (љубов подготвена да се жртвува) и вашата „**постојаност на надежта**“ во нашиот Господ Исус Христос! Свети Теофилакт Охридски забележува дека овие три добродетели го сочинуваат целиот христијански живот: верата гледа кон Бога, љубовта се протега кон ближниот, а надежта непоколебливо го очекува Христа.\n\n**Не само со збор, туку во сила и во Светиот Дух.** Зошто Евангелието пуштило толку длабоки корени во Солун? Бидејќи дошло „не само со збор, туку и со сила, и со Светиот Дух, и со потполна увереност“, потврдено со чесниот живот на самите апостоли! А Солунјаните веднаш станале подражаватели на апостолите и на Господа, примајќи го словото „во голема неволја, со радост од Светиот Дух“. Златоуст се восхитува на ова чудо: *голема неволја* однадвор, а *радост од Светиот Дух* однатре — доказ дека христијанската радост не зависи од лесните околности!\n\n**Глас што одекнува низ цела Македонија и Ахаја.** За само неколку месеци, храброста на Солунјаните ги направила пример за сите верници низ Македонија и Грција! Насекаде луѓето раскажувале како Солунјаните се „обратиле кон Бога од идолите, за да Му служат на живиот и вистински Бог и да Го чекаат од небесата Неговиот Син, Кого Го воскресна од мртвите — Исуса, Кој нè избавува од гневот што доаѓа“.\n\n**Трите чекори на вистинското обраќање.** Свети Василиј Велики во овие зборови гледа јасна слика на секој вистински христијански живот: решително свртување од секој модерен идол на гордоста и себичноста, верно служење на живиот Бог во Црквата и радосно очекување на воскреснатиот Господ. Кога една парохија ги спојува делотворната вера, жртвената љубов и радоста на Светиот Дух дури и во тешки денови, нејзиниот пример станува светла труба што ги привлекува сите околу неа кон живиот Христос.\n\n**Како да се живее.** Македонската Православна Црква ги почитува солунските браќа Св. Кирил и Методиј (11/24 мај) и нивниот ученик Св. Климент Охридски, кој поучил илјадници во Охрид. Нивната вера, како и верата на Солуњаните, „се разнесе“ низ словенскиот свет. Евангелието што го слушаш на македонски во „Св. Никола“ води потекло, преку нив, токму од овој град.\n\n**Пример од секојдневието.** Луѓето забележуваат како живееш многу пред да слушнат во што веруваш. Солуњаните немале маркетинг кампања; нивните променети животи зборувале наместо нив. Прашај се: ако некој на училиште, факултет или работа те набљудува една недела, дали би видел „дело на верата, труд на љубовта, трпение на надежта“? Од кој идол, нешто што го зазема Божјото место, можеби треба да се свртиш?"
+      },
+      "think": {
+        "en": "If someone watched your life for a week, what would they learn about your faith without you saying a word?",
+        "mk": "Ако некој го набљудува твојот живот една недела, што би научил за твојата вера без да кажеш ни збор?"
+      }
+    },
+    {
+      "id": "1TH-2-1",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 1
+      },
+      "end": {
+        "c": 2,
+        "v": 12
+      },
+      "reference": {
+        "en": "1 Thessalonians 2:1–12",
+        "mk": "1 Солунјаните 2,1–12"
+      },
+      "heading": {
+        "en": "Paul's Conduct among Them",
+        "mk": "Павловата служба во Солун"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "en": "For you yourselves know, brothers, our visit to you wasn’t in vain,",
+          "mk": "Вие сами знаете, браќа, дека нашето доаѓање кај вас не беше залудо;"
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "en": "but having suffered before and been shamefully treated, as you know, at Philippi, we grew bold in our God to tell you the Good News of God in much conflict.",
+          "mk": "напротив, откако пострадавме и бевме поругани во Филипи, како што знаете, ние се охрабривме во нашиот Бог да ви Го проповедаме Божјото Евангелие со тешка борба."
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "en": "For our exhortation is not of error, nor of uncleanness, nor in deception.",
+          "mk": "Зашто нашиот поттик не произлегува ни од заблуда, ниту од нечисти побуди, ниту од лукавство,"
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "en": "But even as we have been approved by God to be entrusted with the Good News, so we speak—not as pleasing men, but God, who tests our hearts.",
+          "mk": "туку, како што Бог нѐ удостои да ни Го довери Евангелието, така и зборуваме – не за да им угодуваме на луѓето, туку на Бога, Кој ги испитува срцата наши."
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "en": "For neither were we at any time found using words of flattery, as you know, nor a cloak of covetousness (God is witness),",
+          "mk": "Зашто никогаш не сме се послужиле со ласкави зборови, како што знаете; ниту со помисли за корист: Бог е сведок!"
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "en": "nor seeking glory from men (neither from you nor from others), when we might have claimed authority as apostles of Christ.",
+          "mk": "И не баравме слава од луѓе – ниту од вас, ниту од други,"
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "en": "But we were gentle among you, like a nursing mother cherishes her own children.",
+          "mk": "иако можевме и да се наметнеме како Христови апостоли. Но сепак ние бевме меѓу вас така нежни, како што се однесува мајката кога ги дои своите деца."
+        },
+        {
+          "c": 2,
+          "v": 8,
+          "en": "Even so, affectionately longing for you, we were well pleased to impart to you not the Good News of God only, but also our own souls, because you had become very dear to us.",
+          "mk": "Така полни со љубов кон вас, бевме готови да ви го предадеме не само Евангелието Божјо, туку и душите свои, зашто ни станавте драги."
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "en": "For you remember, brothers, our labor and travail; for working night and day, that we might not burden any of you, we preached to you the Good News of God.",
+          "mk": "Спомнете си браќа за нашиот труд и мака: работејќи дење и ноќе за да не му додеваме никому од вас, ние ви Го проповедавме Евангелието Божјо."
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "en": "You are witnesses with God how holy, righteously, and blamelessly we behaved ourselves toward you who believe.",
+          "mk": "Сведоци сте вие, како и Бог, дека свето, праведно и беспрекорно постапувавме пред вас, кои верувате."
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "en": "As you know, we exhorted, comforted, and implored every one of you, as a father does his own children,",
+          "mk": "Зашто знаете дека секого од вас, како татко децата свои,"
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "en": "to the end that you should walk worthily of God, who calls you into his own Kingdom and glory.",
+          "mk": "ние го поттикнувавме и утешувавме и преколнувавме да живее достојно за Бога, Кој ве повикал во Своето царство и слава."
+        }
+      ],
+      "commentary": {
+        "en": "**Boldness after suffering.** Paul and Silas came to Thessalonica straight after being “spitefully treated at Philippi”, beaten and jailed. Yet they “were bold in our God to speak to you the gospel of God in much conflict”. Courage is not the absence of fear; it is speaking anyway, “in our God”.\n\n**Pure motives.** Paul’s enemies were spreading rumours that he was a con man, in it for money or fame. Paul answers: our message did not come “from error or uncleanness, nor was it in deceit”. We speak “not as pleasing men, but God who tests our hearts”. We never used “flattering words” or “a cloak for covetousness”, nor did we seek “glory from men”. In a world of influencers and preachers chasing likes and donations, this is a timeless test of genuine ministry.\n\n**Like a nursing mother.** “But we were gentle among you, just as a nursing mother cherishes her own children.” St John Chrysostom comments: “But we were gentle, he says; we exhibited nothing that was offensive or troublesome, nothing displeasing, or boastful.” A great apostle compares himself to a mother feeding her baby: patient, tender, giving of herself.\n\n**Sharing our lives.** “We were well pleased to impart to you not only the gospel of God, but also our own lives, because you had become dear to us.” Paul worked “night and day” at his trade, tentmaking, so as not to be a burden to anyone. He did not just preach; he gave himself.\n\n**Like a father.** Now another picture: “as a father does his own children”, exhorting, comforting and urging them to “walk worthy of God who calls you into His own kingdom and glory”. Good spiritual leadership needs both: the gentleness of a mother and the encouragement of a father.\n\n**Spiritual fatherhood.** In the Orthodox Church we call our priests “Father” because of exactly this. A good spiritual father, like Paul, does not dominate or manipulate, but cares, sacrifices and leads people to Christ. Great elders of our time, like St Paisios of Mount Athos or St Porphyrios, were known for this mix of gentleness and challenge.\n\n**Boldness forged in bruises—not slick salesmanship.** Critics in Thessalonica had probably whispered that Paul was just another wandering street-philosopher who blew into town to collect money and fled the moment trouble started. Paul appeals directly to what the Thessalonians themselves witnessed! He had arrived in Thessalonica fresh from being unjustly beaten and locked in stocks in Philippi—yet instead of shrinking back in fear, he had \"boldness in our God to declare to you the gospel of God in the midst of much conflict.\" St John Chrysostom notes how thoroughly this destroys every accusation of greed or ego: nobody endures public beatings and riots just to run a scam!\n\n**Pure motives tested by God Himself.** Listen to Paul's transparent self-audit: \"Our appeal does not spring from error or impurity or any attempt to deceive, but just as we have been approved by God to be entrusted with the gospel, so we speak, not to please man, but to please God who tests our hearts.\" No flattering speeches, no hidden greed, no fishing for celebrity applause! Even though as apostles of Christ they had every right to ask for financial support, Paul and his companions worked night and day with their own hands so they would not burden a single member of the young congregation.\n\n**Both a nursing mother and a guiding father.** Then Paul offers two of the most tender, unforgettable images of Orthodox pastoral care in the entire Bible! First, he compares himself to a **nursing mother**: \"We were gentle among you, like a nursing mother taking care of her own children. So, being affectionately desirous of you, we were ready to share with you not only the gospel of God but also our own selves, because you had become very dear to us.\" St John Chrysostom marvels at that line—*not only the Gospel, but our own very souls*! True spiritual ministry is never coldly reading a script from a podium; it is pouring out your heart in love. Moments later, Paul adds the complementary image of a **devoted father**: \"Like a father with his children, we exhorted each one of you and encouraged you and charged you to walk in a manner worthy of God, who calls you into His own kingdom and glory.\"\n\n**The balance of true spiritual parenthood.** St Theophylact of Ochrid points out why Paul deliberately uses *both* mother and father: a mother's tenderness warms, nourishes, and protects the fragile newborn faith, while a father's steady guidance exhorts, challenges, and calls the child to grow up worthy of God's Kingdom. In the Orthodox Church, every spiritual father, parent, and mentor is called to blend this exact warmth and steady integrity—so people see Christ's own character before they even hear the sermon.\n\n**Living it.** When a priest blesses you, you kiss his hand: not because he is better than you, but because he carries Christ’s blessing and his role as spiritual father. Pray for your priest regularly; it is a heavy responsibility.\n\n**Everyday example.** You might be a mentor without realising it: to a younger sibling, a cousin, a kid in your youth group or footy team. Paul shows how to do it: be honest, do not flatter or manipulate, be gentle like a mother, encouraging like a father, and share not just advice but your life. Someone younger is watching you right now.",
+        "mk": "**Смелост по страдањето.** Павле и Сила дошле во Солун веднаш откако биле „навредени во Филипи“, тепани и затворени. Сепак, се осмелиле во нашиот Бог да ви го проповедаат Божјото Евангелие во голема борба. Храброста не е отсуство на страв; таа е да зборуваш и покрај стравот, „во нашиот Бог“.\n\n**Чисти побуди.** Непријателите на Павле ширеле гласини дека е измамник што бара пари или слава. Павле одговара: нашата проповед не беше од заблуда, ниту од нечистота, ниту со измама. Зборуваме не за да им угодуваме на луѓето, туку на Бога, Кој ги испитува нашите срца. Никогаш не користевме ласкави зборови ниту прикриена алчност, ниту баравме слава од луѓето. Во свет на инфлуенсери и проповедници што бркаат лајкови и донации, ова е безвремен тест за вистинска служба.\n\n**Како доилка.** Но бевме кротки меѓу вас, како доилка што ги негува своите деца. Св. Јован Златоуст коментира: бевме кротки, вели тој; не покажавме ништо навредливо или тешко, ништо непријатно или фалбаџиско. Еден голем апостол се споредува со мајка што го дои своето бебе: трпелива, нежна, која се дава себеси.\n\n**Ги споделивме нашите животи.** Сакавме да ви го предадеме не само Божјото Евангелие, туку и нашите души, зашто ни станавте мили. Павле работел „ноќе и дење“ во својот занает, правење шатори, за да не биде товар никому. Тој не само што проповедал; тој се давал себеси.\n\n**Како татко.** Сега друга слика: како татко со своите деца, ве советувавме, ве тешевме и ве поттикнувавме да живеете достојно на Бога, Кој ве повикува во Своето царство и слава. Доброто духовно водство бара и двете: нежноста на мајката и охрабрувањето на таткото.\n\n**Духовно татковство.** Во Православната Црква нашите свештеници ги нарекуваме „отче“ токму поради ова. Добриот духовен отец, како Павле, не доминира и не манипулира, туку се грижи, се жртвува и ги води луѓето кон Христос. Големите старци од нашето време, како Св. Пајсиј Светогорец или Св. Порфириј, биле познати по оваа мешавина од нежност и предизвик.\n\n**Храброст калена во рани, а не празна реторика.** Противниците во Солун веројатно шепотеле дека Павле е само уште еден патувачки говорник што дошол да собере пари и побегнал штом почнале неволјите. Павле се повикува на она што самите Солунјани го виделе со свои очи! Тој стигнал во Солун веднаш откако бил неправедно претепан и навреден во Филипи — но наместо да се повлече во страв, „се осмели во нашиот Бог да ви го проповеда Божјото Евангелие среде голема борба“. Свети Јован Златоуст забележува дека никој не трпи тепања и прогонства за да прави измама!\n\n**Чисти мотиви испитани од самиот Бог.** Слушнете ја искрената исповед на Павле: неговата проповед не доаѓа од заблуда, нечистота или лукавство, туку како одобрени од Бога да им се довери Евангелието, „зборуваме не како да им угоднуваме на луѓето, туку на Бога Кој ги испитува нашите срца“. Без ласкави зборови, без скриено користољубие, без бркање човечка слава! Иако како апостоли имале право на издршка, Павле и неговите соработници работеле дење и ноќе со свои раце за да не му бидат товар никому.\n\n**И како мајка-доилка и како грижлив татко.** Потоа Павле дава две од најнежните слики на православното пастирство во целата Библија! Најпрво се споредува со **мајка-доилка**: „Бевме кротки меѓу вас, како доилка што ги негува своите деца; така, копнеејќи по вас, сакавме да ви го предадеме не само Божјото Евангелие, туку и своите души, зашто ни станавте многу мили.“ Златоуст се восхитува на ова: вистинското служење никогаш не е ладно читање лекции, туку давање на сопственото срце! Веднаш потоа Павле ја додава сликата на **таткото**: „Како татко со своите деца, ве советувавме, ве тешевме и ве молевме секого од вас да живеете достојно за Бога, Кој ве повикува во Своето Царство и слава.“\n\n**Рамнотежата на вистинското духовно родителство.** Свети Теофилакт Охридски објаснува зошто Павле ги спомнува и мајката и таткото: мајчинската нежност ја храни и грее младата вера, а татковската грижа советува, храбри и повикува на духовно созревање.\n\n**Жив пример пред секој збор.** Свети Василиј Велики потсетува дека секој родител, свештеник и наставник во Црквата е повикан да ги спои оваа кротка топлина и чесна непорочност — за луѓето околу нас прво да ја видат Христовата љубов во нашиот живот, а потоа радосно да го прифатат словото на Царството. Во таквата нежна, а сепак цврста духовна грижа, верниците ја чувствуваат вистинската татковска и мајчинска љубов на Црквата, која не бара ништо за себе, туку се радува на нивниот раст во Божјото Царство.\n\n**Како да се живее.** Кога свештеникот те благословува, му ја бакнуваш раката: не затоа што е подобар од тебе, туку затоа што го носи Христовиот благослов и улогата на духовен отец. Моли се редовно за својот свештеник; тоа е тешка одговорност.\n\n**Пример од секојдневието.** Можеби си ментор, а да не си свесен: на помал брат или сестра, на братучед, на дете во младинската група или фудбалскиот тим. Павле покажува како: биди искрен, не ласкај и не манипулирај, биди нежен како мајка, охрабрувачки како татко, и споделувај не само совети, туку и својот живот. Некој помлад те гледа токму сега."
+      },
+      "think": {
+        "en": "Who younger than you is watching how you live your faith, and how could you be a gentle, encouraging example to them?",
+        "mk": "Кој помлад од тебе гледа како ја живееш својата вера, и како би можел да му бидеш благ и охрабрувачки пример?"
+      }
+    },
+    {
+      "id": "1TH-2-13",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 13
+      },
+      "end": {
+        "c": 2,
+        "v": 20
+      },
+      "reference": {
+        "en": "1 Thessalonians 2:13–20",
+        "mk": "1 Солунјаните 2,13–20"
+      },
+      "heading": {
+        "en": "Receiving God's Word",
+        "mk": "Примање на Божјото слово"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 13,
+          "en": "For this cause we also thank God without ceasing that when you received from us the word of the message of God, you accepted it not as the word of men, but as it is in truth, God’s word, which also works in you who believe.",
+          "mk": "Затоа и непрестано Му благодариме на Бога, зашто, откако го примивте словото Божјо од нас, го примивте не како слово човечко, туку – како што е – слово Божјо, кое и дејствува во вас, кои верувате."
+        },
+        {
+          "c": 2,
+          "v": 14,
+          "en": "For you, brothers, became imitators of the assemblies of God which are in Judea in Christ Jesus; for you also suffered the same things from your own countrymen, even as they did from the Jews",
+          "mk": "Вие, браќа, станавте подржаватели на Божјите цркви во Христос Исус, што се во Јудеја, бидејќи и вие исто така претрпевте од своите сонародници, како и оние од Јудејците"
+        },
+        {
+          "c": 2,
+          "v": 15,
+          "en": "who killed both the Lord Jesus and their own prophets, and drove us out, and don’t please God, and are contrary to all men,",
+          "mk": "што ги убија Господ Исус и пророците, и нас нѐ избркаа, и на Бога не Му угодија, и на сите луѓе им се противат;"
+        },
+        {
+          "c": 2,
+          "v": 16,
+          "en": "forbidding us to speak to the Gentiles that they may be saved, to fill up their sins always. But wrath has come on them to the uttermost.",
+          "mk": "тие што ни пречат да им зборуваме на незнабошците, за да се спасат и со тоа секогаш ги дополнуваат гревовите свои; но гневот ги достигна на крај."
+        },
+        {
+          "c": 2,
+          "v": 17,
+          "en": "But we, brothers, being bereaved of you for a short season in presence, not in heart, tried even harder to see your face with great desire,",
+          "mk": "А ние, браќа, откако бевме одвоени од вас за кратко време, далеку од очи, но не и од срце, со уште поголема желба се грижевме да ве видиме."
+        },
+        {
+          "c": 2,
+          "v": 18,
+          "en": "because we wanted to come to you—indeed, I, Paul, once and again—but Satan hindered us.",
+          "mk": "Поради тоа, ние, а најмногу јас, Павле, неколкупати посакавме да дојдеме кај вас; но нѐ попречи сатаната."
+        },
+        {
+          "c": 2,
+          "v": 19,
+          "en": "For what is our hope, or joy, or crown of rejoicing? Isn’t it even you, before our Lord Jesus at his coming?",
+          "mk": "Зашто, кој е нашата надеж или радост, или венец за пофалба? Та не сте ли вие пред нашиот Господ Исус Христос при Неговото доаѓање?"
+        },
+        {
+          "c": 2,
+          "v": 20,
+          "en": "For you are our glory and our joy.",
+          "mk": "Да, вие сте нашата слава и радост!"
+        }
+      ],
+      "commentary": {
+        "en": "**The word of God, not of men.** Paul thanks God that when they heard his preaching, “you welcomed it not as the word of men, but as it is in truth, the word of God, which also effectively works in you who believe”. God’s word is not just information; it “works” in those who believe, changing them from the inside. The Orthodox Church receives the apostles’ teaching in the same way, both written and handed down in Holy Tradition (see 2 Thess 2:15).\n\n**Suffering like the churches of Judea.** The Thessalonians suffered from their own countrymen, just as the Christians in Judea did. Paul’s harsh words here about those Jews who killed the Lord and persecuted the prophets must be read carefully: Paul himself was a Jew who loved his people deeply (Rom 9:1–5). He is speaking of those who actively opposed the Gospel and “forbade” preaching to the Gentiles, not condemning the Jewish people as a whole. The Orthodox Church firmly rejects any hatred of the Jewish people; the Theotokos, the Apostles and Christ Himself according to the flesh were Jews.\n\n**Torn away.** Paul uses a strong word: he was “taken away” from them, literally “orphaned”. St John Chrysostom notices this: Paul had called himself their father and nurse, and now speaks as a child “who have lost their fathers”. He tried again and again to return, “but Satan hindered us”. Paul sees spiritual opposition behind the obstacles.\n\n**You are our joy.** “For what is our hope, or joy, or crown of rejoicing? Is it not even you in the presence of our Lord Jesus Christ at His coming? For you are our glory and joy.” Paul’s greatest prize is not his reputation or achievements, but the people he has helped bring to Christ. On the Last Day, they will be his crown.\n\n**The Fathers on Scripture.** St John Chrysostom constantly urged ordinary Christians, not only monks, to read the Bible, comparing Scripture to medicine for the soul. St Justin Popović said that the Gospel is not a book to be read once but a living word in which Christ Himself speaks to us.\n\n**Receiving Scripture as the living word of God.** Paul breaks into thanksgiving a second time—and notice *what* makes him so grateful: \"When you received the word of God, which you heard from us, you accepted it not as the word of men but as what it really is, the word of God, which is at work in you believers.\" St John Chrysostom treasures this verse as the foundational Orthodox attitude toward Holy Scripture and the apostolic preaching of the Church! When we open the New Testament or listen to the Gospel read in the Divine Liturgy, we are not examining ancient human opinions—we are encountering the living, active word of God Himself, which *energetically works* (*energeitai*) inside every heart that receives it in faith! Notice also that Paul says they *heard* it before a single New Testament letter had even been written: the apostolic word lived first in the oral preaching and worship of the Church, and then in Scripture.\n\n**Sharing the fellowship of suffering with the churches of Judea.** Because they welcomed God's word sincerely, the Thessalonians immediately tasted the same opposition that the earliest Christian churches in Judea had endured! Paul comforts them by linking their local trials to the wider Body of Christ: you are not strange or abandoned—you are walking in the exact footsteps of the prophets, the Lord Jesus Himself, and the mother churches of Judea! St John Chrysostom carefully clarifies Paul's sharp words about the hostile faction in Judea that persecuted the prophets, the Lord, and the apostles: Paul—himself a proud, deeply loving Israelite who in Romans 9 said he would gladly be accursed for his Jewish kinsmen!—is not attacking an ethnic group, but condemning the stubborn spirit of religious hostility that tries to block the Gospel from reaching the nations.\n\n**Torn away like bereaved parents—and longing to return.** Look at the raw emotional honesty of Paul's closing lines in chapter two: \"Since we were torn away from you, brothers, for a short time, in person not in heart, we endeavoured the more eagerly and with great desire to see you face to face!\" The Greek verb for \"torn away\" (*aporphanisthentes*) literally means \"orphaned\"—torn apart like a parent ripped from their child! Twice Paul tried to return to Thessalonica, yet \"Satan hindered us\" (likely through legal restrictions placed on Jason and the local believers by city officials).\n\n**\"You are our glory and joy!\"** Why did Paul miss them so intensely? Because he looked ahead to Christ's Second Coming: \"For what is our hope or joy or crown of boasting before our Lord Jesus at His coming? Is it not you? For you are our glory and joy!\" St Theophylact of Ochrid observes that on the Day of Judgment, a faithful Christian's greatest crown will not be money, degrees, or fame—it will be the living souls we loved, prayed for, and helped guide home to Christ!\n\n**Living it.** At every Liturgy, before the Gospel, the deacon calls out: “Wisdom! Let us attend!” and we stand. The Gospel book is kissed, carried in procession and placed on the altar. These are ways of receiving it “not as the word of men, but… the word of God”.\n\n**Everyday example.** How do you listen to the readings in church: as background noise, or as God speaking to you? Next Sunday, try this: listen for one phrase from the Epistle or Gospel and carry it with you all week. Write it on your phone’s lock screen. Let it “effectively work” in you. And remember Paul’s crown: the people you help come closer to Christ will be your joy forever.",
+        "mk": "**Божјо, а не човечко слово.** Павле Му благодари на Бога што кога ја слушнале неговата проповед, ја примиле не како човечко слово, туку како што навистина е, Божјо слово, кое и дејствува во вас што верувате. Божјото слово не е само информација; тоа „дејствува“ во оние што веруваат, менувајќи ги одвнатре. Православната Црква го прима апостолското учење на ист начин, и напишано и предадено во Светото Предание (види 2 Сол 2,15).\n\n**Страдање како црквите во Јудеја.** Солуњаните страдале од своите сонародници, исто како христијаните во Јудеја. Острите зборови на Павле тука за оние Евреи што Го убија Господ и ги гонеа пророците мора да се читаат внимателно: самиот Павле бил Евреин што длабоко го сакал својот народ (Рим 9,1–5). Тој зборува за оние што активно се спротивставувале на Евангелието и забранувале да им се проповеда на незнабошците, а не го осудува еврејскиот народ во целина. Православната Црква цврсто ја отфрла секоја омраза кон еврејскиот народ; Богородица, апостолите и самиот Христос по тело биле Евреи.\n\n**Откинати.** Павле користи силен збор: бил „одделен“ од нив, буквално „осиротен“. Св. Јован Златоуст го забележува ова: Павле се нарекол нивен татко и доилка, а сега зборува како дете што ги изгубило родителите. Се обидувал пак и пак да се врати, но сатаната го спречувал. Павле зад пречките гледа духовно противење.\n\n**Вие сте нашата радост.** Зашто, што е нашата надеж, радост или венец на пофалба? Зар не сте и вие пред нашиот Господ Исус Христос при Неговото доаѓање? Зашто вие сте наша слава и радост. Најголемата награда на Павле не е неговиот углед или достигнувања, туку луѓето што им помогнал да дојдат до Христос. На Последниот ден тие ќе бидат неговиот венец.\n\n**Отците за Писмото.** Св. Јован Златоуст постојано ги поттикнувал обичните христијани, а не само монасите, да ја читаат Библијата, споредувајќи го Писмото со лек за душата. Св. Јустин Поповиќ велел дека Евангелието не е книга што се чита еднаш, туку живо слово во кое самиот Христос ни зборува.\n\n**Примање на Светото Писмо како живо Божјо слово.** Павле по вторпат избувнува во благодарност, и погледнете *зошто*: „Кога го примивте Божјото слово што го чувте од нас, го примивте не како човечко слово, туку — како што навистина е — како слово Божјо, кое и дејствува во вас што верувате.“ Свети Јован Златоуст го истакнува овој стих како темелен православен однос кон Светото Писмо и апостолската проповед! Кога го слушаме Евангелието на Литургијата или го читаме Писмото дома, не читаме само стари човечки мислења, туку се среќаваме со живото Божјо слово кое *дејствува* во секое срце што го прима со вера!\n\n**Заедништво во страдањето со црквите во Јудеја.** Бидејќи искрено го примиле Божјото слово, Солунјаните веднаш се соочиле со прогонства од своите сонародници, исто како и првите христијански цркви во Јудеја. Павле ги теши поврзувајќи ги со целото Тело Христово: не сте сами ниту заборавени, туку одите по истиот пат по кој оделе пророците, самиот Господ Исус и апостолите! Златоуст внимателно појаснува дека острите зборови на Павле — кој и самиот бил Јудеец што во Римјаните 9 плачел од љубов за својот народ — не се насочени против еден народ, туку против тврдоглавиот дух на омраза што се обидува да го спречи Евангелието да стигне до сите народи.\n\n**Откорнати како осиротени родители — и со копнеж да се вратат.** Погледнете ја длабоката човечка искреност во зборовите на Павле: „А ние, браќа, откако за кратко време останавме без вас [буквално: *осиротени*] — со лицето, но не со срцето — уште повеќе се трудевме со голема желба да го видиме вашето лице!“ Двапати Павле се обидел да се врати во Солун, но „сатаната нè спречи“ (веројатно преку законските пречки и закани од градските власти).\n\n**„Вие сте нашата слава и радост!“** Зошто Павле толку длабоко копнеел по нив? Бидејќи гледал напред кон Второто Христово доаѓање: „Која е нашата надеж, или радост, или венец на пофалба пред нашиот Господ Исус Христос при Неговото доаѓање? Зар не сте тоа вие? Зашто вие сте нашата слава и радост!“ Свети Теофилакт Охридски забележува дека на Страшниот суд најголемиот венец на верниот христијанин нема да бидат земните признанија, туку живите души што ги љубел и за кои се молел.\n\n**Живото дејство на Словото во нашето срце.** Свети Ефрем Сирин потсетува дека Божјото слово и денес ја има истата исцелителна сила како во Солун — кога го слушаме со внимание, понизност и вера, тоа нè зајакнува во секоја неволја и нè подготвува со радост да Го пречекаме Господа. Така Словото Божјо станува непобедлива утеха во неволјите и вечен венец на радоста пред престолот на Христа.\n\n**Како да се живее.** На секоја Литургија, пред Евангелието, ѓаконот вика: „Премудрост! Простете!“ и ние стануваме. Евангелието се целива, се носи во литија и се става на престолот. Тоа се начини да се прими „не како човечко слово, туку… како Божјо слово“.\n\n**Пример од секојдневието.** Како ги слушаш читањата во црква: како позадинска бучава или како Бог што ти зборува? Следната недела пробај ова: слушај за една реченица од Апостолот или Евангелието и носи ја со себе цела недела. Запиши ја на заклучениот екран на телефонот. Дозволи ѝ да „дејствува“ во тебе. И сети се на Павловиот венец: луѓето на кои ќе им помогнеш да се доближат до Христос ќе бидат твоја радост засекогаш."
+      },
+      "think": {
+        "en": "How do you usually listen to the Scripture readings in church, and what could help you receive them as “the word of God” speaking to you?",
+        "mk": "Како обично ги слушаш читањата од Писмото во црква, и што би ти помогнало да ги примиш како „Божјо слово“ што ти зборува тебе?"
+      }
+    },
+    {
+      "id": "1TH-3-1",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 1
+      },
+      "end": {
+        "c": 3,
+        "v": 13
+      },
+      "reference": {
+        "en": "1 Thessalonians 3:1–13",
+        "mk": "1 Солунјаните 3,1–13"
+      },
+      "heading": {
+        "en": "Timothy's Encouraging Report",
+        "mk": "Испраќањето на Тимотеј"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 1,
+          "en": "Therefore when we couldn’t stand it any longer, we thought it good to be left behind at Athens alone,",
+          "mk": "Поради тоа, не можејќи веќе да трпиме, сметавме дека ќе биде добро во Атина да останеме сами,"
+        },
+        {
+          "c": 3,
+          "v": 2,
+          "en": "and sent Timothy, our brother and God’s servant in the Good News of Christ, to establish you and to comfort you concerning your faith,",
+          "mk": "и го испративме Тимотеј, нашиот брат и слугата Божји, и нашиот сотрудник во Евангелието Христово, за да ве укрепи и утеши во вашата вера,"
+        },
+        {
+          "c": 3,
+          "v": 3,
+          "en": "that no one would be moved by these afflictions. For you know that we are appointed to this task.",
+          "mk": "та никој да не се поколеба во тие маки; зашто сами знаете дека затоа сме определени."
+        },
+        {
+          "c": 3,
+          "v": 4,
+          "en": "For most certainly, when we were with you, we told you beforehand that we are to suffer affliction, even as it happened, and you know.",
+          "mk": "Бидејќи ние, и кога бевме кај вас, ви претскажувавме дека ќе страдаме, како што и стана, и вие знаете."
+        },
+        {
+          "c": 3,
+          "v": 5,
+          "en": "For this cause I also, when I couldn’t stand it any longer, sent that I might know your faith, for fear that by any means the tempter had tempted you, and our labor would have been in vain.",
+          "mk": "Поради тоа и јас, не можејќи веќе да трпам, пратив да дознаам за верата ваша да не би ве искушал некако Искушувачот, та да отиде залудо нашиот труд."
+        },
+        {
+          "c": 3,
+          "v": 6,
+          "en": "But Timothy has just now come to us from you, and brought us glad news of your faith and love, and that you have good memories of us always, longing to see us, even as we also long to see you.",
+          "mk": "Сега, откако се врати Тимотеј кај нас од кај вас и ни донесе добра вест за вашата вера и љубов, и дека секогаш имате добар спомен за нас и копнеете да нѐ видите, како и ние вас,"
+        },
+        {
+          "c": 3,
+          "v": 7,
+          "en": "For this cause, brothers, we were comforted over you in all our distress and affliction through your faith.",
+          "mk": "ние, и покрај сета мака и неволја, се утешивме за вас, браќа, со вашата вера;"
+        },
+        {
+          "c": 3,
+          "v": 8,
+          "en": "For now we live, if you stand fast in the Lord.",
+          "mk": "зашто ние сега живееме, кога вие стоите во Господ."
+        },
+        {
+          "c": 3,
+          "v": 9,
+          "en": "For what thanksgiving can we give again to God for you, for all the joy with which we rejoice for your sakes before our God,",
+          "mk": "Каква благодарност, навистина, можеме да Му воздадеме на Бога за вас за сета радост со која се радуваме поради вас пред нашиот Бог,"
+        },
+        {
+          "c": 3,
+          "v": 10,
+          "en": "night and day praying exceedingly that we may see your face and may perfect that which is lacking in your faith?",
+          "mk": "кога дење и ноќе многу усрдно се молиме, за да го видиме вашето лице и да го дополниме она што ѝ недостига на вашата вера?"
+        },
+        {
+          "c": 3,
+          "v": 11,
+          "en": "Now may our God and Father himself, and our Lord Jesus Christ, direct our way to you.",
+          "mk": "А сам Бог и Отецот наш и Исус Христос, нашиот Господ, нека го насочи патот наш право кон вас!"
+        },
+        {
+          "c": 3,
+          "v": 12,
+          "en": "May the Lord make you to increase and abound in love toward one another and toward all men, even as we also do toward you,",
+          "mk": "Вам, пак, Господ да ви даде да растете и да изобилувате во љубов еден кон друг и кон сите, каква што и ние имаме кон вас,"
+        },
+        {
+          "c": 3,
+          "v": 13,
+          "en": "to the end he may establish your hearts blameless in holiness before our God and Father at the coming of our Lord Jesus with all his saints.",
+          "mk": "и да ги утврди вашите срца, та да бидат непорочни во светоста пред Бога и Отецот наш при доаѓањето на нашиот Господ Исус Христос со сите Негови светии! Амин!"
+        }
+      ],
+      "commentary": {
+        "en": "**Sending Timothy.** Paul, unable to bear the worry any longer, stayed alone in Athens and sent Timothy, “our brother and minister of God”, “to establish you and encourage you concerning your faith, that no one should be shaken by these afflictions”. Paul gave up his own companion and comfort for their sake. Love means sometimes sacrificing what you need for what others need.\n\n**Appointed to suffering.** “For you yourselves know that we are appointed to this.” Paul had warned them from the start: following Christ brings trouble. Christianity never promised an easy life. Christ said, “In the world you will have tribulation; but be of good cheer, I have overcome the world.” When hardship comes, it is not a sign that God has abandoned you.\n\n**The tempter.** Paul feared that “the tempter had tempted you, and our labor might be in vain”. The devil’s strategy is often to use suffering to make us doubt God’s love and give up.\n\n**Good news.** Then Timothy returned with “good news of your faith and love”, and that they always had “good remembrance” of Paul. Paul is overjoyed: “now we live, if you stand fast in the Lord.” His very life feels bound up with their faithfulness. St John Chrysostom marvels at Paul’s love: their perseverance comforted him in all his own distress and affliction.\n\n**Overflowing thanks.** “What thanks can we render to God for you, for all the joy with which we rejoice for your sake?” He prays “night and day… exceedingly” to see them again and to “perfect what is lacking in your faith”. Even good Christians always have room to grow.\n\n**Paul’s prayer.** He prays: “may the Lord make you increase and abound in love to one another and to all”, so that He may “establish your hearts blameless in holiness before our God and Father at the coming of our Lord Jesus Christ with all His saints”. Love that grows and overflows, not only to fellow Christians but “to all”, is the preparation for Christ’s return.\n\n**Sending Timothy when love could bear the suspense no longer.** Look at the aching pastoral love that opens chapter three: \"Therefore when we could bear it no longer, we were willing to be left behind at Athens alone, and we sent Timothy, our brother and God's coworker in the gospel of Christ, to establish and exhort you in your faith.\" St John Chrysostom pauses to admire Paul's sacrifice here: standing completely alone in sceptical, idol-filled Athens was no picnic, yet Paul gladly gave up his dearest companion so the young church in Thessalonica would not feel abandoned under pressure!\n\n**Appointed to afflictions—no false promises of easy street.** Paul reminds the Thessalonians of something he had told them honestly from the very beginning: \"that no one be moved by these afflictions. For you yourselves know that we are destined for this.\" Notice that Paul never sold Christianity as a magic shield against trouble! Just as Jesus warned His disciples (\"In the world you will have tribulation; but be of good cheer, I have overcome the world\"), Paul prepared new converts realistically so that when hostility struck, they would not think God had broken His promise. Still, Paul honestly admits he worried that \"the tempter\" (Satan) might exploit their suffering to shake their young faith and make his labour in vain.\n\n**\"Now we live, if you are standing fast in the Lord!\"** Then Timothy arrived back in Corinth with thrilling news—the Thessalonians' faith and love were thriving, and they remembered Paul fondly, longing to see him just as much as he longed to see them! Look at Paul's joyful relief: \"In all our distress and affliction we have been comforted about you through your faith. For *now we live*, if you are standing fast in the Lord!\" St Theophylact of Ochrid loves that exclamation—*now we live*! A true pastor's very breath and vitality are bound up with the spiritual health of his flock. Paul asks, \"What thanksgiving can we return to God for you, for all the joy that we feel for your sake before our God?\"—praying night and day to see them face to face and \"supply what is lacking in your faith,\" showing that even a thriving, heroic church always has room to grow deeper in Christ!\n\n**A threefold prayer for overflowing love and blameless holiness.** Paul closes chapter three with a radiant, Trinitarian-shaped prayer: first, that \"our God and Father Himself, and our Lord Jesus\" (notice how Paul uses a *singular* verb for both Father and Son together, subtly confessing their divine unity!) would direct his path back to them; second, that the Lord would make them \"increase and abound in love for one another and for all\"—not only for fellow Christians, but for every neighbour; and third, that He would establish their hearts blameless in holiness before God at the coming of our Lord Jesus with all His saints.\n\n**Living it.** The Orthodox Church keeps the memory of St Timothy on 22 January. He was young, often sick (1 Tim 5:23) and perhaps timid, yet God used him to strengthen whole churches. In our parishes, a phone call from the priest or a visit from a friend during a hard time can do exactly what Timothy’s visit did.\n\n**Everyday example.** Think of someone who is going through something hard right now: a friend whose parents are divorcing, a classmate struggling with their mental health, a grandparent who is lonely. You may not be able to fix their problem, but like Timothy you can “establish and encourage” them. Send a message today. Tell them you are praying for them, and then actually pray.",
+        "mk": "**Испраќањето на Тимотеј.** Павле, неспособен повеќе да ја поднесува загриженоста, останал сам во Атина и го испратил Тимотеј, „нашиот брат и Божји служител“, за да ги утврди и утеши во верата, никој да не се поколеба во овие неволји. Павле се откажал од својот придружник и утеха заради нив. Љубовта понекогаш значи да го жртвуваш она што тебе ти треба за она што им треба на другите.\n\n**Определени за страдања.** Зашто вие самите знаете дека за тоа сме определени. Павле ги предупредувал од почеток: следењето на Христос носи неволји. Христијанството никогаш не ветувало лесен живот. Христос рекол: „Во светот ќе имате маки; но охрабрете се: Јас го победив светот.“ Кога ќе дојде тешкотија, тоа не е знак дека Бог те напуштил.\n\n**Искушувачот.** Павле се плашел искушувачот да не ги искушал и неговиот труд да не биде залуден. Стратегијата на ѓаволот често е да го искористи страдањето за да нѐ натера да се сомневаме во Божјата љубов и да се откажеме.\n\n**Добри вести.** Потоа Тимотеј се вратил со добри вести за нивната вера и љубов и дека секогаш имале добар спомен за Павле. Павле е пресреќен: сега живееме, ако вие стоите цврсто во Господ. Самиот негов живот се чувствува поврзан со нивната верност. Св. Јован Златоуст се восхитува на Павловата љубов: нивната истрајност го утешила во сета негова мака и неволја.\n\n**Преполна благодарност.** Каква благодарност можеме да Му возвратиме на Бога за вас, за сета радост со која се радуваме заради вас? Тој се моли „ноќе и дење… усрдно“ да ги види повторно и да го дополни она што недостасува во нивната вера. Дури и добрите христијани секогаш имаат простор за раст.\n\n**Павловата молитва.** Тој се моли: Господ да ве умножи и да ве направи да изобилувате во љубов еден кон друг и кон сите, за да ги утврди вашите срца непорочни во светост пред нашиот Бог и Отец при доаѓањето на нашиот Господ Исус Христос со сите Негови светии. Љубовта што расте и прелева, не само кон другите христијани туку „кон сите“, е подготовката за Христовото доаѓање.\n\n**Испраќањето на Тимотеј кога љубовта веќе не можела да чека.** Погледнете ја длабоката пастирска грижа на почетокот од третото поглавје: „Кога веќе не можевме да издржиме, решивме да останеме сами во Атина и го испративме Тимотеј, нашиот брат и Божји соработник во Евангелието Христово, за да ве утврди и да ве утеши во вашата вера.“ Свети Јован Златоуст се восхитува на оваа жртва: да останеш сам во Атина полна со идоли не било лесно, но Павле радосно се откажал од својот најблизок пријател за младата црква во Солун да не остане без поддршка!\n\n**Предназначени за неволји — без лажни ветувања за лесен живот.** Павле ги потсетува Солунјаните на она што искрено им го кажувал уште од првиот ден: никој да не се поколеба во неволјите, „зашто и самите знаете дека за тоа сме определени“. Павле никогаш не го претставувал христијанството како лесен пат без тешкотии; тој ги подготвил навреме за да не помислат дека Бог ги напуштил кога ќе дојде искушението. Сепак, искрено признава дека стравувал „искушувачот“ (ѓаволот) да не ја разниша нивната млада вера.\n\n**„Сега живееме, штом вие стоите цврсто во Господа!“** Тогаш Тимотеј се вратил со прекрасна вест: нивната вера и љубов цветаат, тие со топлина го помнат Павле и копнеат да го видат исто колку и тој нив! Погледнете ја Павловата радост: „Среде сета наша мака и неволја се утешивме за вас преку вашата вера; зашто *сега живееме*, штом вие стоите цврсто во Господа!“ Свети Теофилакт Охридски истакнува дека вистинскиот пастир дише и живее од духовното здравје на своите верници. И сепак, Павле се моли дење и ноќе повторно да ги види за да го „дополни она што недостига во вашата вера“ — зашто и најдобрата црква секогаш има простор за подлабок раст во Христа!\n\n**Тројна молитва за изобилна љубов и непорочна светост.** Павле го затвора поглавјето со светла молитва: прво, самиот Бог Отец и нашиот Господ Исус (забележете дека Павле користи глагол во еднина за Отецот и Синот заедно, сведочејќи за нивното божествено единство!) да го управат неговиот пат кон нив; второ, Господ да ги умножи и исполни со љубов „еден кон друг и кон сите“ — не само кон верниците, туку кон секој човек; и трето, да ги утврди нивните срца непорочни во светоста пред Бога при доаѓањето на нашиот Господ Исус Христос со сите Негови светии.\n\n**Силата на меѓусебното охрабрување во Црквата.** Свети Василиј Велики потсетува дека токму ваквата жива грижа — да прашаш како е твојот брат, да испратиш утеха и да се молиш за неговата цврстина — ги победува сите замки на искушувачот и го исполнува срцето со неискажлива благодарност кон Бога. Затоа секоја искрена молитва за браќата и сестрите во верата носи нова сила, ги утврдува срцата во светост и го подготвува целиот народ за славното доаѓање на Господа.\n\n**Како да се живее.** Православната Црква го слави споменот на Св. Тимотеј на 22 јануари. Тој бил млад, често болен (1 Тим 5,23) и можеби плашлив, а сепак Бог го користел да утврдува цели цркви. Во нашите парохии, телефонски повик од свештеникот или посета од пријател во тешко време може да го направи токму она што го направи посетата на Тимотеј.\n\n**Пример од секојдневието.** Помисли на некој што токму сега поминува низ нешто тешко: пријател чии родители се разведуваат, соученик што се бори со душевното здравје, баба или дедо што се осамени. Можеби не можеш да го решиш нивниот проблем, но како Тимотеј можеш да ги „утврдиш и утешиш“. Испрати порака денес. Кажи им дека се молиш за нив, а потоа навистина помоли се."
+      },
+      "think": {
+        "en": "Who in your life needs a “Timothy” right now, someone to strengthen and encourage them, and what will you do about it today?",
+        "mk": "Кому во твојот живот токму сега му треба „Тимотеј“, некој да го утврди и охрабри, и што ќе направиш за тоа денес?"
+      }
+    },
+    {
+      "id": "1TH-4-1",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 1
+      },
+      "end": {
+        "c": 4,
+        "v": 12
+      },
+      "reference": {
+        "en": "1 Thessalonians 4:1–12",
+        "mk": "1 Солунјаните 4,1–12"
+      },
+      "heading": {
+        "en": "A Life Pleasing to God",
+        "mk": "Живот угоден на Бога"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 1,
+          "en": "Finally then, brothers, we beg and exhort you in the Lord Jesus, that as you received from us how you ought to walk and to please God, that you abound more and more.",
+          "mk": "И така, браќа, ве молиме и ве заколнуваме во Христос Исус, онака, како што научивте од нас како треба да живеете и да Му угодите на Бога, како што и постапувате, сѐ повеќе во тоа да напредувате;"
+        },
+        {
+          "c": 4,
+          "v": 2,
+          "en": "For you know what instructions we gave you through the Lord Jesus.",
+          "mk": "Вие знаете какви пораки ви дадовме од името на Господа Исуса."
+        },
+        {
+          "c": 4,
+          "v": 3,
+          "en": "For this is the will of God: your sanctification, that you abstain from sexual immorality,",
+          "mk": "Ова е волјата Божја, вашата светост: да се воздржувате од блудство,"
+        },
+        {
+          "c": 4,
+          "v": 4,
+          "en": "that each one of you know how to control his own body in sanctification and honor,",
+          "mk": "и секој од вас да знае да го пази својот сад во светост и честитост,"
+        },
+        {
+          "c": 4,
+          "v": 5,
+          "en": "not in the passion of lust, even as the Gentiles who don’t know God,",
+          "mk": "а не во похотна страст, како незнабошците, кои не Го познаваат Бога,"
+        },
+        {
+          "c": 4,
+          "v": 6,
+          "en": "that no one should take advantage of and wrong a brother or sister in this matter; because the Lord is an avenger in all these things, as also we forewarned you and testified.",
+          "mk": "и да не престапува и го измамува во тоа братот свој; бидејќи Господ за сето тоа се одмаздува, како што ви зборувавме и сведочевме порано."
+        },
+        {
+          "c": 4,
+          "v": 7,
+          "en": "For God called us not for uncleanness, but in sanctification.",
+          "mk": "Зашто Бог не нѐ повика кон нечистота, туку во светост."
+        },
+        {
+          "c": 4,
+          "v": 8,
+          "en": "Therefore he who rejects this doesn’t reject man, but God, who has also given his Holy Spirit to you.",
+          "mk": "А кој го отфрла тоа, тој отфрла не човек, туку Бога, Кој Го даде Својот Дух Свети во нас."
+        },
+        {
+          "c": 4,
+          "v": 9,
+          "en": "But concerning brotherly love, you have no need that one write to you. For you yourselves are taught by God to love one another,",
+          "mk": "За братољубието, пак, нема потреба да ви пишувам, зашто вие сами сте научени од Бога да се сакате еден со друг,"
+        },
+        {
+          "c": 4,
+          "v": 10,
+          "en": "for indeed you do it toward all the brothers who are in all Macedonia. But we exhort you, brothers, that you abound more and more;",
+          "mk": "бидејќи така и постапувате со сите браќа по цела Македонија. И ве поттикнуваме, браќа, уште повеќе да напредувате,"
+        },
+        {
+          "c": 4,
+          "v": 11,
+          "en": "and that you make it your ambition to lead a quiet life, and to do your own business, and to work with your own hands, even as we instructed you,",
+          "mk": "и усрдно да се грижите да живеете мирно, да си ја извршувате сопствената работа и да работите со свои раце како што ви заповедавме;"
+        },
+        {
+          "c": 4,
+          "v": 12,
+          "en": "that you may walk properly toward those who are outside, and may have need of nothing.",
+          "mk": "да постапувате чесно спрема надворешните и да не зависите од никого."
+        }
+      ],
+      "commentary": {
+        "en": "**More and more.** Paul praises them for walking in a way that pleases God, then urges them to “abound more and more”. The Christian life is never static; you are either growing or drifting.\n\n**God’s will: your holiness.** People often ask, “What is God’s will for my life?” Here is a clear answer: “For this is the will of God, your sanctification: that you should abstain from sexual immorality.” Paul continues: “that each of you should know how to possess his own vessel in sanctification and honor, not in passion of lust, like the Gentiles who do not know God.” In the Greek and Roman world, sexual freedom was taken for granted, much like today. Christians stood out by treating their bodies, and other people’s bodies, as holy.\n\n**Not just a private matter.** Sexual sin also wrongs others: “that no one should take advantage of and defraud his brother in this matter”. Using someone for pleasure is a form of theft, taking what is not yours. And Paul ends seriously: “he who rejects this does not reject man, but God, who has also given us His Holy Spirit.” Your body is the temple of the Spirit.\n\n**Taught by God to love.** “But concerning brotherly love you have no need that I should write to you, for you yourselves are taught by God to love one another.” God Himself is the teacher of love, through His Spirit in our hearts. And still, Paul says, “increase more and more”.\n\n**Quiet and hardworking.** “Aspire to lead a quiet life, to mind your own business, and to work with your own hands.” Some Thessalonians, expecting Christ’s return any day, may have stopped working. Paul says: keep living normal, responsible lives, so you “walk properly toward those who are outside” and “lack nothing”. Holiness is not dramatic; it is often quiet faithfulness in daily work.\n\n**The Fathers on purity.** The Orthodox tradition calls purity “chastity” (in Greek sophrosyne, wholeness of mind). It is not just rules about the body, but a whole heart undivided and given to God. The Desert Fathers taught that purity is guarded first in the thoughts: catch a thought early, and the battle is easy. St John Chrysostom reminded young people that purity before marriage prepares for a faithful, joyful marriage.\n\n**Never coasting—abounding \"more and more.\"** Moving into practical guidance, Paul urges the Thessalonians with fatherly warmth: just as you learned from us how to walk and please God—and indeed you *are* doing so—do so \"**more and more**!\" St John Chrysostom notes how encouraging Paul's style is: he praises what they are already doing right before calling them higher, reminding us that in the Orthodox spiritual life there is no neutral gear—we either grow deeper in love and purity, or we quietly drift backward.\n\n**God's unmistakable will: your sanctification.** People often ask anxiously, \"How can I know God's will for my life?\" Here Paul answers with startling clarity: \"For this is the will of God, your sanctification: that you abstain from sexual immorality; that each one of you know how to control his own body [literally *possess his own vessel*] in holiness and honour, not in the passion of lust like the Gentiles who do not know God.\" In the Greco-Roman world of first-century Thessalonica, casual sexual immorality was completely normalized—for men especially, visiting prostitutes or exploiting servants was barely frowned upon! Paul shatters that double standard completely: Christian purity is not a dusty taboo, nor is it \"just a private matter.\" Look at the next verse: \"that no one transgress and wrong his brother in this matter, because the Lord is an avenger in all these things.\" St John Chrysostom and St Basil the Great emphasize that sexual sin always wounds real people—spouses, future spouses, families, and one's own soul—and directly rejects \"God, who gives His Holy Spirit to you!\" Because your body is the dwelling place of the Holy Spirit, honouring purity is an act of love for God and reverence for the dignity of every human person.\n\n**Taught by God Himself to love.** Paul's tone then brightens warmly: \"Now concerning brotherly love you have no need for anyone to write to you, for you yourselves have been *taught by God* to love one another—and indeed you do!\" Yet once again he adds his favourite refrain: \"do this more and more!\" St Theophylact of Ochrid observes how deeply love and purity belong together: true love protects and honours the other person, whereas lust uses people as objects.\n\n**A quiet life, honest hands, and dignified witness.** Finally, Paul gives three remarkably down-to-earth habits for everyday Christian living: \"aspire to live quietly, and to mind your own affairs, and to work with your hands, as we instructed you, so that you may walk properly before outsiders and be dependent on no one.\" Notice that playful paradox—*aspire* (literally \"be ambitious\"!) to live *quietly*! While the world chases noisy drama, gossip, and freeloading, Christians quietly mind their own responsibilities, work honestly with their hands, care for those in genuine need, and earn the quiet respect of everyone around them.\n\n**Growing daily in purity and quiet faithfulness.** St John Chrysostom reminds us that sanctification is never a gloomy restriction; it is the radiant freedom of a soul governed by the Holy Spirit, honouring God with body and mind while loving neighbours with steady, dignified integrity.\n\n**Living it.** Confession is the Church’s hospital for exactly these struggles. Many young Orthodox Christians carry shame about sexual sins, especially online. The priest has heard it all before; Christ’s mercy is bigger. Do not stay away from Communion out of shame; go to confession and come back.\n\n**Everyday example.** Our culture constantly says your body is yours to use however you like, and that purity is old-fashioned. Paul says your body is holy, a gift to honour. Practical steps: set boundaries before you are in a tempting situation, put filters on your devices, choose friends who share your values, and when you fall, get up quickly through confession. It is a battle, but you are not fighting alone; God “has also given us His Holy Spirit”.",
+        "mk": "**Сè повеќе и повеќе.** Павле ги пофалува што живеат на начин угоден на Бога, а потоа ги поттикнува да напредуваат сè повеќе. Христијанскиот живот никогаш не стои во место; или растеш или се оддалечуваш.\n\n**Божјата волја: вашата светост.** Луѓето често прашуваат: „Која е Божјата волја за мојот живот?“ Еве јасен одговор: зашто ова е волјата Божја, вашето осветување: да се воздржувате од блуд. Павле продолжува: секој од вас да знае да го држи својот сад во светост и чест, а не во похотна страст, како незнабошците што не Го познаваат Бога. Во грчкиот и римскиот свет сексуалната слобода се подразбирала, многу слично како денес. Христијаните се издвојувале со тоа што своите тела, и телата на другите, ги сметале за свети.\n\n**Не е само приватна работа.** Сексуалниот грев им наштетува и на другите: никој да не го престапува и измамува својот брат во ова. Да искористиш некого за задоволство е облик на кражба, земање на она што не е твое. И Павле сериозно завршува: кој го отфрла ова, не отфрла човек, туку Бога, Кој ни го даде и Својот Свет Дух. Твоето тело е храм на Духот.\n\n**Научени од Бога да сакаат.** За братската љубов немате потреба да ви пишувам, зашто вие самите сте научени од Бога да се сакате еден со друг. Самиот Бог е учител на љубовта, преку Својот Дух во нашите срца. А сепак, вели Павле, напредувајте сè повеќе.\n\n**Тивки и вредни.** Стремете се да живеете тивко, да се занимавате со своите работи и да работите со своите раце. Некои Солуњани, очекувајќи го Христовото доаѓање секој ден, можеби престанале да работат. Павле вели: продолжете да живеете нормален, одговорен живот, за да се однесувате чесно кон оние што се надвор и да немате потреба од ништо. Светоста не е драматична; таа често е тивка верност во секојдневната работа.\n\n**Отците за чистотата.** Православното предание чистотата ја нарекува „целомудрие“ (на грчки софросине, целосност на умот). Тоа не се само правила за телото, туку цело срце, неподелено и предадено на Бога. Пустинските отци учеле дека чистотата најнапред се чува во помислите: фати ја помислата рано, и борбата е лесна. Св. Јован Златоуст ги потсетувал младите дека чистотата пред бракот подготвува за верен и радосен брак.\n\n**Никогаш да не стоиме во место — туку „сè повеќе“.** Преминувајќи кон практични поуки, Павле со татковска топлина ги моли Солунјаните: како што научивте од нас како треба да живеете и да Му угодите на Бога — а тоа веќе и го правите — напредувајте „**сè повеќе**“! Свети Јован Златоуст ја истакнува оваа мудра пастирска метода: Павле прво го пофалува доброто што веќе го прават, а потоа ги повикува уште повисоко, потсетувајќи нè дека во духовниот живот нема стоење во место.\n\n**Јасната Божја волја: вашето осветување.** Луѓето често прашуваат: „Која е Божјата волја за мојот живот?“ Овде Павле одговара со кристална јасност: „Ова е волјата Божја — вашето осветување: да се воздржувате од блуд; секој од вас да умее да го чува својот сад [своето тело] во светост и чест, а не во страсна похот, како незнабошците што не Го познаваат Бога.“ Во античкиот Солун неморалот бил секојдневна норма, но Павле го разбива тој светски стандард и покажува дека чистотата не е „приватна работа“: „никој да не престапува и да не го измамува својот брат во таа работа“. Свети Јован Златоуст и Свети Василиј Велики нагласуваат дека телесниот грев секогаш ранува живи луѓе и го отфрла самиот Бог „Кој ни го дава Својот Свет Дух“! Чувањето на чистотата е чин на љубов кон Бога и длабока почит кон човечкото достоинство.\n\n**Научени од самиот Бог да се љубиме.** Тонот на Павле потоа повторно грее со радост: „За братољубието нема потреба да ви пишувам, зашто самите сте *научени од Бога* да се љубите еден со друг — а тоа и го правите кон сите браќа низ цела Македонија!“ Сепак, повторно додава: напредувајте сè повеќе! Свети Теофилакт Охридски забележува колку тесно се поврзани чистотата и љубовта: вистинската љубов го чува и почитува другиот, додека страста го користи.\n\n**Тивок живот, чесна работа и достоинствено сведоштво.** На крајот Павле дава три неверојатно практични правила: „Трудете се да живеете мирно, да си ги гледате своите работи и да работите со своите раце, како што ви заповедавме, за да се однесувате пристојно пред надворешните и да не зависите од никого.“ Додека светот брка бучна драма и озборување, христијанинот се стреми кон мирен, одговорен и работен живот.\n\n**Светост што блеска во обичното секојдневие.** Свети Максим Исповедник потсетува дека токму оваа хармонија — чисто тело, мирен ум, чесен труд и срце широко отворено во братољубие — ја прави нашата вера жива, уверлива и привлечна за сите луѓе што нè гледаат секој ден. Свети Јован Златоуст потсетува дека осветувањето никогаш не е мрачна забрана, туку светла слобода на душата водена од Светиот Дух. Кога го чуваме своето тело во чест, го умножуваме братољубието, живееме мирно и чесно се трудиме со своите раце, ние Му угодуваме на Бога во сè и стекнуваме тивка почит од сите луѓе околу нас, одејќи сè подлабоко во радоста на Евангелието.\n\n**Како да се живее.** Исповедта е црковната болница токму за овие борби. Многу млади православни христијани носат срам поради сексуални гревови, особено на интернет. Свештеникот сето тоа веќе го слушнал; Христовата милост е поголема. Не оддалечувај се од Причест поради срам; оди на исповед и врати се.\n\n**Пример од секојдневието.** Нашата култура постојано вели дека твоето тело е твое и можеш да го користиш како сакаш, и дека чистотата е застарена. Павле вели дека твоето тело е свето, дар што треба да се почитува. Практични чекори: постави граници пред да се најдеш во ситуација на искушение, стави филтри на своите уреди, избирај пријатели што ги делат твоите вредности, а кога ќе паднеш, брзо стани преку исповед. Тоа е борба, но не се бориш сам; Бог „ни го даде и Својот Свет Дух“."
+      },
+      "think": {
+        "en": "What practical boundary could help you guard purity of body and mind, and who could support you in keeping it?",
+        "mk": "Која практична граница би ти помогнала да ја чуваш чистотата на телото и умот, и кој би можел да те поддржи во тоа?"
+      }
+    },
+    {
+      "id": "1TH-4-13",
+      "chapter": 4,
+      "start": {
+        "c": 4,
+        "v": 13
+      },
+      "end": {
+        "c": 4,
+        "v": 18
+      },
+      "reference": {
+        "en": "1 Thessalonians 4:13–18",
+        "mk": "1 Солунјаните 4,13–18"
+      },
+      "heading": {
+        "en": "The Comfort of Christ's Coming",
+        "mk": "Воскресението на мртвите и Господовото доаѓање"
+      },
+      "verses": [
+        {
+          "c": 4,
+          "v": 13,
+          "en": "But we don’t want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don’t grieve like the rest, who have no hope.",
+          "mk": "Браќа, не сакаме да бидете во незнаење за оние кои се упокоени, за да не тажите како и другите, што немаат надеж."
+        },
+        {
+          "c": 4,
+          "v": 14,
+          "en": "For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus.",
+          "mk": "Зашто, ако веруваме дека Исус умре и воскресна, така Бог и упокоените преку Исус, ќе ги доведе со Него."
+        },
+        {
+          "c": 4,
+          "v": 15,
+          "en": "For this we tell you by the word of the Lord, that we who are alive, who are left until the coming of the Lord, will in no way precede those who have fallen asleep.",
+          "mk": "Ова, пак, ви го велиме преку словото Господово, дека ние, живите, што ќе останеме до доаѓањето на Господ, нема да стигнеме пред упокоените."
+        },
+        {
+          "c": 4,
+          "v": 16,
+          "en": "For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first,",
+          "mk": "Бидејќи Сам Господ по заповед, на гласот на архангел и при труба Божја, ќе слезе од небото, и најнапред ќе воскреснат мртвите;"
+        },
+        {
+          "c": 4,
+          "v": 17,
+          "en": "then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air. So we will be with the Lord forever.",
+          "mk": "а потоа, ние, што сме останале живи, заедно со нив ќе бидеме грабнати на облаците, за да се сретнеме со Господ во воздухот, и така секогаш ќе бидеме со Господ."
+        },
+        {
+          "c": 4,
+          "v": 18,
+          "en": "Therefore comfort one another with these words.",
+          "mk": "Па затоа, утешувајте се еден со друг со тие зборови."
+        }
+      ],
+      "commentary": {
+        "en": "**Grief with hope.** Some members of the young church had died, and the others were heartbroken, worried that their loved ones would miss out when Christ returned. Paul writes: “I do not want you to be ignorant, brethren, concerning those who have fallen asleep, lest you sorrow as others who have no hope.” Notice: Paul does not say “do not grieve”. Christ Himself wept at Lazarus’s tomb. He says: do not grieve like those without hope. St John Chrysostom is bold: “To lament then is the part of those who have no hope.” And he asks the grieving: “On what account do you lament, if you believe that he will rise again, that he has not perished, that the matter is but a slumber and a sleep?”\n\n**”Fallen asleep.”** Christians call death “falling asleep” because it is not the end. The word “cemetery” comes from the Greek for “sleeping place”. A sleeper will wake up.\n\n**Because Jesus rose.** “For if we believe that Jesus died and rose again, even so God will bring with Him those who sleep in Jesus.” Our hope is not wishful thinking; it rests on the fact of Christ’s Resurrection.\n\n**The Lord’s return.** Paul describes the Second Coming: “the Lord Himself will descend from heaven with a shout, with the voice of an archangel, and with the trumpet of God. And the dead in Christ will rise first. Then we who are alive and remain shall be caught up together with them in the clouds to meet the Lord in the air.” The word “meet” was used for citizens going out of the city to welcome a visiting king and escort him back. We go out to meet Christ and return with Him as He comes to renew the earth. “And thus we shall always be with the Lord.”\n\n**Comfort one another.** “Therefore comfort one another with these words.” Paul’s teaching on the end times is not meant to scare or to fuel speculation, but to comfort.\n\n**Grief that hurts—yet refuses to despair.** Some beloved members of the young church in Thessalonica had passed away before Christ's Second Coming, and the grieving congregation feared their departed loved ones might miss out on the glory of the Lord's return! Paul steps in with some of the most tender, comforting words ever written: \"We do not want you to be uninformed, brothers, about those who are asleep, that you may not grieve as others do who have no hope.\" Notice how realistic and compassionate St John Chrysostom is in commenting on this verse: Paul does *not* forbid Christians from crying at a funeral! Jesus Himself wept at the tomb of Lazarus! What Paul heals is *hopeless, pagan despair*—the crushing terror that death is a final dark wall separating us forever from those we love.\n\n**Why Christians call death \"falling asleep.\"** Look at the gentle word Paul repeats three times: *koimomenon*—\"those who have fallen asleep\"! From this exact Greek word comes our English word *cemetery* (*koimeterion*, literally a \"sleeping-place\") and the Orthodox title for the feast of the Virgin Mary's *Dormition*! St John Chrysostom explains why: before Christ broke open the tomb on Pascha morning, death was a terrifying prison; after Christ rose from the dead, death has been downgraded to a temporary sleep from which the Lord will soon wake all His friends! Because we believe that Jesus truly died and truly rose again, we know with certainty that God will bring with Him all who have fallen asleep in Jesus.\n\n**The glorious royal welcome at Christ's return.** Paul assures the Thessalonians—citing a direct word from the Lord—that those still alive when Christ returns will have zero advantage over the departed! On that day, \"the Lord Himself will descend from heaven with a cry of command, with the voice of an archangel, and with the sound of the trumpet of God. And the dead in Christ will rise *first*. Then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air, and so we will always be with the Lord.\" St John Chrysostom gives the exact ancient civic image behind the Greek word *apantesis* (\"to meet\"): when a beloved king approached a city in triumph, the citizens did not stay inside—they streamed out through the city gates to meet him along the road and escort him joyfully back into the city! That is what being \"caught up in the clouds to meet the Lord\" means—not a secret escape-hatch \"rapture\" leaving earth behind (an idea unknown to the ancient Church!), but the grand royal welcome of the whole resurrected Church greeting our returning King as He makes heaven and earth new!\n\n**\"Therefore encourage one another with these words.\"** Notice the very heart of Christian hope in Paul's climax: \"and so we will *always be with the Lord*.\" Heaven is not merely golden streets or a break from work; heaven is eternal, unbroken communion with Jesus Christ and with every loved one united in Him. That is why the Orthodox Church reads this exact passage at funerals and Memorial Saturdays (*Zadushnica*)—drying our tears with resurrection hope.\n\n**Living it.** This very passage (4:13–17) is read at every Orthodox funeral. We sing “Memory eternal”, we light candles, and we offer koliva, boiled wheat, recalling Christ’s words that a grain of wheat must fall into the ground and die to bear fruit. On the Saturdays of Souls we pray for all the departed. Our grief is real, but it is soaked in Paschal hope: “Christ is risen!”\n\n**Everyday example.** Losing a grandparent, a friend or a parent is one of the hardest things in life. It is OK to cry; it is OK to miss them terribly. But as an Orthodox Christian you can also pray for them, light a candle for them, and look forward to meeting them again. If you have lost someone, remember them by name in your prayers tonight. The Church never forgets her members, living or departed; in Christ, we are still one family.",
+        "mk": "**Тага со надеж.** Некои членови на младата црква починале, а другите биле скршени, загрижени дека нивните сакани ќе го пропуштат Христовото доаѓање. Павле пишува: не сакам, браќа, да бидете во незнаење за починатите, за да не тагувате како другите, кои немаат надеж. Забележи: Павле не вели „не тагувајте“. Самиот Христос плачеше на гробот на Лазар. Тој вели: не тагувајте како оние што немаат надеж. Св. Јован Златоуст е смел: да се лелека е својствено на оние што немаат надеж. И ги прашува ожалостените: зошто лелекаш, ако веруваш дека тој ќе воскресне, дека не пропаднал, дека тоа е само дремка и сон?\n\n**„Починати“.** Христијаните смртта ја нарекуваат „упокојување“ или „заспивање“, зашто таа не е крај. Зборот „гробишта“ во грчкиот (коиметирион) значи „спална“, место за спиење. Оној што спие ќе се разбуди.\n\n**Затоа што Исус воскресна.** Зашто, ако веруваме дека Исус умре и воскресна, така и Бог ќе ги доведе со Него оние што се упокоија во Исус. Нашата надеж не е пусто посакување; таа почива на фактот на Христовото Воскресение.\n\n**Господовото доаѓање.** Павле го опишува Второто доаѓање: самиот Господ ќе слезе од небото со повик, со глас на архангел и со Божја труба, и мртвите во Христос ќе воскреснат први. Потоа ние што сме живи и што ќе останеме, заедно со нив ќе бидеме грабнати во облаците, за да Го пречекаме Господ во воздухот. Зборот „пречекаме“ се користел за граѓани што излегувале надвор од градот за да го пречекаат царот што доаѓа и да го испратат назад. Излегуваме да Го пречекаме Христос и се враќаме со Него, додека Тој доаѓа да ја обнови земјата. И така секогаш ќе бидеме со Господ.\n\n**Утешувајте се еден со друг.** Затоа утешувајте се еден со друг со овие зборови. Павловото учење за последните времиња не е наменето да плаши или да поттикнува шпекулации, туку да теши.\n\n**Тага што боли — но не паѓа во безнадежен очај.** Некои сакани членови на младата солунска црква се упокоиле пред Второто Христово доаѓање, а тажната заедница се плашела дека нивните упокоени ближни ќе ја пропуштат славата на Господовото враќање! Павле им се обраќа со едни од најнежните и најтешителните зборови во Библијата: „Не сакаме, браќа, да не знаете за оние што заспале, за да не тагувате како и другите кои немаат надеж.“ Свети Јован Златоуст со големо сочувство забележува: Павле *не* им забранува на христијаните да плачат на погреб — и самиот Исус заплака пред гробот на Лазар! Она што Павле го исцелува е безнадежниот очај дека смртта е конечен крај што засекогаш нè разделува од нашите сакани.\n\n**Зошто христијаните смртта ја нарекуваат „заспивање“.** Погледнете го кроткиот збор што Павле го повторува трипати: *оние што заспале*! Оттука доаѓа и црковниот назив за Успението на Пресвета Богородица. Златоуст објаснува: пред Христос да го разбие гробот на Велигден, смртта беше страшен затвор; по Воскресението, смртта е само привремен сон од кој Господ ќе ги разбуди сите Свои! Бидејќи веруваме дека Исус навистина умре и воскресна, сигурно знаеме дека Бог ќе ги доведе со Него и оние што заспале во Исуса.\n\n**Славниот царски пречек при Христовото доаѓање.** Павле ги уверува Солунјаните дека живите нема да имаат никаква предност пред упокоените: „Самиот Господ со заповед, со глас на архангел и со Божја труба ќе слезе од небото, и најпрво ќе воскреснат мртвите во Христа; а потоа ние живите, кои сме останале, заедно со нив ќе бидеме грабнати во облаци во пресрет на Господа во воздухот, и така секогаш ќе бидеме со Господа.“ Златоуст ја објаснува древната слика зад зборот *во пресрет* (*апантесис*): кога царот се приближувал до градот, граѓаните излегувале надвор од портите за радосно да го пречекаат и свечено да го воведат назад! Тоа е величествениот заеднички пречек на целата воскресната Црква кон нашиот Цар Кој ги обновува небото и земјата.\n\n**„Затоа тешете се еден со друг со овие зборови.“** Срцето на нашата вечна надеж стои во зборовите: „и така *секогаш ќе бидеме со Господа*“.\n\n**Утехата на православните задушници и опела.** Токму затоа Православната Црква го чита ова послание на секое опело и на Задушница! Свети Теофилакт Охридски потсетува дека нашата љубов кон упокоените не престанува на гробот: се молиме за нив, палиме свеќа со надеж во Воскресението и со мир во душата го чекаме денот кога повторно ќе се видиме во светлината на Христовото Царство. Така нашата тага се преобразува во тивок, светол мир и благодарност, знаејќи дека во Христа ниеден сакан човек не е изгубен засекогаш.\n\n**Како да се живее.** Токму овој дел (4,13–17) се чита на секој православен погреб. Пееме „Вечна памет“, палиме свеќи и принесуваме жито, варена пченица, сеќавајќи се на Христовите зборови дека пченичното зрно мора да падне во земјата и да умре за да донесе плод. На Задушниците се молиме за сите починати. Нашата тага е вистинска, но натопена со велигденска надеж: „Христос воскресна!“\n\n**Пример од секојдневието.** Загубата на баба или дедо, пријател или родител е една од најтешките работи во животот. Во ред е да плачеш; во ред е страшно да ти недостасуваат. Но како православен христијанин можеш и да се молиш за нив, да запалиш свеќа за нив и да се радуваш на повторната средба. Ако си изгубил некого, спомни го по име во молитвите вечерва. Црквата никогаш не ги заборава своите членови, живи или починати; во Христос, ние сме уште едно семејство."
+      },
+      "think": {
+        "en": "Is there someone who has “fallen asleep” whom you miss? How could you remember them in prayer with Christian hope this week?",
+        "mk": "Дали има некој што „се упокоил“, а ти недостасува? Како би можел оваа недела да го спомнеш во молитва со христијанска надеж?"
+      }
+    },
+    {
+      "id": "1TH-5-1",
+      "chapter": 5,
+      "start": {
+        "c": 5,
+        "v": 1
+      },
+      "end": {
+        "c": 5,
+        "v": 11
+      },
+      "reference": {
+        "en": "1 Thessalonians 5:1–11",
+        "mk": "1 Солунјаните 5,1–11"
+      },
+      "heading": {
+        "en": "The Day of the Lord",
+        "mk": "Денот Господов"
+      },
+      "verses": [
+        {
+          "c": 5,
+          "v": 1,
+          "en": "But concerning the times and the seasons, brothers, you have no need that anything be written to you.",
+          "mk": "А за времињата и часовите, браќа, нема потреба да ви се пишува,"
+        },
+        {
+          "c": 5,
+          "v": 2,
+          "en": "For you yourselves know well that the day of the Lord comes like a thief in the night.",
+          "mk": "бидејќи вие самите многу добро знаете: денот Господов ќе дојде како крадец во ноќно време."
+        },
+        {
+          "c": 5,
+          "v": 3,
+          "en": "For when they are saying, “Peace and safety,” then sudden destruction will come on them, like birth pains on a pregnant woman. Then they will in no way escape.",
+          "mk": "И додека уште велат: „Мир и безбедност!“, Тогаш ненадејно ќе ги снајде пропаст и не ќе можат да избегнат."
+        },
+        {
+          "c": 5,
+          "v": 4,
+          "en": "But you, brothers, aren’t in darkness, that the day should overtake you like a thief.",
+          "mk": "Но вие, браќа, не сте во темнина, та денот да може да ве затече како крадец."
+        },
+        {
+          "c": 5,
+          "v": 5,
+          "en": "You are all children of light and children of the day. We don’t belong to the night, nor to darkness,",
+          "mk": "Бидејќи сите вие сте синови на светлината и синови на денот; ние не сме синови на ноќта, ниту на темнината."
+        },
+        {
+          "c": 5,
+          "v": 6,
+          "en": "so then let’s not sleep, as the rest do, but let’s watch and be sober.",
+          "mk": "И така, да не спиеме како и другите, туку да бидеме будни и трезни."
+        },
+        {
+          "c": 5,
+          "v": 7,
+          "en": "For those who sleep, sleep in the night; and those who are drunk are drunk in the night.",
+          "mk": "Зашто оние што спијат, ноќе спијат, и оние што се опиваат, ноќе се опиваат."
+        },
+        {
+          "c": 5,
+          "v": 8,
+          "en": "But since we belong to the day, let’s be sober, putting on the breastplate of faith and love, and for a helmet, the hope of salvation.",
+          "mk": "Ние, пак, како синови на денот, да бидеме трезни и облечени во оклопот на верата и љубовта и шлемот на надежта за спасение,"
+        },
+        {
+          "c": 5,
+          "v": 9,
+          "en": "For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ,",
+          "mk": "зашто Бог нѐ определи не за гнев, туку да добиеме спасение преку нашиот Господ Исус Христос,"
+        },
+        {
+          "c": 5,
+          "v": 10,
+          "en": "who died for us, that, whether we wake or sleep, we should live together with him.",
+          "mk": "Кој умре за нас, та ние да живееме заедно со Него, било кога сме будни, или кога спиеме."
+        },
+        {
+          "c": 5,
+          "v": 11,
+          "en": "Therefore exhort one another, and build each other up, even as you also do.",
+          "mk": "Поради тоа утешувајте се меѓу себе и надградувајте се еден со друг онака како што и правите!"
+        }
+      ],
+      "commentary": {
+        "en": "**No secret dates.** After comforting the Thessalonians about the resurrection of the dead, Paul turns to their next question: when will Christ return? His answer is disarmingly direct: “concerning the times and the seasons, brethren, you have no need that I should write to you.” Why? Because Christ Himself said no one knows the day or the hour, and “the day of the Lord so comes as a thief in the night.” Those who lull themselves into false security, saying “Peace and safety!”, will be caught off guard like sudden labour pains.\n\n**Sons of light, not of night.** Here Paul shifts from fear to identity. “But you, brethren, are not in darkness, so that this Day should overtake you as a thief. You are all sons of light and sons of the day.” A thief only surprises someone who is asleep. If you are already awake and walking in the light, the dawn is not a shock — it is what you have been waiting for. “Therefore let us not sleep, as others do, but let us watch and be sober.” In Orthodox spiritual language, watchfulness (nepsis) means staying spiritually alert, not drifting through life on autopilot or numbing your soul with distractions.\n\n**Armour of the day.** Paul reaches for a soldier’s image: “putting on the breastplate of faith and love, and as a helmet the hope of salvation.” Faith, hope, and love are not vague feelings; they are spiritual armour that protects your heart and mind. And why can we wear them with confidence? “For God did not appoint us to wrath, but to obtain salvation through our Lord Jesus Christ, who died for us, that whether we wake or sleep, we should live together with Him.” Whether we are still alive or have already fallen asleep in death when Christ returns, our destiny is the same: life together with Him.\n\n**Build one another up.** “Therefore comfort each other and edify one another, just as you also are doing.” Christian hope is never a solo project. We keep each other awake and encouraged.\n\n**The Fathers on watchfulness.** St John Chrysostom observes in his ninth Homily on First Thessalonians that human nature is endlessly curious about hidden things, wanting to calculate dates and pry into the future. God hides the day of Christ’s return out of mercy, so that we will stay spiritually awake every day rather than putting off repentance until the last minute. Blessed Theophylact of Ohrid adds that “night” means a life of ignorance and carelessness, while “day” is the life illuminated by Christ’s commandments. St Nikolai Velimirovich similarly taught that the person who lives each day in repentance and love has nothing to fear from the end of the world.\n\n**Why God hides the calendar date of Christ's return.** Immediately after comforting them about the Resurrection, Paul addresses a question that has fascinated—and distracted—every generation: *When* exactly will the Day of the Lord arrive? Paul's answer is brisk and liberating: \"Now concerning the times and the seasons, brothers, you have no need to have anything written to you. For you yourselves are fully aware that the day of the Lord will come like a thief in the night.\" St John Chrysostom explains why God lovingly keeps the exact date hidden from us: if everyone knew the exact year and hour, human weakness would procrastinate repentance until the final week, or live in paralyzed panic! Instead, because the Day arrives suddenly—like birth pangs coming upon a pregnant woman, right when a careless world is congratulating itself with \"There is peace and security!\"—we are invited to live ready, awake, and peaceful *every single day*.\n\n**Children of light who are never caught in the dark.** Notice how Paul immediately shifts from warning to joyful reassurance: \"But you are not in darkness, brothers, for that day to surprise you like a thief. For you are all children of light, children of the day. We are not of the night or of the darkness.\" St Theophylact of Ochrid explains the difference between the two kinds of people on that Day: for someone stumbling through life drunk on selfishness and forgetful of God, Christ's return feels like a terrifying burglar breaking in at 3:00 a.m.; for a believer walking daily in the light of repentance, prayer, and the Eucharist, Christ's arrival is the joyful sunrise of a Bridegroom we have been eagerly waiting to welcome!\n\n**Spiritual sobriety and the daytime armour of faith, love, and hope.** Because we belong to the day, Paul says: \"So then let us not sleep, as others do, but let us keep awake and be sober.\" In Orthodox asceticism, this exact Greek verb—*nephomen* (\"let us be sober/watchful\")—gave birth to the entire Patristic tradition of *nepsis* (inner watchfulness of the heart, taught by St Hesychios, St John Climacus, and the *Philokalia*)! Watchfulness is not anxious insomnia; it is calm, clear-headed spiritual alertness—keeping our hearts from getting drowsy with cynicism, distraction, or hidden sin. And notice the compact, radiant \"armour of the day\" Paul tells us to wear: \"the breastplate of *faith and love*, and for a helmet the *hope of salvation*.\" Once again, faith, love, and hope guard the heart and mind!\n\n**Destined not for wrath, but for salvation through Christ.** Why can we stay calm and hopeful instead of terrified about the end of history? Listen to Paul's anchor: \"For God has not destined us for wrath, but to obtain salvation through our Lord Jesus Christ, who died for us so that whether we are awake or asleep [alive or departed in death!] we might live with Him.\" St Cyril of Alexandria marvels at that comfort: neither life nor death can separate us from Christ's love, because He already died and rose to make us His own forever!\n\n**Encouraging and building one another up—together.** Paul ends this section exactly where he ended chapter four—turning prophecy away from wild speculation and straight into parish love: \"Therefore encourage one another and build one another up, just as you are doing.\" St Basil the Great reminds us that the true test of sound teaching about the end times is simple: does it make you frantic, paranoid, and obsessed with secret dates, or does it make you sober, humble, hopeful, and eager to lift up the brother or sister sitting beside you in church?\n\n**Living it.** The Orthodox Church weaves this call to watchfulness into her daily prayers. Every evening at Compline and every morning at Matins, we wake up our hearts before God so we do not drift into spiritual sleep. Even the Bridegroom services of Holy Week echo this theme, singing that the Bridegroom comes at midnight and blessed is the servant He finds watching. Watching does not mean panicking about end-times videos online; it means praying, confessing your sins, and loving the people in front of you today.\n\n**Everyday example.** Every few months someone on TikTok or YouTube claims to have cracked the code for the end of the world, and people panic or argue in the comments. Paul cuts straight through that noise. Imagine having a surprise inspection at work or a pop quiz at uni: if you are actually doing your work each day, you do not need to obsess over when the boss or lecturer walks in. Stay awake in faith, hope, and love, and whenever Christ comes, you will be glad to see Him.",
+        "mk": "**Без тајни датуми.** Откако ги утешил Солунјаните за воскресението на мртвите, Павле преминува на нивното следно прашање: кога ќе се врати Христос? Неговиот одговор е директен: нема потреба да им пишува за времињата и роковите, зашто самиот Христос рекол дека никој не го знае денот ни часот, и Денот Господов доаѓа како крадец ноќе. Оние што се залажуваат со лажна сигурност, велејќи „Мир и безбедност!“, ќе бидат затекнати ненадејно, како родилни болки.\n\n**Синови на светлината, а не на ноќта.** Тука Павле преминува од страв кон идентитет. Христијаните не се во темнина за тој Ден да ги затекне како крадец: сите сте синови на светлината и синови на денот. Крадецот го изненадува само оној што спие. Ако веќе си буден и одиш во светлина, зората не е шок, туку она што си го чекал. Затоа да не спиеме како другите, туку да бдееме и да бидеме трезвени. Во православното предание, бдеењето (трезвеноумието) значи да останеш духовно буден, а не да минуваш низ животот на автопилот или да ја затапуваш душата со расеаности.\n\n**Оружјето на денот.** Павле користи војничка слика: да го облечеме оклопот на верата и љубовта и шлемот на надежта за спасение. Верата, надежта и љубовта не се нејасни чувства, туку духовно оружје што ги чува срцето и умот. А зошто можеме да ги носиме со сигурност? Зашто Бог не нè определи за гнев, туку да добиеме спасение преку нашиот Господ Исус Христос, Кој умре за нас, та било да бдееме или да спиеме, заедно со Него да живееме. Без разлика дали сме уште живи или веќе упокоени кога ќе дојде Христос, нашата цел е иста: живот заедно со Него.\n\n**Градете се еден со друг.** Затоа тешете се еден со друг и изградувајте се еден друг, како што и правите. Христијанската надеж никогаш не е осамен потфат; меѓусебно се држиме будни и охрабрени.\n\n**Светите Отци за бдеењето.** Св. Јован Златоуст во својата деветта Беседа на Првото послание до Солунјаните забележува дека човечката природа е бескрајно љубопитна за скриените нешта и сака да пресметува датуми. Бог го сокрил денот на Христовото доаѓање од милост, за да останеме духовно будни секој ден, наместо да го одложуваме покајанието за последниот миг. Блажениот Теофилакт Охридски додава дека „ноќта“ е живот во незнаење и негрижа, а „денот“ е живот осветлен со Христовите заповеди. Св. Николај Велимировиќ слично поучувал дека оној што секој ден живее во покајание и љубов нема од што да се плаши од крајот на светот.\n\n**Зошто Бог го крие точниот датум на Христовото доаѓање.** Веднаш по утехата за Воскресението, Павле одговара на прашањето што ја возбудува секоја генерација: *Кога* точно ќе дојде Денот Господов? Неговиот одговор е јасен и ослободувачки: „За времињата и роковите, браќа, нема потреба да ви пишувам, зашто и самите добро знаете дека Денот Господов ќе дојде како крадец ноќе.“ Свети Јован Златоуст објаснува зошто Бог од љубов го крие точниот час: кога луѓето би го знаеле датумот, би го одложувале покајанието до последниот миг! Вака, бидејќи Денот доаѓа ненадејно — како породилни болки токму кога безгрижниот свет вели „мир и безбедност“ — повикани сме секој ден да живееме будни, чисти и смирени.\n\n**Синови на светлината што темнината не ги изненадува.** Павле веднаш преминува од предупредување кон радосно охрабрување: „Но вие, браќа, не сте во темнина, па тој ден да ве затекне како крадец; зашто сите вие сте синови на светлината и синови на денот; ние не сме од ноќта ниту од темнината.“ Свети Теофилакт Охридски ја објаснува разликата: за оној што спие во грев и заборав на Бога, Христовото доаѓање изгледа страшно; а за верникот кој секојдневно оди во светлината на молитвата, покајанието и Светата Причест, тоа е радосната зора на Женикот Кого со љубов Го чекаме!\n\n**Духовна трезвеност и оклопот на верата, љубовта и надежта.** Бидејќи му припаѓаме на денот, Павле нè повикува: „Да не спиеме како и другите, туку да бдееме и да бидеме трезвени.“ Токму од овој грчки глагол (*трезвеност / непсис*) извира целото православно предание на внатрешното бдеење на срцето кај Свети Јован Лествичник и Светите Отци од *Добротољубието*! Трезвеноста не е уплашена напнатост, туку мирен, бистар и буден ум што не дозволува срцето да задреме во мрзливост или грев. Затоа го облекуваме „оклопот на *верата и љубовта*, а за шлем *надежта на спасението*“.\n\n**Предназначени не за гнев, туку за спасение во Христа.** Зошто можеме да останеме спокојни и полни со надеж? „Зашто Бог не нè определи за гнев, туку да добиеме спасение преку нашиот Господ Исус Христос, Кој умре за нас, за да живееме заедно со Него, било да бдееме, било да спиеме [живи или упокоени].“ Свети Кирил Александриски се восхитува на оваа сигурност: ниту животот ниту смртта не можат да нè одвојат од Христа Кој веќе го положи животот за нас!\n\n**Утешување и изградување еден со друг во Црквата.** Павле го завршува овој дел со истата практична порака како и претходното поглавје: „Затоа тешете се еден со друг и изградувајте се еден друг, како што и правите.“ Свети Василиј Велики потсетува дека вистинското православно очекување на Второто доаѓање никогаш не нè прави панични ловци на тајни датуми, туку трезвени, смирени, благодарни и подготвени со љубов да го подигнеме секој ближен.\n\n**Живеење на светлината во секој обичен ден.** Кога го започнуваме утрото со молитва, го чуваме срцето будно во текот на денот и се крепиме меѓусебно во љубовта, Денот Господов никогаш нема да нè исплаши, туку ќе биде круна на нашата вера и надеж во Господа. Свети Григориј Богослов додава дека синовите на светлината не чекаат со страв, туку со радосна верност — правејќи го секој миг прилика за добрина, трезвеност и љубов во Господа, Кој е наша светлина и спасение.\n\n**Како да се живее.** Православната Црква го вткајува овој повик на бдеење во своите секојдневни молитви. Секоја вечер на Повечерие и секое утро на Утрена го будиме срцето пред Бога за да не потонеме во духовен сон. И богослужбите на Женихот во Страсната седмица го повторуваат истиот повик: „Ете, Женихот доаѓа на полноќ.“ Бдеењето не значи паника поради видеа за крајот на светот, туку молитва, исповед и љубов кон луѓето пред тебе денес.\n\n**Пример од секојдневието.** На секои неколку месеци некој на ТикТок или Јутјуб тврди дека го открил датумот на крајот на светот, па луѓето паничат во коментарите. Павле го пресекува тој шум. Замисли ненадејна проверка на работа или ненајавен тест на факултет: ако навистина си ја вршиш работата секој ден, нема потреба опсесивно да се прашуваш кога ќе влезе шефот или професорот. Остани буден во вера, надеж и љубов, и кога и да дојде Христос, ќе се израдуваш да Го видиш."
+      },
+      "think": {
+        "en": "What tends to put you to “spiritual sleep” during a busy week, and what one small habit could keep you awake and sober before God?",
+        "mk": "Што најчесто те успива духовно во текот на напорната недела, и која една мала навика би можела да те одржи буден и трезвен пред Бога?"
+      }
+    },
+    {
+      "id": "1TH-5-12",
+      "chapter": 5,
+      "start": {
+        "c": 5,
+        "v": 12
+      },
+      "end": {
+        "c": 5,
+        "v": 28
+      },
+      "reference": {
+        "en": "1 Thessalonians 5:12–28",
+        "mk": "1 Солунјаните 5,12–28"
+      },
+      "heading": {
+        "en": "Final Exhortations and Blessing",
+        "mk": "Последни поуки и благослов"
+      },
+      "verses": [
+        {
+          "c": 5,
+          "v": 12,
+          "en": "But we beg you, brothers, to know those who labor among you, and are over you in the Lord and admonish you,",
+          "mk": "И ве молам, браќа, да ги уважувате оние што се трудеа меѓу вас, и ве водат во Господ, и оние кои ве утешуваат."
+        },
+        {
+          "c": 5,
+          "v": 13,
+          "en": "and to respect and honor them in love for their work’s sake. Be at peace among yourselves.",
+          "mk": "И кон нив да имате преголема љубов заради нивното дело. Живејте во мир меѓу себе!"
+        },
+        {
+          "c": 5,
+          "v": 14,
+          "en": "We exhort you, brothers: Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all.",
+          "mk": "Браќа, ве молам, поучувајте ги неуредните, утешувајте ги малодушните, поткрепувајте ги слабите и бидете долготрпеливи кон сите."
+        },
+        {
+          "c": 5,
+          "v": 15,
+          "en": "See that no one returns evil for evil to anyone, but always follow after that which is good for one another and for all.",
+          "mk": "Гледајте никој никому да не враќа зло за зло; туку секогаш барајте добро еден на друг, и на сите!"
+        },
+        {
+          "c": 5,
+          "v": 16,
+          "en": "Always rejoice.",
+          "mk": "Радувајте се секогаш!"
+        },
+        {
+          "c": 5,
+          "v": 17,
+          "en": "Pray without ceasing.",
+          "mk": "Молете се постојано!"
+        },
+        {
+          "c": 5,
+          "v": 18,
+          "en": "In everything give thanks, for this is the will of God in Christ Jesus toward you.",
+          "mk": "Благодарете за сѐ, зашто таква е волјата Божја во Христос Исус спрема вас!"
+        },
+        {
+          "c": 5,
+          "v": 19,
+          "en": "Don’t quench the Spirit.",
+          "mk": "Не гаснете Го Духот!"
+        },
+        {
+          "c": 5,
+          "v": 20,
+          "en": "Don’t despise prophecies.",
+          "mk": "Пророштвата не ги омаловажувајте!"
+        },
+        {
+          "c": 5,
+          "v": 21,
+          "en": "Test all things, and hold firmly that which is good.",
+          "mk": "Сѐ испитувајте, за доброто држете се!"
+        },
+        {
+          "c": 5,
+          "v": 22,
+          "en": "Abstain from every form of evil.",
+          "mk": "Клонете се од секакво зло!"
+        },
+        {
+          "c": 5,
+          "v": 23,
+          "en": "May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ.",
+          "mk": "А Сам Бог на мирот да ве освети наполно во сѐ, и целиот ваш дух и душата и телото да се запазат без порок за доаѓањето на нашиот Господ Исус Христос!"
+        },
+        {
+          "c": 5,
+          "v": 24,
+          "en": "He who calls you is faithful, who will also do it.",
+          "mk": "Верен е Оној, Кој ве повикува. Тој и ќе го направи тоа."
+        },
+        {
+          "c": 5,
+          "v": 25,
+          "en": "Brothers, pray for us.",
+          "mk": "Браќа, молете се за нас!"
+        },
+        {
+          "c": 5,
+          "v": 26,
+          "en": "Greet all the brothers with a holy kiss.",
+          "mk": "Поздравете ги сите браќа со свет целив!"
+        },
+        {
+          "c": 5,
+          "v": 27,
+          "en": "I solemnly command you by the Lord that this letter be read to all the holy brothers.",
+          "mk": "Ве заколнувам во Господ ова послание да им го прочитате на сите свети браќа."
+        },
+        {
+          "c": 5,
+          "v": 28,
+          "en": "The grace of our Lord Jesus Christ be with you. Amen.",
+          "mk": "Благодатта на нашиот Господ Исус Христос нека биде со вас. Амин!"
+        }
+      ],
+      "commentary": {
+        "en": "**Honouring spiritual leaders.** Paul closes his letter with rapid-fire practical wisdom for parish life. First, he urges the community “to recognize those who labor among you, and are over you in the Lord and admonish you, and to esteem them very highly in love for their work’s sake.” Church leaders — bishops and priests — carry heavy pastoral responsibility and sometimes have to speak hard truths. Respecting them and living at peace with one another protects the whole parish.\n\n**Caring for different kinds of people.** Not everyone in a church needs the same approach: “warn those who are unruly, comfort the fainthearted, uphold the weak, be patient with all.” Good Christian love is wise, not one-size-fits-all. Some people need a firm wake-up call; others are discouraged and need gentleness; others are fragile and need steady support. And above all, “See that no one renders evil for evil to anyone, but always pursue what is good both for yourselves and for all.”\n\n**The threefold rule of the heart.** These three short verses are among the most famous in the entire New Testament: “Rejoice always, pray without ceasing, in everything give thanks; for this is the will of God in Christ Jesus for you.” Notice Paul says “in everything”, not “for everything”. We do not thank God for evil or tragedy, but even inside hard seasons we thank Him that He is with us, holds our lives, and can bring good out of suffering.\n\n**Discernment in the Spirit.** “Do not quench the Spirit. Do not despise prophecies. Test all things; hold fast what is good. Abstain from every form of evil.” The Holy Spirit is like a fire in the soul; careless sin, cynicism, or stubbornness pours cold water on that flame. At the same time, Christians are not gullible. We “test all things” against the Gospel and the mind of the Church, keeping what is true and walking away from every shadow of evil.\n\n**Whole-person holiness and farewell.** Paul prays that “the God of peace Himself sanctify you completely; and may your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ.” God does not just save a floating spirit; He heals the whole human person. And the promise is anchored in God, not our own willpower: “He who calls you is faithful, who also will do it.” He asks for their prayers, calls for a “holy kiss” of peace, and insists the letter be read aloud to the whole church.\n\n**The Fathers on unceasing prayer.** In his tenth and eleventh Homilies on First Thessalonians, St John Chrysostom compares church leaders to physicians who sometimes must give bitter medicine for the patient’s healing, and warns that an impure life quenches the fire of the Spirit like water thrown on a lamp. On “pray without ceasing”, the Orthodox tradition — from the Desert Fathers to St Gregory Palamas — points to the Jesus Prayer: “Lord Jesus Christ, Son of God, have mercy on me, a sinner.” You can breathe that short prayer while walking, studying, or riding the train, turning ordinary hours into communion with God.\n\n**Honouring pastors and caring wisely for every kind of soul.** Paul closes his earliest letter with a rapid-fire treasury of practical Orthodox parish wisdom! First, he asks the congregation to respect and \"esteem very highly in love because of their work\" those spiritual leaders who labour among them, care for them in the Lord, and admonish them—and to \"be at peace among yourselves.\" St John Chrysostom notes why Paul links honouring clergy with parish peace: constant grumbling against priests and church leaders tears the Body apart, whereas grateful respect strengthens both pastors and flock! Next, look at Paul's astonishing pastoral discernment: \"Admonish the idle [disorderly], encourage the fainthearted, help the weak, be patient with them all.\" St John Chrysostom and St Gregory the Theologian marvel at this spiritual pharmacy: a wise physician never prescribes the exact same medicine to every patient! A stubborn, lazy troublemaker needs gentle, firm admonition; a discouraged, anxious soul needs warm encouragement (not a scolding!); a struggling, weak brother needs steady hands holding him up; and *everyone*—without exception!—needs patience, refusing to repay evil for evil, and always seeking to do good to one another and to all people!\n\n**The threefold heartbeat of the Orthodox soul.** Then come three tiny, thunderous verses that have shaped two thousand years of Christian prayer: \"**Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.**\" Wait—how can an ordinary student, parent, or worker \"pray without ceasing\"?! St Basil the Great, St John Chrysostom, and the Hesychast Fathers answer with warm clarity: unceasing prayer does not mean locking yourself in a church building 24 hours a day and ignoring your studies or family! It means cultivating a continuous, affectionate awareness of God's presence throughout the day—turning ordinary moments into quiet breath-prayers like the **Jesus Prayer** (\"Lord Jesus Christ, Son of God, have mercy on me\"), thanking God when good things happen, whispering \"Lord, help me\" when stress hits, and offering your daily work to Him in love! Notice how those three commands feed one another: unceasing prayer fuels constant gratitude (\"in all circumstances\"—not thanking God *for* evil, as Chrysostom clarifies, but trusting His presence *inside* every circumstance!), and gratitude keeps joy alive!\n\n**Keeping the Spirit's fire alive with wise discernment.** Next Paul gives a vital balance for spiritual life: \"Do not quench the Spirit. Do not despise prophecies, but *test everything*; hold fast what is good. Abstain from every form of evil.\" St Theophylact of Ochrid explains that we \"quench the Spirit\" like pouring cold water on a glowing hearth whenever we cling to unrepented sin, cold cynicism, or spiritual laziness. At the same time, we are not gullible: we *test everything* against the apostolic Faith and the wisdom of the Church, clinging tightly to what is genuinely good while stepping away from every form of evil.\n\n**Whole-person sanctification—spirit, soul, and body.** Paul seals the letter with a breathtaking prayer: \"Now may the God of peace Himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; He will surely do it.\" St Irenaeus and St John of Damascus love this verse because it affirms that God does not save only a disembodied \"soul\"—Christ heals and sanctifies the *whole human person*, spirit, soul, and physical body together!\n\n**Pray for us, the holy kiss, and reading the letter aloud.** Paul humbly asks once more—\"Brothers, pray for us\"—tells them to greet all the brothers with a holy kiss of peace, and solemnly instructs that this letter be read aloud to *all* the brothers in the liturgical assembly, before signing off with his signature blessing: \"The grace of our Lord Jesus Christ be with you.\"\n\n**Living it.** At the Divine Liturgy, just before the Creed, the priest says, “Let us love one another, that with one mind we may confess...” — the liturgical echo of Paul’s “holy kiss” and his call to peace. And the very word “Eucharist” means “thanksgiving”. Every Sunday we literally obey verse 18 together.\n\n**Everyday example.** It is easy to think prayer only counts if you have thirty quiet minutes in front of your icon corner. On a packed day of lectures, work shifts, or commuting on the Sydney train, you might feel like you failed before you even started. Instead, try Paul’s three-line rhythm: thank God for one concrete thing when you wake up, whisper the Jesus Prayer while walking between classes or waiting for the bus, and refuse to pay back a rude comment with a sharper one. That is how “pray without ceasing” becomes real.",
+        "mk": "**Почит кон духовните пастири.** Павле го завршува посланието со низа кратки, практични поуки за парохискиот живот. Најпрво ја поттикнува заедницата да ги почитува оние што се трудат меѓу нив, што ги водат во Господа и ги поучуваат, и да ги цени со голема љубов поради нивниот труд. Црковните пастири — епископите и свештениците — носат тешка одговорност и понекогаш мораат да кажат тешка вистина. Почитта кон нив и мирот меѓу себе ја чуваат целата парохија.\n\n**Грижа за различни луѓе.** Не му треба на секого во црквата истиот пристап: поучувајте ги непокорните, тешете ги малодушните, поддржувајте ги слабите, бидете долготрпеливи кон сите. Вистинската христијанска љубов е мудра, а не иста по калап за секого. На некого му треба цврсто предупредување, на друг нежно охрабрување, на трет постојана поддршка. И над сè, никому не враќајте зло за зло, туку секогаш стремете се кон доброто.\n\n**Тројното правило на срцето.** Овие три кратки стихови се меѓу најпознатите во целиот Нов Завет: секогаш радувајте се, непрестајно молете се, за сè благодарете, зашто таква е Божјата волја за вас во Христос Исус. Забележи дека христијанинот благодари во секоја околност — не за самото зло или трагедија, туку затоа што и среде тешките денови Бог е со нас, нè држи во Своите раце и може да извлече добро од страдањето.\n\n**Расудување во Духот.** Не гасете го Духот, не презирајте ги пророштвата, испитувајте сè, држете се за доброто и клонете се од секаков вид зло. Светиот Дух е како оган во душата; немарниот грев, цинизмот или тврдоглавоста истураат студена вода врз тој пламен. Истовремено, христијаните не се наивни: сè испитуваме според Евангелието и преданието на Црквата, го задржуваме вистинитото и се оддалечуваме од секоја сенка на злото.\n\n**Светост на целиот човек и поздрав.** Павле се моли самиот Бог на мирот да ги освети целосно — и духот, и душата, и телото да се запазат непорочни за доаѓањето на нашиот Господ Исус Христос. Бог не спасува само некаков одвоен дух, туку го исцелува целиот човек. А ветувањето се потпира на Бога, не на нашата сила: верен е Оној што ве повикува, Кој и ќе го направи тоа. Павле бара молитви за себе, повикува на „свет целив“ на мирот и бара посланието да им се прочита на сите.\n\n**Светите Отци за непрестајната молитва.** Во десеттата и единаесеттата Беседа на Првото послание до Солунјаните, Св. Јован Златоуст ги споредува црковните пастири со лекари кои понекогаш мораат да дадат горчлив лек за исцелување, и предупредува дека нечистиот живот го гаси огнот на Духот како вода истурена врз кандило. За „непрестајно молете се“, православното предание — од пустинските отци до Св. Григориј Палама — укажува на Исусовата молитва: „Господи Исусе Христе, Сине Божји, помилуј ме грешниот.“ Таа кратка молитва можеш да ја кажуваш додека одиш, учиш или патуваш, претворајќи ги обичните часови во заедница со Бога.\n\n**Почитување на пастирите и мудра грижа за секоја душа.** Павле го затвора своето најрано послание со вистинска ризница од практични поуки за парохискиот живот! Најпрво ја моли заедницата со љубов да ги почитува духовните водачи што се трудат меѓу нив, се грижат за нив во Господа и ги поучуваат — и да живеат во мир меѓу себе. Свети Јован Златоуст забележува дека благодарната почит кон свештениците и црковните служители го чува мирот на целата заедница. Потоа погледнете ја Павловата духовна медицина: „Вразумувајте ги неуредните, тешете ги малодушните, поддржувајте ги слабите, бидете долготрпеливи кон сите.“ Златоуст и Свети Григориј Богослов се восхитуваат на ова расудување: мудриот лекар не му дава ист лек на секој болен! Неуредниот бара кроток укор, обесхрабрениот бара топла утеха, слабиот бара потпора — а *сите* без исклучок бараат трпение, никој да не враќа зло за зло, туку секогаш да се стремиме кон доброто еден кон друг и кон сите луѓе!\n\n**Тројниот ритам на православното срце.** Потоа следат три кратки, но величествени заповеди што ја обликуваат православната духовност веќе две илјади години: „**Секогаш радувајте се! Непрестајно молете се! За сè благодарете, зашто таква е волјата Божја во Христа Исуса за вас!**“ Како може обичен ученик, родител или работник да се моли „непрестајно“? Свети Василиј Велики, Свети Јован Златоуст и Светите Отци исихасти одговараат јасно: непрестајната молитва не значи да ги оставиш своите обврски, туку да негуваш жива, тивка свест за Божјата близина во текот на целиот ден — преку кратки зборови од срце, особено преку **Исусовата молитва** („Господи Исусе Христе, Сине Божји, помилуј ме“), преку тивко „Слава Ти, Боже“ во радоста и „Господи, помогни ми“ во тешкотиите! Непрестајната молитва раѓа благодарност во секоја околност, а благодарноста ја чува радоста жива!\n\n**Чување на огнот на Духот со трезвено расудување.** Потоа Павле додава важна рамнотежа: „Духот не гаснете го! Пророштвата не презирајте ги! *Сè испитувајте*, а доброто држете го! Воздуржувајте се од секаков вид зло!“ Свети Теофилакт Охридски објаснува дека го „гаснеме Духот“ како со ладна вода врз оган кога остануваме во непокајан грев, мрзливост или цинизам. Истовремено, не сме наивни: сè проверуваме според апостолската вера на Црквата, држејќи се цврсто за доброто.\n\n**Осветување на целиот човек — дух, душа и тело.** Павле го запечатува посланието со прекрасна молитва: „А самиот Бог на мирот нека ве освети потполно, и целиот ваш дух, душа и тело нека се запазат непорочни за доаѓањето на нашиот Господ Исус Христос. Верен е Оној Кој ве повикува, Он и ќе го исполни тоа.“ Свети Иринеј и Свети Јован Дамаскин го сакаат овој стих зашто потврдува дека Христос го исцелува и осветува *целиот* човек — духот, душата и телото заедно!\n\n**Братска молитва, свет целив и јавно читање во Црквата.** Павле понизно моли: „Браќа, молете се за нас!“, ги повикува да се поздрават со свет целив и свечено заповеда писмото да им се прочита јавно на сите браќа на богослужението, завршувајќи со благодатта Христова.\n\n**Секојдневен патоказ за мирен и радосен живот.** Овие завршни редови се вистински духовен правилник за секој дом и парохија: кога живееме во мир, се молиме непрестајно, благодариме за сè и го чуваме огнот на Светиот Дух, верниот Бог самиот го чува нашето срце непорочно за вечноста. Свети Јован Дамаскин потсетува дека оваа целосна светост на духот, душата и телото не е наша осамена заслуга, туку плод на Божјата верност, која секогаш нè крепи кога Му возвраќаме со благодарност, непрестајна молитва и чиста братска љубов.\n\n**Како да се живее.** На Божествената Литургија, пред Символот на верата, свештеникот вели: „Да се возљубиме еден со друг, за да исповедаме еднодушно...“ — литургиски одглас на Павловиот „свет целив“ и повикот на мир. А самиот збор „Евхаристија“ значи „благодарење“; секоја недела заедно го исполнуваме 18-тиот стих.\n\n**Пример од секојдневието.** Лесно е да помислиш дека молитвата важи само ако имаш половина час тишина пред иконите. Во преполн ден со предавања, смена на работа или возење во воз, може да ти се чини дека веќе си потфрлил. Наместо тоа, пробај го Павловиот ритам во три чекори: заблагодари Му на Бога за една конкретна работа кога ќе се разбудиш, шепни ја Исусовата молитва додека одиш на автобус, и одбиј да вратиш на груб коментар со уште поостар. Така „непрестајно молете се“ станува стварност."
+      },
+      "think": {
+        "en": "Which of Paul’s three commands — “rejoice always”, “pray without ceasing”, or “in everything give thanks” — feels hardest for you right now, and how could you practise it in one concrete way tomorrow?",
+        "mk": "Која од трите Павлови заповеди — „секогаш радувајте се“, „непрестајно молете се“ или „за сè благодарете“ — ти изгледа најтешка во моментов, и како би можел да ја примениш на еден конкретен начин утре?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "St John Chrysostom, Homilies on First Thessalonians (NPNF 1st series, vol. 13; New Advent).",
+      "Blessed Theophylact of Ohrid, Explanation of the First Epistle to the Thessalonians (paraphrased).",
+      "St Gregory Palamas, homilies and treatises on the Jesus Prayer (paraphrased).",
+      "St Nikolai Velimirovich, Homilies and Prologue from Ohrid (paraphrased).",
+      "St Justin Popović, Commentary on the Epistles of St Paul (paraphrased).",
+      "The Sayings of the Desert Fathers (Apophthegmata Patrum).",
+      "The Divine Liturgy of St John Chrysostom; the Orthodox Funeral Service and Memorial (Panikhida) service."
+    ],
+    "mk": [
+      "Св. Јован Златоуст, Беседи на Првото послание до Солунјаните.",
+      "Блажениот Теофилакт Охридски, Толкување на Првото послание до Солунјаните (парафразирано).",
+      "Св. Григориј Палама, беседи и списи за Исусовата молитва (парафразирано).",
+      "Св. Николај Велимировиќ, Охридски пролог и беседи (парафразирано).",
+      "Св. Јустин Поповиќ, Толкување на посланијата на Св. апостол Павле (парафразирано).",
+      "Изреки на пустинските отци (Патерик).",
+      "Божествена Литургија на Св. Јован Златоуст; чинот на Опелото и Парастосот."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}

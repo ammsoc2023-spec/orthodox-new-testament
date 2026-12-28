@@ -1,0 +1,591 @@
+{
+  "book": {
+    "code": "2PE",
+    "order": 22,
+    "name": {
+      "en": "2 Peter",
+      "mk": "2 Петар"
+    },
+    "chapters": 3
+  },
+  "intro": {
+    "en": "**Who wrote it and why.** The Second Epistle of Peter is St Peter's spiritual farewell, written near the end of his life around AD 65–68 while he knows his martyrdom is close (1:14). Whereas 1 Peter strengthens Christians facing persecution from *outside* the Church, 2 Peter warns them against a deadlier threat from *inside*: false teachers who twist the Scriptures, mock the promise of Christ's Second Coming and sell moral laziness under the name of \"freedom\".\n\n**What it is about.** Peter anchors believers in two unshakeable realities. First, God's breathtaking goal for every human being: to become \"partakers of the divine nature\" (*theosis*, 1:4), growing step by step from faith to love. Second, the certainty of what the Apostles witnessed with their own eyes — above all Christ's radiant Transfiguration on Mount Tabor (1:16–18) — and the certainty that Christ will return to renew heaven and earth. Until then, God's seeming \"delay\" is actually His mercy, giving everyone more time to repent (3:9).\n\n**In the Orthodox Church.** 2 Peter 1:4 (\"partakers of the divine nature\") is the cornerstone verse of Orthodox teaching on *theosis*, and 1:10–19 is read at Divine Liturgy on the Great Feast of the Transfiguration (6 / 19 August).",
+    "mk": "**Кој го напишал и зошто.** Второто послание на Петар е духовното збогување на Св. Петар, напишано пред крајот на неговиот живот, околу 65–68 година по Христа, кога знае дека неговото мачеништво е близу (1,14). Додека 1 Петар ги крепи христијаните во гонењата *однадвор*, 2 Петар ги предупредува за поопасна закана *однатре*: лажни учители што го изопачуваат Писмото, го исмеваат ветувањето за Второто Христово доаѓање и ја продаваат распуштеноста под името „слобода“.\n\n**За што зборува.** Петар ги вкоренува верниците во две непоколебливи вистини. Прво, возвишената Божја цел за секој човек: да стане „учесник во Божјата природа“ (*обожение*, 1,4), растејќи скала по скала од вера до љубов. Второ, сигурноста на она што апостолите го виделе со свои очи — особено Христовото Преображение на гората Тавор (1,16–18) — и сигурноста дека Христос повторно ќе дојде за да создаде ново небо и нова земја. Дотогаш, Божјото „одложување“ е всушност Неговата милост, за сите да имаат време за покајание (3,9).\n\n**Во Православната црква.** 2 Петар 1,4 („учесници во Божјата природа“) е темелниот библиски стих на православното учење за *обожението*, а 1,10–19 се чита на Литургија на големиот празник Преображение Господово (6/19 август)."
+  },
+  "sections": [
+    {
+      "id": "2PE-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 11
+      },
+      "reference": {
+        "en": "2 Peter 1:1–11",
+        "mk": "2 Петар 1,1–11"
+      },
+      "heading": {
+        "en": "Greeting; Partakers of the Divine Nature",
+        "mk": "Поздрав. Божјиот позив и избор"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Simon Peter, a servant and apostle of Jesus Christ, to those who have obtained a like precious faith with us in the righteousness of our God and Savior, Jesus Christ:",
+          "mk": "Симон Петар, слуга и апостол на Исус Христос, до оние на кои преку правдата на нашиот Бог и Спасител Исус Христос им се падна еднаква вера како и нам."
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "Grace to you and peace be multiplied in the knowledge of God and of Jesus our Lord,",
+          "mk": "Благодатта и мирот со познавањето на Бог и Христос Исус, нашиот Господ, да ви се умножат."
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "seeing that his divine power has granted to us all things that pertain to life and godliness, through the knowledge of him who called us by his own glory and virtue,",
+          "mk": "Бидејќи Неговата божествена сила ни подари сѐ што е потребно за животот и побожноста, а преку познанието на Оној Кој нѐ повика со Својата слава и совршенство,"
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "by which he has granted to us his precious and exceedingly great promises; that through these you may become partakers of the divine nature, having escaped from the corruption that is in the world by lust.",
+          "mk": "преку кои ни се дарувани многу големи и драгоцени ветувања, та преку нив да станете учесници во Божјата природа ако се оддалечите од гнилежот на овој свет;"
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "Yes, and for this very cause adding on your part all diligence, in your faith supply moral excellence; and in moral excellence, knowledge;",
+          "mk": "затоа, грижејќи се за ова сестрано, принесете кон верата своја добродетел, а кон добродетелта знаење,"
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "and in knowledge, self-control; and in self-control, perseverance; and in perseverance, godliness;",
+          "mk": "кон знаењето воздржување, кон воздржувањето трпение, кон трпението побожност,"
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "and in godliness, brotherly affection; and in brotherly affection, love.",
+          "mk": "кон побожноста братољубивост, кон братољубивоста љубов."
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "For if these things are yours and abound, they make you to not be idle or unfruitful in the knowledge of our Lord Jesus Christ.",
+          "mk": "Зашто, ако овие доблести ги има во вас и се умножуваат, тие нема да ве остават празни, ниту бесплодни во познанието на нашиот Господ Исус Христос."
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "For he who lacks these things is blind, seeing only what is near, having forgotten the cleansing from his old sins.",
+          "mk": "А кој ги нема овие доблести, тој е слеп, кусоглед и заборава дека се очистил од поранешните гревови."
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "Therefore, brothers, be more diligent to make your calling and election sure. For if you do these things, you will never stumble.",
+          "mk": "Браќа, затоа уште повеќе настојувајте да го зајакнете вашиот позив и избор, зашто, ако го вршите тоа, никогаш нема да погрешите,"
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "en": "For thus you will be richly supplied with the entrance into the eternal Kingdom of our Lord and Savior, Jesus Christ.",
+          "mk": "бидејќи по таков начин ќе ви се овозможи слободен влез во вечното царство на нашиот Господ и Спасител Исус Христос."
+        }
+      ],
+      "commentary": {
+        "en": "**Our God and Saviour Jesus Christ.** Notice how boldly St Peter begins: he calls Jesus Christ **\"our God and Saviour\"** in a single breath — a clear confession of Christ's full divinity. And notice the democracy of the Church: ordinary believers in Asia Minor have obtained \"like precious faith\" with the Chief of the Apostles himself! There are no second-class Christians in the Body of Christ.\n\n**Partakers of the divine nature (*theosis*).** Here is one of the most breathtaking verses in the entire Bible: God's divine power has given us everything needed for life and godliness, \"that through these you may be **partakers of the divine nature**, having escaped the corruption that is in the world through lust.\" For Orthodox Christians, this is the heart of the Gospel: *theosis* (deification). What does it mean? It does *not* mean we stop being human or merge into God's unknowable essence — God remains Creator and we remain creatures forever. As St Gregory Palamas explains, we share truly in God's uncreated grace and energies, just as an iron bar placed in a fire becomes glowing hot and fiery while still remaining iron! St Athanasius summed up the whole Incarnation in a famous line: God became man so that man might become god by grace.\n\n**The ladder of virtues.** Grace is God's gift, yet it never makes us lazy. Peter calls for \"all diligence\" — real effort cooperating with God (*synergy*) — and builds a seven-step ladder starting from **faith**: add **virtue** (moral courage), then **knowledge** (spiritual discernment), **self-control**, **perseverance**, **godliness**, **brotherly kindness**, and at the summit, **love** (*agape*). Notice how each rung supports the next: you cannot skip self-control and expect to reach selfless love! Blessed Theophylact remarks that faith without these virtues is like a foundation with no house built on it.\n\n**Clear sight and a rich welcome.** If these virtues are growing in you, you stay fruitful and clear-eyed. Whoever neglects them becomes \"shortsighted, even to blindness\", forgetting that Christ washed away their old sins in Baptism. Therefore \"make your call and election sure\" — cooperate faithfully with God's grace so that when your life ends, \"an entrance will be supplied to you abundantly into the everlasting kingdom.\"\n\n**Everything we need for life and godliness—already given in Christ.** St Peter opens his second letter with a thunderous declaration of Christ’s full divinity: \"by the righteousness of **our God and Savior Jesus Christ**.\" And what has His divine power already poured into our hands? \"All things that pertain to life and godliness, through the knowledge of Him who called us by glory and virtue.\" St John Chrysostom and Blessed Theophylact of Ochrid love how this sweeps away every excuse of spiritual helplessness! God has not handed us impossible commandments and left us stranded without fuel; through Baptism, Chrismation, Scripture, and the Eucharist, Christ has already supplied every ounce of grace we need to grow into His likeness.\n\n**Partakers of the divine nature—the biblical anchor of Theosis.** Here stands one of the most treasured verses in all of Orthodox theology: God has given us exceedingly great and precious promises, \"**that through these you may be partakers of the divine nature**, having escaped the corruption that is in the world through lust.\" St Athanasius, St Basil the Great, St Maximus the Confessor, and St Gregory Palamas all shine their brightest light right here! What does *theosis* (deification) mean—and what does it *not* mean? We never merge into God’s unknowable *essence* or cease to be distinct human persons; rather, by grace we truly share in God’s uncreated *energies*—His life, love, holiness, and light—just as an iron poker left in a blazing fire glows with the fire’s own heat and radiance while remaining iron!\n\n**The golden ladder of Christian virtues.** Notice that grace never makes us passive! \"Giving all diligence, add to your faith **virtue**, to virtue **knowledge**, to knowledge **self-control**, to self-control **perseverance**, to perseverance **godliness**, to godliness **brotherly kindness**, and to brotherly kindness **love**.\" St Bede and Oecumenius call this Peter’s golden chain of spiritual growth: faith is the root, love is the crown, and every link in between strengthens the next! When these qualities abound in us, we are neither barren nor unfruitful, whereas someone who neglects them becomes \"shortsighted, even to blindness,\" forgetting that they were cleansed from their old sins in Baptism.\n\n**Making our call and election sure.** Therefore, Peter urges us to be even more diligent to \"make your call and election sure\"—not out of anxious doubt, as if God were waiting to trip us up, but with joyful faithfulness! \"For so an entrance will be supplied to you abundantly into the everlasting kingdom of our Lord and Savior Jesus Christ\"—not scraping across the finish line by the skin of our teeth, but walking through the gates of heaven with a rich, overflowing welcome!\n\n**Living it.** Too many people think Christianity is just trying to scrape past a pass mark so you don't go to hell. Peter lifts your eyes far higher: you were created to glow with the life of God Himself! Look at the seven rungs in verses 5–7 right now — faith, virtue, knowledge, self-control, perseverance, godliness, brotherly kindness, love. Pick the single rung that feels weakest in your life this week, and ask Christ in your morning prayers to strengthen it as you take one concrete step to practise it.",
+        "mk": "**Нашиот Бог и Спасител Исус Христос.** Забележи колку смело почнува Св. Петар: во еден здив Го нарекува Исуса Христа **„нашиот Бог и Спасител“** — јасно исповедање на Христовото целосно божество. И забележи ја еднаквоста во Црквата: обичните верници примиле „еднаква вера“ со првоврховниот апостол! Во Телото Христово нема христијани од втор ред.\n\n**Учесници во Божјата природа (*обожение*).** Овде стои еден од највозвишените стихови во целото Свето Писмо: Божјата сила ни подарила сѐ што е потребно за живот и побожност, за „да станете **учесници во Божјата природа**, ако се оддалечите од гнилежот на овој свет.“ За православните христијани, ова е срцето на Евангелието: *обожението* (*теозис*). Што значи тоа? Не значи дека престануваме да бидеме луѓе или дека се спојуваме со недостижната Божја суштина — Бог засекогаш останува Создател, а ние созданија. Како што објаснува Св. Григориј Палама, ние вистински учествуваме во Божјата несоздадена благодат и енергии, исто како што железо ставено во оган станува целосно огнено и сјајно, а сепак останува железо! Св. Атанасиј Велики ја сумирал целата тајна на Овоплотувањето: Бог стана човек, за човекот да стане бог по благодат.\n\n**Скалата на добродетелите.** Благодатта е Божји дар, но никогаш не нѐ прави мрзливи. Петар бара „сестрана грижа“ — вистински труд што соработува со Бога (*синергија*) — и гради скала од седум скалила почнувајќи од **верата**: додајте **добродетел** (морална храброст), потоа **знаење** (духовно расудување), **воздржување**, **трпение**, **побожност**, **братољубивост**, и на врвот **љубов**. Забележи како секое скалило го држи следното: не можеш да го прескокнеш воздржувањето и да очекуваш да стигнеш до несебична љубов! Блажени Теофилакт вели дека верата без овие добродетели е како темел врз кој не е изградена куќа.\n\n**Јасен вид и слободен влез.** Ако овие добродетели растат во тебе, остануваш плодоносен. Кој ги запоставува, станува „слеп, кусоглед“ и заборава дека се очистил од старите гревови во Крштението. Затоа „настојувајте да го зајакнете вашиот позив и избор“, за на крајот да ви се овозможи „слободен влез во вечното царство“.\n\n**Сè што е потребно за живот и побожност веќе ни е подарено во Христа.** Свети Петар го отвора своето второ послание со јасно исповедање на Христовото божество: „преку правдата на **нашиот Бог и Спасител Исус Христос**“. А Неговата божествена сила веќе ни подарила „сè што е потребно за живот и побожност, преку познанието на Оној Кој нè повика со Својата слава и добродетел“. Свети Јован Златоуст и Блажени Теофилакт Охридски нагласуваат колку е утешна оваа вистина: Бог не ни дал тешки заповеди без сила, туку преку Крштевањето, Миропомазанието, Евангелието и Причеста веќе ни ја дава сета потребна благодат.\n\n**Учесници во божествената природа — темелот на обожувањето (теозис).** Овде стои еден од најдрагоцените стихови во православното богословие: Бог ни подари преголеми и скапоцени ветувања **„за преку нив да станете учесници во божествената природа“**, откако избегавме од распадливоста на светските похоти. Свети Атанасиј, Свети Василиј Велики и Свети Максим Исповедник јасно ја објаснуваат оваа тајна: ние никогаш не стануваме Бог по *суштина* ниту ја губиме својата човечка личност, туку по благодат вистински учествуваме во Божјата несоздадена *светлина, живот и љубов* — како железо ставено во оган, кое останува железо, а сепак сјае и грее со огнот!\n\n**Златната скала на христијанските добродетели.** Благодатта никогаш не нè прави мрзливи! Затоа со сета ревност да додадеме „на верата **добродетел**, на добродетелта **знаење**, на знаењето **воздржание**, на воздржанието **трпение**, на трпението **побожност**, на побожноста **братољубие**, а на братољубието **љубов**“. Свети Беда и Икумениј го нарекуваат ова златен венец на духовниот раст: верата е коренот, љубовта е круната, а секој чекор го крепи следниот. Оној што ги занемарува овие добродетели станува духовно кратковиден и заборава дека бил очистен од старите гревови во Крштевањето.\n\n**Утврдување на нашето звање и широк влез во Царството.** Петар нè поттикнува уште поусрдно да го утврдуваме своето звање — не од паничен страв, туку од радосна верност! „Зашто така широко ќе ви се отвори влезот во вечното Царство на нашиот Господ и Спасител Исус Христос.“\n\n**Жива соработка меѓу Божјата благодат и човечкото срце.** Свети Григориј Богослов потсетува дека обожувањето се случува чекор по чекор во секојдневниот живот: секојпат кога на верата ѝ додаваме воздржание, трпение, братољубие и чиста љубов, Божјата светлина сè појасно заблескува во нас и нè води кон радоста на вечното Царство.\n\n**Плодоносна вера без заборавање.** Свети Јован Дамаскин додава дека кога секој ден се сеќаваме на очистувањето од Крштевањето и трпеливо ги градиме добродетелите, никогаш нема да останеме бесплодни туку со радост ќе влеземе во вечното Царство.\n\n**Во секојдневието.** Премногу луѓе мислат дека христијанството е само обид некако да „поминеш“ за да не одиш во пекол. Петар ти го подига погледот многу повисоко: создаден си да светиш со животот на Самиот Бог! Погледни ги седумте скалила во стиховите 5–7 — вера, добродетел, знаење, воздржување, трпение, побожност, братољубивост, љубов. Избери го она скалило што ти е најслабо оваа недела и помоли Му се на Христа секое утро да го зацврсти додека правиш еден конкретен чекор да го вежбаш."
+      },
+      "think": {
+        "en": "Which rung of Peter's ladder in 1:5–7 feels weakest in your life right now, and what is one concrete step you can take this week to build it?",
+        "mk": "Кое скалило од Петровата скала во 1,5–7 ти е најслабо во моментов, и кој е еден конкретен чекор што можеш да го направиш оваа недела за да го зајакнеш?"
+      }
+    },
+    {
+      "id": "2PE-1-12",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 12
+      },
+      "end": {
+        "c": 1,
+        "v": 21
+      },
+      "reference": {
+        "en": "2 Peter 1:12–21",
+        "mk": "2 Петар 1,12–21"
+      },
+      "heading": {
+        "en": "Eyewitnesses of His Majesty",
+        "mk": "Верност кон апостолското и пророчко слово"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 12,
+          "en": "Therefore I will not be negligent to remind you of these things, though you know them and are established in the present truth.",
+          "mk": "Поради тоа секогаш ќе се трудам да ви ги напоменувам овие работи, иако ги знаете, и утврдени сте во сегашната вистина."
+        },
+        {
+          "c": 1,
+          "v": 13,
+          "en": "I think it right, as long as I am in this tent, to stir you up by reminding you,",
+          "mk": "А и право е, додека сум во ова тело, да ве потсетувам,"
+        },
+        {
+          "c": 1,
+          "v": 14,
+          "en": "knowing that the putting off of my tent comes swiftly, even as our Lord Jesus Christ made clear to me.",
+          "mk": "бидејќи знам дека наскоро ќе го оставам моето тело, како што Господ наш, Исус Христос, ми откри."
+        },
+        {
+          "c": 1,
+          "v": 15,
+          "en": "Yes, I will make every effort that you may always be able to remember these things even after my departure.",
+          "mk": "А ќе се погрижам на ова да се потсетувате секогаш и по мојата смрт."
+        },
+        {
+          "c": 1,
+          "v": 16,
+          "en": "For we didn’t follow cunningly devised fables when we made known to you the power and coming of our Lord Jesus Christ, but we were eyewitnesses of his majesty.",
+          "mk": "Зашто ние ви ја покажавме силата и доаѓањето на нашиот Господ Исус Христос не преку измислени приказни, туку самите бевме очевидци на Неговото величие."
+        },
+        {
+          "c": 1,
+          "v": 17,
+          "en": "For he received from God the Father honor and glory when the voice came to him from the Majestic Glory, “This is my beloved Son, in whom I am well pleased.”",
+          "mk": "Зашто Тој прими чест и слава од Бог Отецот, кога од Велелепната Слава Му дојде ваков глас: „Овој е Мојот возљубен Син, со Кого се исполнува Мојата добра волја.“"
+        },
+        {
+          "c": 1,
+          "v": 18,
+          "en": "We heard this voice come out of heaven when we were with him on the holy mountain.",
+          "mk": "И тој глас, што дојде од небото, ние го чувме, кога бевме со Него на светата гора."
+        },
+        {
+          "c": 1,
+          "v": 19,
+          "en": "We have the more sure word of prophecy; and you do well that you heed it as to a lamp shining in a dark place, until the day dawns and the morning star arises in your hearts,",
+          "mk": "А освен тоа, ние имаме нешто уште поверно, а тоа е пророчкото слово; и добро правите што нему му обрнувате внимание, како на светило што свети на темно место, додека денот осамне и Деницата засвети во вашите срца."
+        },
+        {
+          "c": 1,
+          "v": 20,
+          "en": "knowing this first, that no prophecy of Scripture is of private interpretation.",
+          "mk": "Знајте го прво тоа дека ниедно пророштво од Писмото не е сопствено кажување на пророкот."
+        },
+        {
+          "c": 1,
+          "v": 21,
+          "en": "For no prophecy ever came by the will of man, but holy men of God spoke, being moved by the Holy Spirit.",
+          "mk": "Зашто никогаш според човечката волја не е изречено пророштво, туку светите Божји луѓе зборувале поттикнати од Светиот Дух."
+        }
+      ],
+      "commentary": {
+        "en": "**A dying apostle's urgent reminder.** Peter knows his time on earth is almost up: \"shortly I must put off my tent, just as our Lord Jesus Christ showed me\" — referring to Jesus' prophecy in John 21:18–19 about how Peter would be martyred. Notice the peaceful image: our body is a \"tent\" we pitch for a short journey, not our final permanent home. Because he is about to depart, Peter writes this letter so the Church will always have a lasting reminder after his death.\n\n**Eyewitnesses on Mount Tabor.** Critics and false teachers were already claiming the Gospel was made-up mythology. Peter answers flatly: \"We did not follow cunningly devised fables... but were **eyewitnesses of His majesty**.\" He takes us straight back to the Transfiguration on \"the holy mountain\" (Mount Tabor, Matthew 17:1–8), when Peter, James and John saw Christ's face shine like the sun and heard the Father's voice from heaven: \"This is My beloved Son, in whom I am well pleased.\" For Orthodox Christians, the Transfiguration is not just a cool miracle; as St Gregory Palamas teaches, the Apostles literally beheld the uncreated divine Light of God's Kingdom — the very light of *theosis* that awaits the saints!\n\n**A lamp shining in a dark place.** Because the Apostles saw Christ's glory with their own eyes, the Old Testament prophecies are doubly confirmed. Peter calls Scripture \"a light that shines in a dark place, until the day dawns and the morning star rises in your hearts.\" This world can feel dark and confusing, yet God's word lights the path right in front of our feet until Christ Himself — the true Morning Star — illuminates our hearts completely.\n\n**No private interpretation.** Here is a golden rule of Orthodox Bible reading: **\"no prophecy of Scripture is of any private interpretation, for prophecy never came by the will of man, but holy men of God spoke as they were moved by the Holy Spirit.\"** Because the Holy Spirit inspired the Scriptures inside the life of God's people, Scripture must be read *in that same Holy Spirit* — inside the living Tradition of the Orthodox Church, alongside the Apostles, the Councils and the Fathers. St Bede warns that when an individual cuts themselves off from the Church and invents their own private reading of the Bible, they twist the very book meant to save them.\n\n**A loving father’s parting reminder before his martyrdom.** Listen to the poignant tenderness in Peter’s voice: he knows \"that shortly I must put off my tent, just as our Lord Jesus Christ showed me\"—referring to the prophecy Jesus spoke to him by the Sea of Galilee in John 21 about his coming crucifixion in Rome! Rather than fearing death, Peter calls his body a temporary \"tent\" he is about to fold up before going home, and his deepest desire is to keep reminding the Church of the truth so that *after his departure* (*exodos*) they will always remember it! St John Chrysostom notes why we should never grow annoyed when the Church repeats the same core truths Sunday after Sunday: forgetfulness is human nature, and loving repetition keeps our faith alive!\n\n**Eyewitnesses of His Majesty on the Holy Mountain.** Why can we trust the Gospel with our whole lives? \"For we did not follow **cunningly devised fables** when we made known to you the power and coming of our Lord Jesus Christ, but were **eyewitnesses of His majesty**.\" Peter takes us straight back to the summit of Mount Tabor—the Feast of the **Transfiguration**! He remembers seeing Jesus’s face shine like the sun and hearing the Father’s own voice rolling out of the bright cloud: *\"This is My beloved Son, in whom I am well pleased.\"* St Cyril of Alexandria and Blessed Theophylact of Ochrid rejoice in this rock-solid historical anchor: Christianity is not a collection of clever myths invented by poets; it rests on eyewitness apostles who saw Christ’s uncreated light with their own eyes and sealed their testimony with their blood!\n\n**The prophetic Word—a lamp shining in a dark place.** Alongside his own eyewitness testimony on Mount Tabor, Peter lifts up Holy Scripture as \"the prophetic word confirmed, which you do well to heed as a **light that shines in a dark place**, until the day dawns and the morning star rises in your hearts.\" St Maximus the Confessor and St Symeon the New Theologian love that poetic phrase: *until the morning star rises in your hearts*! Scripture guides our steps through the darkness of this present world until Christ Himself—the radiant Morning Star—illuminates our hearts from within and returns in full glory.\n\n**No private interpretation—Scripture born of the Holy Spirit inside the Church.** Finally, Peter gives a foundational rule for reading the Bible: \"no prophecy of Scripture is of any **private interpretation**, for prophecy never came by the will of man, but **holy men of God spoke as they were moved by the Holy Spirit**.\" The Greek word *pheromenoi* (\"moved\") is the image of a sailing ship carried smoothly forward by the wind! St Basil the Great and St Bede point out why this matters so much: because the Holy Spirit inspired Scripture *within the Church*, we never twist isolated verses to invent private, solo religions; we read Scripture humbly inside the living mind of the Orthodox Church guided by the very same Spirit.\n\n**Living it.** Today everyone online has a \"hot take\" on the Bible — TikTok clips twisting single verses out of context to push whatever ideology is trending. Peter gives you solid ground: the Gospel isn't a clever fable, and the Bible isn't a DIY puzzle for lone individuals to bend however they like. Read Scripture every day as a lamp in a dark place, and read it *with the Church* — using the Orthodox Study Bible, the daily liturgical readings and the wisdom of the Fathers.",
+        "mk": "**Итно потсетување од апостол пред мачеништво.** Петар знае дека времето на земјата му истекува: „наскоро ќе го напуштам овој мој шатор, како што ми објави и нашиот Господ Исус Христос“ — мислејќи на Христовото пророштво во Јован 21,18–19 за неговото мачеништво. Забележи ја мирната слика: нашето тело е „шатор“ за кратко патување, а не наш конечен дом. Затоа што наскоро заминува, Петар го остава ова послание како трајно потсетување за Црквата.\n\n**Очевидци на гората Тавор.** Противниците и лажните учители веќе тврделе дека Евангелието е измислена бајка. Петар одговара решително: „не следевме итро измислени бајки... туку сами бевме **очевидци на Неговото величие**.“ Тој нѐ враќа право на Преображението на „светата гора“ (Тавор, Матеј 17,1–8), кога Петар, Јаков и Јован виделе како Христовото лице заблескало како сонце и го чуле гласот на Отецот од небото: „Овој е Мојот возљубен Син, во Кого е Мојата благоволја.“ За православните христијани, Преображението не е само едно чудо; како што учи Св. Григориј Палама, апостолите буквално ја виделе несоздадената божествена Светлина на Божјото Царство — истата светлина на обожението што ги очекува светителите!\n\n**Светило што свети на темно место.** Бидејќи апостолите ја виделе Христовата слава со свои очи, старозаветните пророштва се уште посилно потврдени. Петар го нарекува Писмото „светило што свети на темно место, додека да осамне денот и да засвети Деницата во вашите срца.“ Овој свет може да изгледа темен и збунувачки, но Божјото слово ја осветлува патеката пред нашите нозе додека Самиот Христос — вистинската Ѕвезда Деница — целосно не ги озари нашите срца.\n\n**Без самоволно толкување.** Овде стои златното правило на православното читање на Библијата: **„ниедно пророштво од Писмото не смее да се толкува самоволно; зашто никогаш пророштвото не дошло по човечка волја, туку светите Божји луѓе зборувале водени од Светиот Дух.“** Бидејќи Светиот Дух го вдахнал Писмото во животот на Црквата, Писмото мора да се чита *во истиот Свети Дух* — во живото Предание на Православната црква, заедно со апостолите, Соборите и Светите Отци. Св. Беда предупредува дека кога поединецот ќе се отцепи од Црквата и ќе измислува свое приватно толкување, ја изопачува самата книга дадена за негово спасение.\n\n**Татковско потсетување пред мачеништвото.** Слушни ја длабоката нежност во гласот на Свети Петар: тој знае дека наскоро ќе го остави своето земно тело — „својот шатор“ — како што му објави Господ Исус Христос на Галилејското Море! Без никаков страв од смртта, единствената грижа на Петар е постојано да ги потсетува верниците на вистината, за и по неговото заминување секогаш да ја паметат. Свети Јован Златоуст забележува дека никогаш не треба да ни здодее кога Црквата ги повторува истите спасителни вистини: човечкото срце лесно заборава, а љубовното потсетување ја чува верата жива.\n\n**Очевидци на Неговото величие на Светата Гора.** Зошто можеме целосно да му веруваме на Евангелието? „Зашто ние не ви ја објавивме силата и доаѓањето на нашиот Господ Исус Христос следејќи **итро измислени бајки**, туку како **очевидци на Неговото величие**.“ Петар нè враќа на врвот на Тавор — на празникот **Преображение**! Со свои очи ја видел Христовата божествена светлина и со свои уши го чул гласот на Отецот од светлиот облак: *„Овој е Мојот возљубен Син, во Кого е Мојата благонаклоност.“* Свети Кирил Александриски и Блажени Теофилакт Охридски ја истакнуваат оваа цврста основа: христијанството не е збирка митови, туку сведоштво на очевидци што својата вера ја запечатиле со крв.\n\n**Пророчкото Слово како светилник во темно место.** Покрај своето сведоштво од Тавор, Петар го воздигнува Светото Писмо како „светилник што свети во темно место, додека да осамне денот и Деницата да изгрее во вашите срца“. Свети Максим Исповедник и Свети Симеон Нови Богослов ја сакаат оваа слика: Писмото ги осветлува нашите чекори низ мракот на овој свет сè додека Самиот Христос — небесната Деница — не заблеска во полнота во нашите срца.\n\n**Ниедно пророштво не е за приватно толкување — Писмото е вдахновено од Светиот Дух.** На крајот Петар го дава златното правило за читање на Библијата: ниедно пророштво на Писмото не е предмет на **своеволно, приватно толкување**, зашто „светите Божји луѓе говореа движени од Светиот Дух“ — како брод носен од ветрот!\n\n**Читање на Писмото во срцето на Црквата.** Свети Василиј Велики и Свети Беда нè потсетуваат зошто е ова толку важно: бидејќи истиот Свет Дух Кој го вдахновил Писмото живее во Православната Црква, Светото Писмо го читаме со смирение во согласност со Светите Отци и Црквата, никогаш извртувајќи стихови според сопствената суета.\n\n**Светлината на Тавор во нашето срце.** Свети Симеон Нови Богослов потсетува дека истата несоздадена светлина што Петар ја видел на Тавор денес нè просветлува преку Светото Писмо, молитвата и Светите Тајни на Црквата сè додека Деницата Христос не заблеска целосно во нашите души.\n\n**Во секојдневието.** Денес на интернет секој има свое „мислење“ за Библијата — кратки видеа што вадат по еден стих од контекст за да оправдаат сѐ што е во мода. Петар ти дава цврста почва: Евангелието не е бајка, а Библијата не е сложувалка што секој си ја врти како сака. Читај го Светото Писмо секој ден како светило на темно место, и читај го *заедно со Црквата* — преку дневните црковни читања и мудроста на Светите Отци."
+      },
+      "think": {
+        "en": "Why does reading the Bible inside the living Tradition of the Orthodox Church protect us better than relying only on our own private interpretation?",
+        "mk": "Зошто читањето на Светото Писмо во живото Предание на Православната црква нѐ чува посигурно отколку да се потпираме само на сопственото приватно толкување?"
+      }
+    },
+    {
+      "id": "2PE-2-1",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 1
+      },
+      "end": {
+        "c": 2,
+        "v": 10
+      },
+      "reference": {
+        "en": "2 Peter 2:1–10",
+        "mk": "2 Петар 2,1–10"
+      },
+      "heading": {
+        "en": "False Teachers and God's Judgement",
+        "mk": "Лажни учители и Божјиот суд"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "en": "But false prophets also arose among the people, as false teachers will also be among you, who will secretly bring in destructive heresies, denying even the Master who bought them, bringing on themselves swift destruction.",
+          "mk": "А во народот имаше и лажни пророци, како што и меѓу вас ќе има лажни учители, кои ќе внесат погубни ереси и, откако се одречат од Господ, Кој ги откупил, ќе навлечат врз себеси брза погибел."
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "en": "Many will follow their immoral ways, and as a result, the way of the truth will be maligned.",
+          "mk": "И мнозина ќе појдат по нивните нечистотии, и поради нив патот на вистината ќе биде похулен."
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "en": "In covetousness they will exploit you with deceptive words: whose sentence now from of old doesn’t linger, and their destruction will not slumber.",
+          "mk": "И, побудувајќи ве од користољубивост, ќе ве привлекуваат со ласкави зборови; но нивното осудување е одамна готово, и нивната погибел не дреме."
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "en": "For if God didn’t spare angels when they sinned, but cast them down to Tartarus, and committed them to pits of darkness to be reserved for judgment;",
+          "mk": "Зашто Бог, кога не ги поштеди ангелите што згрешија, туку ги фрли во пеколот со вериги на мракот, ги предаде да бидат држани до судот;"
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "en": "and didn’t spare the ancient world, but preserved Noah with seven others, a preacher of righteousness, when he brought a flood on the world of the ungodly,",
+          "mk": "и кога не го поштеди првиот свет, туку, кога нанесе потоп врз безбожниот свет, го запази само осумчленото семејство на Ное, проповедникот на правдата;"
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "en": "and turning the cities of Sodom and Gomorrah into ashes, condemned them to destruction, having made them an example to those who would live in an ungodly way,",
+          "mk": "и градовите Содом и Гомора ги осуди на разурнување и ги претвори во пепел, оставајќи ги како пример на идните безбожници,"
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "en": "and delivered righteous Lot, who was very distressed by the lustful life of the wicked",
+          "mk": "а го избави праведниот Лот, кого го осрамотија беззакониците со нечистиот живот."
+        },
+        {
+          "c": 2,
+          "v": 8,
+          "en": "(for that righteous man dwelling among them was tormented in his righteous soul from day to day with seeing and hearing lawless deeds),",
+          "mk": "Зашто, кога живееше праведникот меѓу нив, гледајќи ги и слушајќи ги беззаконските дела, тој секојдневно ја измачуваше својата праведна душа;"
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "en": "then the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment,",
+          "mk": "значи Господ знае како да ги избавува побожните од искушенија, а неправедните да ги држи во маки за судниот ден;"
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "en": "but chiefly those who walk after the flesh in the lust of defilement and despise authority. Daring, self-willed, they are not afraid to speak evil of dignitaries,",
+          "mk": "а најмногу оние што се управуваат според телото во неговите гнасни похоти, кои ја презираат власта, дрски се, горди и не се плашат да хулат на власта,"
+        }
+      ],
+      "commentary": {
+        "en": "**Wolves sneaking into the flock.** Just as Old Testament Israel suffered from false prophets who told people whatever they wanted to hear, Peter warns that \"there will be false teachers among you, who will secretly bring in destructive heresies, even denying the Lord who bought them.\" Notice the word *secretly* — heresy rarely walks through the front door wearing a neon sign! It slips in disguised as \"enlightened\", \"modern\" or \"loving\" Christianity, while quietly hollowing out Christ's divinity, His Cross or His moral commands. And look at what drives false teachers: \"covetousness\" — greed for money, status and followers. Worst of all, their shameless behaviour causes outsiders to mock Christianity (\"the way of truth will be blasphemed\").\n\n**Three ancient warnings — and two rescues.** Some false teachers claimed God doesn't really care about sin or judge anyone. Peter points to three sobering moments in biblical history:\n1. Even the **angels who sinned** were not spared, but cast down into darkness (\"Tartarus\" in Greek) awaiting final judgement.\n2. In **Noah's day**, God judged a violent, corrupt world with the Flood — yet He carefully rescued Noah (\"a preacher of righteousness\") and his family of eight.\n3. God turned **Sodom and Gomorrah** to ashes — yet He pulled out righteous Lot, whose soul was grieved daily by the lawlessness around him.\n\n**God knows how to rescue the faithful.** Here is the encouraging takeaway from those heavy stories: \"the Lord knows how to deliver the godly out of temptations and to reserve the unjust under punishment for the day of judgement.\" Notice the balance! God is not asleep when evil seems to win, and He never sweeps faithful believers away with the wicked. Blessed Theophylact notes that Lot's grief over the sin around him — rather than laughing along with it — kept his heart alive before God. Peter then zeroes in on the two hallmarks of the false teachers: chasing \"the lust of uncleanness\" and \"despising authority\" — arrogant, self-willed people who mock even spiritual and heavenly realities.\n\n**False teachers secretly slipping in—denying the Master who bought them.** Just as false prophets troubled ancient Israel, Peter warns soberly that \"there will be false teachers among you, who will secretly bring in destructive heresies, even denying the Lord who bought them.\" Notice *how* heresy usually enters: not marching through the front door with a warning sign, but *secretly*—blending flattering, easy-to-hear ideas with just enough Christian vocabulary to fool the unwary! St John Chrysostom and Blessed Theophylact of Ochrid point out the bitter tragedy of denying \"the Lord who bought them\": Christ paid for every soul with His own precious Blood, yet human freedom can tragically reject its own Rescuer and walk right back into ruin.\n\n**Why their greed and immorality cause the way of truth to be blasphemed.** Peter exposes the telltale fruits of false teachers: they follow \"destructive ways\" (sensuality and moral compromise), exploit believers \"with deceptive words\" out of **covetousness** (turning religion into a money-making scam!), and because of their scandals, \"the way of truth will be blasphemed\" by outsiders! St Basil the Great observes that nothing damages the witness of the Church more than religious leaders who preach easy indulgence while quietly chasing wealth and pleasure.\n\n**Three historic proofs that God knows how to judge evil AND rescue the faithful.** Lest anyone think God is asleep or powerless while corruption spreads, Peter recalls three towering moments from Genesis: first, the **rebellious angels** who sinned were not spared; second, the **ancient world** was swept away by the Flood, yet God faithfully preserved **Noah**, \"a preacher of righteousness,\" along with seven others; third, **Sodom and Gomorrah** were turned to ashes, yet God delivered **righteous Lot**, whose soul was tormented day after day by the lawless deeds around him! Notice the double lesson Peter draws—both solemn warning and huge comfort: \"**then the Lord knows how to deliver the godly out of temptations** and to reserve the unjust under punishment for the day of judgment.\"\n\n**Comfort for believers feeling outnumbered in a corrupt world.** Oecumenius and St Bede love Peter’s encouragement through Noah and Lot: even when you feel like a tiny minority surrounded by a culture that laughs at purity and righteousness, God sees every quiet tear, knows your exact address, and knows how to keep you safe in His grace while judging evil in His own righteous time.\n\n**Staying anchored in the faith once delivered.** St John of Damascus reminds us that remembering God’s past faithfulness to Noah and Lot steadies our hearts today: even when destructive heresies and moral compromises swirl loudly around us, the Lord knows how to guard every humble believer who clings to His Church.\n\n**Living it.** False teaching today doesn't only happen from strange pulpits; it floods YouTube, podcasts and social media — influencers wearing crosses while preaching greed, self-worship or \"God doesn't care how you live as long as you feel good.\" Use Peter's three-point diagnostic test on any spiritual teacher you listen to: (1) Do they confess Christ faithfully as the Church teaches? (2) Are they humble under Church authority, or arrogant and self-appointed? (3) Does their teaching lead people toward purity and repentance, or toward greed and self-indulgence? Stay rooted in your parish, where you know the priest's life and accountability.",
+        "mk": "**Волци што се вовлекуваат во стадото.** Како што во Стариот Завет имало лажни пророци кои им го зборувале на луѓето она што сакале да го чујат, така Петар предупредува дека „и меѓу вас ќе има лажни учители, кои тајно ќе внесат погубни ереси и ќе се одречат од Господарот Кој ги откупи.“ Забележи го зборот *тајно* — ереста ретко влегува на главна врата со знак на челото! Таа се вовлекува преправена како „напредно“, „современо“ или „послободно“ христијанство, додека тивко го празни Христовото божество, Крстот или Неговите заповеди. А што ги движи лажните учители? Користољубието — алчноста по пари, слава и следбеници. Најлошо од сѐ, поради нивното бесрамно однесување луѓето однадвор ја хулат вистинската вера.\n\n**Три древни предупредувања — и две спасувања.** Некои лажни учители тврделе дека на Бога не Му е грижа за гревот и дека нема суд. Петар посочува три сериозни примери од библиската историја:\n1. Ни **ангелите што згрешија** не беа поштедени, туку беа фрлени во темнина до денот на судот.\n2. Во **времето на Ное**, Бог го осуди расипаниот свет со потоп — но го спаси праведниот Ное, „проповедник на правдата“, заедно со неговото семејство.\n3. Бог ги претвори **Содом и Гомор** во пепел — но го избави праведниот Лот, чија душа секој ден се мачеше гледајќи го беззаконието околу себе.\n\n**Господ знае како да ги избави побожните.** Еве ја утешната поука од овие тешки приказни: „Господ знае како да ги избави побожните од искушенија, а неправедните да ги чува за казна во денот на судот.“ Бог не спие кога се чини дека злото победува, и никогаш не ги остава верните на цедило. Блажени Теофилакт забележува дека болката на Лот поради гревот околу него — наместо да му се смее и да ужива во него — му го сочувала срцето живо пред Бога. Потоа Петар ги истакнува двете главни обележја на лажните учители: одење по нечисти телесни похоти и дрско презирање на секаква власт и духовна светиња.\n\n**Лажните учители што тајно внесуваат погубни ереси.** Како што во Стариот Завет имало лажни пророци, Петар трезвено предупредува дека и меѓу христијаните ќе се појават лажни учители кои „тајно ќе внесат погубни ереси, одрекувајќи се дури и од Господарот Кој ги откупи“. Свети Јован Златоуст и Блажени Теофилакт Охридски забележуваат дека ереста ретко доаѓа отворено; таа се прикрадува под пријатни и ласкави зборови што му годеат на човечкиот егоизам, додека трагично Го отфрла Самиот Христос Кој нè откупи со Својата Крв.\n\n**Лакомоста и развратот што го хулат патот на вистината.** Петар ги разоткрива јасните знаци на лажните учители: тие одат по распуштеност и „во лакомост, со измамнички зборови, ќе прават трговија од вас“, па поради нивните соблазни „патот на вистината ќе биде хулен“ од надворешните! Свети Василиј Велики потсетува дека ништо не му штети на христијанското сведоштво толку колку оние што ја претвораат верата во средство за богатење и оправдување на гревот.\n\n**Три историски сведоштва дека Бог знае да го спаси праведникот.** За никој да не помисли дека Бог молчи пред злото, Петар наведува три големи настани од Битие: прво, Бог не ги поштедил **паднатите ангели**; второ, го потопил нечестивиот древeн свет, но го зачувал **Ное**, проповедникот на правдата, со неговото семејство; и трето, ги претворил **Содом и Гомор** во пепел, но го избавил **праведниот Лот**, чија душа секој ден страдала од беззаконијата околу него. Од тука извира големата утеха: **„Господ знае како да ги избави побожните од искушение, а неправедните да ги зачува за денот на судот.“**\n\n**Утеха за верниците што се чувствуваат како малцинство.** Икумениј и Свети Беда ја истакнуваат топлата пастирска порака од примерите на Ное и Лот: дури и кога верникот се чувствува осамен среде свет што се потсмева на чистотата и правдата, Бог го гледа секој негов воздив и верно го чува.\n\n**Трезвено расудување и верност кон апостолското предание.** Свети Кирил Александриски нè поттикнува да ги проверуваме сите учења според животот и верата на Православната Црква: вистинската благодат секогаш раѓа смирение, чистота и несебична љубов, а никогаш лакомост и распуст.\n\n**Сигурност под Божјата заштита во тешки времиња.** Свети Јован Дамаскин потсетува дека споменот на Божјата верност кон Ное и Лот нè укрепува и денес: дури и кога околу нас бучат лажни учења и морален пад, Господ знае како да го сочува секој смирен верник што се држи за вистината на Неговата Црква.\n\n**Во секојдневието.** Лажните учења денес не доаѓаат само од чудни секти; тие ги преплавуваат социјалните мрежи — „духовни“ инфлуенсери што зборуваат за Бога додека проповедаат алчност, егоизам или „живеј како сакаш, само да се чувствуваш добро“. Примени го Петровиот тест на секој учител што го слушаш: (1) Дали верно Го исповеда Христа како што учи Црквата? (2) Дали е смирен под црковна одговорност или самопрогласен и дрзок? (3) Дали неговото учење води кон чистота и покајание, или кон алчност и распуштеност? Остани вкоренет во твојата парохија."
+      },
+      "think": {
+        "en": "What online voices or cultural messages try to convince you that God doesn't mind how you live — and how do you test them against the Church's faith?",
+        "mk": "Кои гласови на интернет или во културата се обидуваат да те убедат дека на Бога не Му е важно како живееш — и како ги проверуваш наспроти верата на Црквата?"
+      }
+    },
+    {
+      "id": "2PE-2-11",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 11
+      },
+      "end": {
+        "c": 2,
+        "v": 22
+      },
+      "reference": {
+        "en": "2 Peter 2:11–22",
+        "mk": "2 Петар 2,11–22"
+      },
+      "heading": {
+        "en": "The Character of False Teachers",
+        "mk": "Треба да се пазиме од лажни и порочни учители"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 11,
+          "en": "whereas angels, though greater in might and power, don’t bring a slanderous judgment against them before the Lord.",
+          "mk": "но дури ни ангелите, кои се поснажни и посилни од нив, не изговараат за нив хула пред Господ."
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "en": "But these, as unreasoning creatures, born natural animals to be taken and destroyed, speaking evil in matters about which they are ignorant, will in their destroying surely be destroyed,",
+          "mk": "А тие, како неразумни животни, созданија по инстинкт се фаќаат и се уништуваат, хулејќи го она што не го разбираат, во својата погибел ќе загинат,"
+        },
+        {
+          "c": 2,
+          "v": 13,
+          "en": "receiving the wages of unrighteousness; people who count it pleasure to revel in the daytime, spots and defects, reveling in their deceit while they feast with you;",
+          "mk": "добивајќи казна за вршење неправда. Тие секојдневниот живот во раскош го сметаат за уживање; тие се срам и грев, насладувајќи се со своите измами, додека јадат со вас;"
+        },
+        {
+          "c": 2,
+          "v": 14,
+          "en": "having eyes full of adultery, and who can’t cease from sin, enticing unsettled souls, having a heart trained in greed, accursed children!",
+          "mk": "имаат очи полни со прељубодејство и ненаситни се на грев, ги мамат неутврдените души; имаат срце привикнато на лакомство: тие се чеда на проклетството!"
+        },
+        {
+          "c": 2,
+          "v": 15,
+          "en": "Forsaking the right way, they went astray, having followed the way of Balaam the son of Beor, who loved the wages of wrongdoing;",
+          "mk": "Откако го оставија вистинскиот пат и се заблудија, тргнаа по стапките на Восоровиот син Валаам, кој засака плата за вршење неправда,"
+        },
+        {
+          "c": 2,
+          "v": 16,
+          "en": "but he was rebuked for his own disobedience. A speechless donkey spoke with a man’s voice and stopped the madness of the prophet.",
+          "mk": "но беше изобличен за своето беззаконие: неразумното животно проговори со човечки глас и го запре безумството на пророкот."
+        },
+        {
+          "c": 2,
+          "v": 17,
+          "en": "These are wells without water, clouds driven by a storm, for whom the blackness of darkness has been reserved forever.",
+          "mk": "Тие се безводни извори, облаци и магли од бура разнесувани; за нив е резервиран мракот на темнината засекогаш."
+        },
+        {
+          "c": 2,
+          "v": 18,
+          "en": "For, uttering great swelling words of emptiness, they entice in the lusts of the flesh, by licentiousness, those who are indeed escaping from those who live in error;",
+          "mk": "Зашто, говорејќи празни зборови, ги мамат на телесни похоти и нечистотија оние кои тукушто се оттргнале од тие што живеат во заблуда."
+        },
+        {
+          "c": 2,
+          "v": 19,
+          "en": "promising them liberty, while they themselves are bondservants of corruption; for a man is brought into bondage by whoever overcomes him.",
+          "mk": "Им ветуваат слобода кога тие самите се робови на развратот, зашто кога некој некого победува, тој и го поробува."
+        },
+        {
+          "c": 2,
+          "v": 20,
+          "en": "For if, after they have escaped the defilement of the world through the knowledge of the Lord and Savior Jesus Christ, they are again entangled in it and overcome, the last state has become worse for them than the first.",
+          "mk": "Зашто, ако ги избегнале световните скверности преку познанието на Господ и Спасителот наш Исус Христос, и пак се плеткаат во нив и бидуваат победени, тогаш за такви последното ќе им биде полошо од првото!"
+        },
+        {
+          "c": 2,
+          "v": 21,
+          "en": "For it would be better for them not to have known the way of righteousness, than after knowing it, to turn back from the holy commandment delivered to them.",
+          "mk": "За нив би било подобро да не го беа познале патот на правдата отколку, откако го познаа, да отстапат од светата заповед која им е предадена."
+        },
+        {
+          "c": 2,
+          "v": 22,
+          "en": "But it has happened to them according to the true proverb, “The dog turns to his own vomit again,” and “the sow that has washed to wallowing in the mire.”",
+          "mk": "Ним им се случува според вистинската поговорка: „Песот се враќа на својата блујавица“ и „Искапената свиња – во калта.“"
+        }
+      ],
+      "commentary": {
+        "en": "**Arrogance, greed and Balaam's donkey.** Peter exposes the true character behind the false teachers' smooth talk. Even mighty holy angels do not hurl reckless insults at fallen spiritual powers, leaving judgement to the Lord — yet these arrogant teachers mock sacred mysteries they don't even understand! They crash church fellowship meals (\"while they feast with you\") like stains on a clean tablecloth, hunting for vulnerable people to exploit, with \"eyes full of adultery\" and hearts trained in greed. Peter compares them to the Old Testament prophet **Balaam** (Numbers 22), who tried to sell his prophetic gift for a king's gold until his own donkey literally spoke to stop his madness! Oecumenius remarks on the irony: a greedy human being can sink so low in spiritual blindness that even a dumb animal sees God's angel more clearly than he does.\n\n**Empty promises of \"freedom\".** Look at Peter's unforgettable metaphors: false teachers are **\"wells without water\"** and **\"clouds carried by a tempest\"** — they look from a distance like they will refresh a thirsty soul, yet when you arrive, there is nothing inside but dust! And look at their sales pitch in verse 19: **\"While they promise them liberty, they themselves are slaves of corruption; for by whom a person is overcome, by him also he is brought into bondage.\"** That single sentence diagnoses the whole modern addiction crisis. Every temptation promises freedom (\"Throw off those old church rules and be free!\") — and then locks you in chains to pornography, alcohol, rage, envy or vanity.\n\n**Don't walk back into the mud.** Peter ends the chapter with a graphic, bracing warning. If someone has escaped the pollutions of the world through knowing Christ and then deliberately crawls back into them, \"the latter end is worse for them than the beginning\" — like a dog returning to its own vomit, or a freshly washed pig diving straight back into the mud (quoting Proverbs 26:11). Why is it worse? Not because God refuses to forgive a repentant sinner — God *always* welcomes a returning prodigal! Rather, as St Bede explains, someone who knows the light and wilfully turns back into darkness hardens their heart much more deeply than someone who simply never knew.\n\n**Boldness without reverence—unlike the holy angels.** Peter pulls back the curtain on the inner character of false teachers so believers can spot them miles away. They are \"presumptuous, self-willed,\" speaking evil of spiritual authorities and heavenly realities they do not even understand—whereas even the mighty angels, far greater in power, never bring a reviling accusation before the Lord! St John Chrysostom notes how arrogance and irreverence always travel together: when someone treats sacred mysteries, spiritual fathers, and moral boundaries with sneering contempt, they are not displaying \"enlightenment\"—they are displaying spiritual blindness.\n\n**Balaam’s wage, waterless springs, and mist driven by a storm.** Look at Peter’s vivid, unforgettable portraits of counterfeit spirituality! They \"have forsaken the right way and gone astray, following the way of **Balaam**... who loved the wages of unrighteousness\"—the Old Testament prophet who was willing to curse God’s people for a pile of gold until his own donkey rebuked his madness! Even sharper are Peter’s two nature metaphors: they are \"**wells without water, clouds carried by a tempest**.\" Think of a thirsty traveler in the desert running joyfully toward a well—only to peer over the rim and find dry dust! That is exactly what worldly self-help gurus and false teachers do: they speak \"great swelling words of emptiness,\" promising enlightenment and thrill, yet leaving the soul parched and hollow!\n\n**Promising liberty while themselves slaves of corruption.** Here is one of the sharpest diagnoses of modern culture ever written: \"**While they promise them liberty, they themselves are slaves of corruption; for by whom a person is overcome, by him also he is brought into bondage.**\" Blessed Theophylact of Ochrid and St Basil the Great remind us how often sin advertises itself as \"freedom\"! \"Break free from old-fashioned rules! Do whatever feels good!\" Yet anyone trapped in addiction, lust, bitterness, or greed knows the brutal truth: doing whatever your impulses bark at you is not freedom—it is wearing invisible chains! True freedom is found only in Christ, who breaks the chains of corruption and heals the will.\n\n**Why sliding back after knowing Christ is so dangerous.** Peter closes with a stark proverb: turning back from the holy commandment after truly knowing Christ is like a washed pig rolling straight back into the mud! St Bede emphasizes that Peter speaks this bluntly not to push anyone into despair, but to shake us awake with urgent love—so that having been washed clean in Christ, we stay close to the Church, confession, and watchfulness, never trading our priceless freedom for the old mud.\n\n**Living it.** Whenever a voice tells you, \"Church teaching is holding you back — break free and indulge yourself,\" pause and check the speaker's actual life: are they genuinely peaceful, joyful and free, or are they a slave to their own cravings? True liberty is being master of yourself through Christ's grace. And if you *have* slipped back into the mud recently, don't stay there in shame — get up, wash clean in the Holy Mystery of Confession, and keep walking towards Christ.",
+        "mk": "**Дрскост, алчност и магарицата на Валаам.** Петар го разоткрива вистинскиот карактер зад слатките зборови на лажните учители. Дури ни силните свети ангели не изрекуваат хули против паднатите сили, оставајќи Му го судот на Господа — а овие дрски луѓе исмеваат свети тајни што воопшто не ги разбираат! Тие се вмешуваат во црковните трпези како дамки на чист чаршав, ловат неутврдени души, со очи полни со прељуба и срца вежбани во алчност. Петар ги споредува со старозаветниот **Валаам** (Броеви 22), кој сакал да го продаде својот дар за злато, сѐ додека сопствената магарица не проговорила со човечки глас за да го запре неговото безумие! Икумениј ја истакнува иронијата: алчниот човек може толку да ослепи духовно, што и едно неразумно животно го гледа Божјиот ангел појасно од него.\n\n**Празни ветувања за „слобода“.** Погледни ги незаборавните слики на Петар: лажните учители се **„извори без вода“** и **„облаци гонети од бура“** — оддалеку ветуваат освежување за жедната душа, но кога ќе пријдеш, внатре има само прашина! И погледни ја нивната главна измама во 19-от стих: **„Им ветуваат слобода, а самите се робови на расипаноста; зашто од кого некој е победен, нему му станува и роб.“** Таа една реченица ја дијагностицира целата современа криза на зависности. Секое искушение ветува слобода („отфрли ги црковните правила и биди слободен!“) — а потоа те врзува во окови за порнографија, алкохол, гнев, завист или суета.\n\n**Не враќај се во калта.** Петар ја завршува главата со остро предупредување. Ако некој се ослободил од нечистотијата на светот преку познавањето на Христа, а потоа свесно се врати во неа, „последното им станува полошо од првото“ — како пес што се враќа на својата блувотина, или искапена свиња што пак се валка в кал (Пословици 26,11). Зошто е полошо? Не затоа што Бог не би му простил на покајник — Бог *секогаш* го прегрнува блудниот син! Туку, како што објаснува Св. Беда, оној што ја познал светлината и свесно ѝ врти грб, многу подлабоко го стврднува своето срце отколку оној што никогаш не ја видел.\n\n**Дрскост без страхопочит — спротивна на светите ангели.** Петар го разоткрива внатрешниот лик на лажните учители за верниците лесно да ги препознаат: тие се „дрски, своеволни“, хулат на духовните власти и нештата што не ги разбираат — додека дури и моќните ангели не изговараат хулен суд пред Господа! Свети Јован Златоуст забележува дека гордоста и непочитувањето секогаш одат заедно: кога некој со потсмев зборува за светињите и моралните граници, не покажува мудрост туку духовно слепило.\n\n**Патот на Валаам, безводни извори и облаци гонети од бура.** Петар дава незаборавни слики на лажната духовност: тие го оставиле правиот пат и тргнале по **Валаам**, кој ја засакал наградата на неправдата, сè додека и сопственото осле не му го изобличило безумието! Уште поостра е споредбата: тие се **„безводни извори и облаци гонети од бура“**. Замисли жеден патник во пустина што трча кон бунар, а внатре наоѓа само сув прав! Токму така лажните учители зборуваат „горди и празни зборови“, ветуваат многу, а душата ја оставаат гладна и пуста.\n\n**Ветуваат слобода, а самите се робови на распадливоста.** Овде стои една од најточните дијагнози и на нашето време: **„Им ветуваат слобода, а самите се робови на распадливоста; зашто од кого некој е победен, нему му станува и роб.“** Блажени Теофилакт Охридски и Свети Василиј Велики потсетуваат дека гревот секогаш се рекламира како „слобода“ — но секој што паднал во зависност, разврат или алчност знае дека да бидеш воден од сопствените страсти не е слобода, туку тешко ропство! Вистинската слобода ја дава единствено Христос.\n\n**Опасноста од враќање во старата кал откако сме Го познале Христа.** Петар завршува со силна поговорка: да се вратиш на старите гревови откако си ја познал светата заповед е како измиена свиња да се врати во калта. Свети Беда појаснува дека апостолот зборува толку отворено од длабока пастирска љубов — за да нè разбуди.\n\n**Чување на скапоцената слобода во Христа.** Икумениј нè поттикнува да бегаме од празни ветувања што ја оправдуваат страста и да останеме верни на чистата, трезвена благодат на Црквата, каде што душата наоѓа жива вода и вистински мир.\n\n**Вистинска слобода во послушноста кон Христа.** Свети Максим Исповедник додава дека единствената вистинска слобода е ослободувањето од ропството на страстите преку Христовата благодат. Кога бегаме од празни ласкања и остануваме чисти во покајанието и молитвата, душата ја чува својата скапоцена слобода и не се враќа во старата кал.\n\n**Во секојдневието.** Секогаш кога некој глас ти шепоти „Црквата те ограничува — ослободи се и уживај“, застани и погледни го животот на оние што го зборуваат тоа: дали се навистина мирни, радосни и слободни, или се робови на своите страсти? Вистинската слобода е да владееш со себеси преку Христовата благодат. А ако си паднал в кал деновиве, не останувај таму од срам — стани, измиј се во Светата Тајна Исповед и продолжи кон Христа."
+      },
+      "think": {
+        "en": "Can you spot one habit or cultural promise of 'freedom' that actually leaves people more enslaved — and how does Christ's grace offer genuine freedom instead?",
+        "mk": "Можеш ли да препознаеш една навика или ветување за „слобода“ што всушност ги поробува луѓето — и како Христовата благодат нуди вистинска слобода наместо тоа?"
+      }
+    },
+    {
+      "id": "2PE-3-1",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 1
+      },
+      "end": {
+        "c": 3,
+        "v": 13
+      },
+      "reference": {
+        "en": "2 Peter 3:1–13",
+        "mk": "2 Петар 3,1–13"
+      },
+      "heading": {
+        "en": "The Promise of the Lord's Coming",
+        "mk": "Ветување за повторно Христово доаѓање"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 1,
+          "en": "This is now, beloved, the second letter that I have written to you; and in both of them I stir up your sincere mind by reminding you",
+          "mk": "Еве, возљубени, како веќе ви го пишувам второто послание во кое со напомнување ви го разбудувам вашиот чист разум"
+        },
+        {
+          "c": 3,
+          "v": 2,
+          "en": "that you should remember the words which were spoken before by the holy prophets and the commandment of us, the apostles of the Lord and Savior,",
+          "mk": "за да се потсетите на зборовите, порано кажани од светите пророци, и на заповедта од Господ и Спасителот, дадени преку вашите апостоли."
+        },
+        {
+          "c": 3,
+          "v": 3,
+          "en": "knowing this first, that in the last days mockers will come, walking after their own lusts",
+          "mk": "Најнапред знајте го тоа дека во последните дни ќе се јават подигрувачи, кои ќе се подбиваат и ќе живеат според своите похоти."
+        },
+        {
+          "c": 3,
+          "v": 4,
+          "en": "and saying, “Where is the promise of his coming? For, from the day that the fathers fell asleep, all things continue as they were from the beginning of the creation.”",
+          "mk": "Ќе велат: „Каде е ветувањето на Неговото доаѓање? Зашто, откако татковците наши изумреа, сѐ си стои така како од создавањето на светот.“"
+        },
+        {
+          "c": 3,
+          "v": 5,
+          "en": "For they willfully forget that there were heavens from of old, and an earth formed out of water and amid water by the word of God,",
+          "mk": "Тие намерно забораваат дека небесата и земјата од порано беа создадени од вода и преку вода со силата на Божјото слово,"
+        },
+        {
+          "c": 3,
+          "v": 6,
+          "en": "by which means the world that existed then, being overflowed with water, perished.",
+          "mk": "преку кое, тогашниот свет загина, потопен од вода."
+        },
+        {
+          "c": 3,
+          "v": 7,
+          "en": "But the heavens that exist now and the earth, by the same word have been stored up for fire, being reserved against the day of judgment and destruction of ungodly men.",
+          "mk": "А сегашните небеса и земјата, пазени од истото слово, се чуваат за оган во денот на судот и погибелта на нечестивите луѓе."
+        },
+        {
+          "c": 3,
+          "v": 8,
+          "en": "But don’t forget this one thing, beloved, that one day is with the Lord as a thousand years, and a thousand years as one day.",
+          "mk": "Но внимавајте, возљубени, да не го изумите само тоа дека за Господ еден ден е како илјада години, а илјада години – како еден ден."
+        },
+        {
+          "c": 3,
+          "v": 9,
+          "en": "The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance.",
+          "mk": "Господ нема да задоцни со Своето ветување, како што некои мислат за бавењето; но долго време трпи, бидејќи не сака да загине некој, туку сите да се покаат."
+        },
+        {
+          "c": 3,
+          "v": 10,
+          "en": "But the day of the Lord will come as a thief in the night, in which the heavens will pass away with a great noise, and the elements will be dissolved with fervent heat; and the earth and the works that are in it will be burned up.",
+          "mk": "И ќе дојде денот Господов, како крадец во ноќно време; тогаш небесата со голема бучава ќе ги снема, и стихиите ќе пламнат и ќе се разрушат, а земјата, и сѐ што е на неа, ќе изгори."
+        },
+        {
+          "c": 3,
+          "v": 11,
+          "en": "Therefore, since all these things will be destroyed like this, what kind of people ought you to be in holy living and godliness,",
+          "mk": "И така, бидејќи сето тоа ќе се разруши, каков треба да ви биде вашиот свет живот и побожноста ваша,"
+        },
+        {
+          "c": 3,
+          "v": 12,
+          "en": "looking for and earnestly desiring the coming of the day of God, which will cause the burning heavens to be dissolved, and the elements will melt with fervent heat?",
+          "mk": "додека го очекувате и посакувате скорото доаѓање на Божјиот ден, во кој небесата ќе се разрушат и основите во оган ќе се стопат?"
+        },
+        {
+          "c": 3,
+          "v": 13,
+          "en": "But, according to his promise, we look for new heavens and a new earth, in which righteousness dwells.",
+          "mk": "Но ние, според Неговото ветување, очекуваме ново небо и нова земја, на кои ќе се всели правда."
+        }
+      ],
+      "commentary": {
+        "en": "**Answering the scoffers.** Even in the first century, mockers were shrugging and saying: \"Where is the promise of His coming? Nothing ever changes — the sun rises and sets just as it always has!\" You hear the exact same sarcasm today: \"Two thousand years and Jesus still hasn't come back — Christianity is just wishful thinking.\" Peter answers that scoffers *wilfully forget* history: the universe did not make itself, and it does not run forever on autopilot. God created heaven and earth by His word, He judged the ancient world through water in the Flood, and He is preserving the present cosmos by that same word until the final renewal by fire.\n\n**Why God \"waits\" — pure mercy!** Here is one of the most comforting explanations in Scripture: \"with the Lord one day is as a thousand years, and a thousand years as one day.\" God stands outside time — He is never late and never in a hurry. Why hasn't Christ returned yet? **\"The Lord is not slack concerning His promise... but is longsuffering toward us, not willing that any should perish but that all should come to repentance.\"** Every extra day of history is an extra day of God's patience, waiting for one more person — maybe you, maybe someone you love — to wake up, repent and come home! St Nikolai Velimirovich points out that if Christ had returned a hundred years ago, none of us would even have been born to know Him and inherit His Kingdom.\n\n**New heavens and a new earth.** When the Day of the Lord arrives, it will come unexpectedly, \"as a thief in the night\", and the present fallen order will pass through purifying fire. Notice carefully what Orthodox theology teaches about verse 10 and verse 13: God is not going to trash His creation into nothingness and leave us floating as disembodied ghosts on clouds! Just as fire purifies gold without destroying the gold, the final fire will burn away sin, decay and death, giving birth to **\"new heavens and a new earth in which righteousness dwells.\"** And look at Peter's practical question in verse 11: since everything temporary is going to melt away, *\"what manner of persons ought you to be in holy conduct and godliness?\"*\n\n**Answering the scoffers who ask, \"Where is the promise of His coming?\"** Peter prepares us for a mockery we still hear every single week: \"Scoffers will come in the last days, walking according to their own lusts, and saying, *Where is the promise of His coming? For since the fathers fell asleep, all things continue as they were from the beginning of creation.*\" Notice why they scoff—not because of honest scientific inquiry, but because they are *walking according to their own lusts* and desperately want there to be no final Judge! Peter gently reminds them that they \"willfully forget\" history: the very same Word of God that spoke heaven and earth into existence once judged the corrupt world with the Flood, and that same Word now holds creation together until the final day of renewal!\n\n**One day as a thousand years—and the breathtaking reason for God’s \"delay.\"** Then Peter gives us one of the most tender, comforting revelations about God’s heart in the whole Bible: \"**Beloved, do not forget this one thing, that with the Lord one day is as a thousand years, and a thousand years as one day. The Lord is not slack concerning His promise, as some count slackness, but is longsuffering toward us, not willing that any should perish but that all should come to repentance.**\" St John Chrysostom and Blessed Theophylact of Ochrid treasure this answer! Why hasn’t Christ returned yet? Not because God forgot His promise or lost track of the calendar, but because of His *boundless, patient mercy*! Every extra day history continues is one more day of grace for another prodigal son or daughter to wake up, repent, and come home!\n\n**A new heavens and a new earth in which righteousness dwells.** When the Day of the Lord does arrive—suddenly, \"as a thief in the night\"—the present fallen order will pass through God’s purifying fire, and \"the earth and the works that are in it will be laid bare.\" Yet notice that God’s goal is never bleak annihilation—it is **glorious transfiguration**: \"Nevertheless we, according to His promise, look for **new heavens and a new earth in which righteousness dwells**.\" St Cyril of Alexandria and St Maximus the Confessor explain that just as our own bodies are not thrown away at the Resurrection but transfigured into glory, so God’s purifying fire will burn away all sin, decay, and injustice so the whole cosmos shines with His presence!\n\n**How future hope shapes our holiness today.** Peter asks the ultimate practical question: \"Therefore, since all these things will be dissolved, **what manner of persons ought you to be in holy conduct and godliness**?\" Knowing that empires, trophies, and earthly stuff will all melt away—while love, holiness, and human souls endure forever—frees us to live cleanly, pray fervently, and love generously right now.\n\n**Living it.** It is easy to live as if this world's gadgets, cars, marks and popularity will last forever — and to treat repentance as something you can put off until you are fifty. Peter flips both illusions upside down. Everything material will pass through the fire; only what is done in Christ endures into the new creation. Treat today as a gift of God's longsuffering mercy: don't waste it, and live in such a way that if Christ came tonight, you would run to meet Him with joy.",
+        "mk": "**Одговор на потсмевачите.** Уште во првиот век потсмевачите кревале раменици и велеле: „Каде е ветувањето за Неговото доаѓање? Сѐ си стои исто од почетокот на светот!“ Истиот потсмев го слушаме и денес: „Поминаа две илјади години, а Исус уште не дошол.“ Петар одговара дека потсмевачите *намерно забораваат*: вселената не се создала самата и не постои бесконечно по инерција. Бог ги создал небото и земјата со Своето слово, го осудил древниот свет со вода во потопот, и истиот Бог го чува сегашниот свет со Своето слово до конечното обновување со оган.\n\n**Зошто Бог „чека“ — чиста милост!** Овде стои едно од најутешните објаснувања во Библијата: „пред Господ еден ден е како илјада години, а илјада години – како еден ден.“ Бог е надвор од времето — Тој никогаш не доцни и никогаш не брза. Зошто Христос сѐ уште не се вратил? **„Господ не задоцнува со Своето ветување... туку долго трпи заради нас, не сакајќи да пропадне никој, а сите да дојдат до покајание.“** Секој дополнителен ден на историјата е уште еден ден на Божјата долготрпеливост, за уште една душа — можеби ти, можеби некој што го сакаш — да се разбуди, да се покае и да се врати дома! Св. Николај Велимировиќ забележува дека ако Христос дојдел пред сто години, никој од нас немало ни да се роди за да Го познае и да го наследи Царството.\n\n**Ново небо и нова земја.** Кога ќе дојде Денот Господов, ќе дојде ненадејно, „како крадец ноќе“, и сегашниот паднат поредок ќе мине низ очистителен оган. Забележи што учи православното богословие за стиховите 10 и 13: Бог нема да го фрли Своето создание во ништожност за да лебдиме како бестелесни духови на облаци! Како што огнот го чисти златото без да го уништи златото, така последниот оган ќе ги изгори гревот, распадливоста и смртта, за да се јават **„ново небо и нова земја, каде што живее правдата.“** И погледни го практичното прашање на Петар во 11-от стих: штом сѐ пропадливо ќе се распадне, *какви треба да бидете вие во свет живот и побожност?*\n\n**Одговор на потсмевачите што прашуваат „Каде е ветувањето за Неговото доаѓање?“** Петар нè подготвува за потсмев што се слуша и денес: во последните дни ќе дојдат потсмевачи, одејќи по своите похоти, и ќе велат: „Каде е ветувањето за Неговото доаѓање? Сè си останува исто како од почетокот на создавањето.“ Причината за нивниот потсмев не е искрена потрага по вистината, туку желбата да нема Божји Суд! Петар потсетува дека тие „намерно забораваат“ оти истото Божјо Слово што ги создало небото и земјата веќе еднаш го судело светот со Потопот и сега го чува созданието до денот на обновувањето.\n\n**Еден ден како илјада години — и милостивата причина за Божјето „доцнење“.** Потоа следи едно од најнежните откровенија за Божјото срце во целото Писмо: **„Едно не заборавајте, возљубени: кај Господа еден ден е како илјада години, и илјада години како еден ден. Не доцни Господ со Своето ветување, како што некои мислат, туку е долготрпелив кон нас, не сакајќи некој да загине, туку сите да дојдат до покајание.“** Свети Јован Златоуст и Блажени Теофилакт Охридски се восхитуваат на оваа вистина: секој нов ден што Бог му го подарува на светот е уште една можност некоја залутана душа да се покае и да се врати дома!\n\n**Ново небо и нова земја во кои живее правдата.** Денот Господов ќе дојде ненадејно „како крадец ноќе“, а сегашниот паднат поредок ќе мине низ Божјиот очистителен оган. Но Божјата цел не е уништување, туку **преображение**: „Според Неговото ветување, ние очекуваме **ново небо и нова земја, во кои живее правдата**.“ Свети Кирил Александриски и Свети Максим Исповедник објаснуваат дека огнот ќе ги согори само гревот и распадливоста, за целата вселена да заблеска обновена во Божјата слава.\n\n**Како вечната надеж го обликува нашиот денешен живот.** Петар поставува клучно прашање: „Бидејќи сè ова ќе се распадне, **какви треба да бидете вие во свето живеење и побожност**?“ Светата свест дека минливите богатства исчезнуваат, а љубовта и светоста остануваат, нè ослободува да живееме чисто, трезвено и великодушно.\n\n**Радосно очекување наместо страв од иднината.** Свети Беда нè потсетува дека христијанинот не го чека Денот Господов со паника, туку со будна надеж — забрзувајќи го со молитва, покајание и добри дела додека со радост го очекуваме нашето вечно Царство.\n\n**Време на милост што повикува на светост.** Свети Григориј Богослов потсетува дека Божјото долготрпение не е причина за мрзливост, туку драгоцен дар: секој нов ден ни е даден за да го очистиме срцето и да се подготвиме за новото небо и новата земја во кои живее правдата.\n\n**Во секојдневието.** Лесно е да живееш како телефоните, колите, оценките и популарноста да траат вечно — а покајанието да го одложуваш за кога ќе остариш. Петар ги урива обете илузии. Сѐ материјално ќе мине; само она што е направено во Христа останува во новото создание. Гледај на денешниот ден како на дар од Божјата долготрпеливост: не го троши залудно, и живеј така што, дури и Христос да дојде вечерва, да Му потрчаш во прегратка со радост."
+      },
+      "think": {
+        "en": "If you truly believed Christ could return at any time and renew the whole world, what is one thing you would stop wasting energy on and one thing you would prioritise today?",
+        "mk": "Ако навистина веруваш дека Христос може да дојде во секој миг и да го обнови целиот свет, на што би престанал да трошиш енергија, а што би ставил на прво место уште денес?"
+      }
+    },
+    {
+      "id": "2PE-3-14",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 14
+      },
+      "end": {
+        "c": 3,
+        "v": 18
+      },
+      "reference": {
+        "en": "2 Peter 3:14–18",
+        "mk": "2 Петар 3,14–18"
+      },
+      "heading": {
+        "en": "Be Watchful and Grow in Grace",
+        "mk": "Поттикнување на будност"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 14,
+          "en": "Therefore, beloved, seeing that you look for these things, be diligent to be found in peace, without defect and blameless in his sight.",
+          "mk": "Затоа, возљубени, додека го очекувате тоа, погрижете се пред Него да излезете спокојни, неосквернети и непорочни;"
+        },
+        {
+          "c": 3,
+          "v": 15,
+          "en": "Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the wisdom given to him, wrote to you,",
+          "mk": "и долготрпеливоста на вашиот Господ сметајте ја како спасение – како што ви напиша и возљубениот наш брат Павле, според дадената му мудрост;"
+        },
+        {
+          "c": 3,
+          "v": 16,
+          "en": "as also in all of his letters, speaking in them of these things. In those, there are some things that are hard to understand, which the ignorant and unsettled twist, as they also do to the other Scriptures, to their own destruction.",
+          "mk": "како што зборува за тоа и во сите свои посланија, во кои има некои работи тешки за разбирање, што неучените и неутврдените ги изопачуваат, како и другите Писма, за своја погибел."
+        },
+        {
+          "c": 3,
+          "v": 17,
+          "en": "You therefore, beloved, knowing these things beforehand, beware, lest being carried away with the error of the wicked, you fall from your own steadfastness.",
+          "mk": "А вие, возљубени, знаејќи го ова однапред, пазете се од измамата на беззакониците за да не бидете одведени со нив, и да не отпаднете од својата утврденост,"
+        },
+        {
+          "c": 3,
+          "v": 18,
+          "en": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.",
+          "mk": "туку да напредувате во благодатта и во познанието на нашиот Господ и Спасител Исус Христос. Нему слава и сега и за вечни времиња. Амин!"
+        }
+      ],
+      "commentary": {
+        "en": "**Found in peace.** Looking forward to the new heaven and new earth, Peter gives a tender, practical goal: \"be diligent to be found by Him in peace, without spot and blameless; and consider that the longsuffering of our Lord is salvation.\" Notice that phrase: *found in peace*. Orthodox preparation for Christ's coming is never frantic doom-scrolling or obsessing over end-times conspiracy theories. It is quiet, steady peace — peace with God through repentance, peace with neighbours through forgiveness, and peace inside your own conscience.\n\n**\"Our beloved brother Paul\" — and twisting Scripture.** Here is a wonderful historical and spiritual gem! Remember how St Paul once publicly confronted St Peter in Antioch (Galatians 2:11)? Yet here Peter speaks of him with complete warmth and brotherhood: **\"our beloved brother Paul\"**, and already places Paul's epistles alongside **\"the rest of the Scriptures\"**! There is no rivalry among the Apostles; they preach one unified Gospel. At the same time, Peter makes a refreshingly honest admission: in Paul's letters there are **\"some things hard to understand, which untaught and unstable people twist to their own destruction, as they do also the rest of the Scriptures.\"** Think about how vital that is! For example, people twist Paul's teaching on \"faith\" to claim works don't matter, or twist \"grace\" into an excuse to keep sinning. Blessed Theophylact and St Bede emphasise that stability comes from being taught *inside the Church* — not picking up difficult verses on your own and bending them to fit your desires.\n\n**Guard your footing and keep growing.** Peter's final words of his entire life are a two-part charge: first, stay alert (\"beware lest you also fall from your own steadfastness\"); second, never stand still — **\"grow in the grace and knowledge of our Lord and Saviour Jesus Christ.\"** In the spiritual life, nobody stays in neutral. If you are not growing in grace, you are slowly sliding backwards. Notice how Peter ends where he began: with Jesus Christ as Lord and Saviour, and with worship — \"To Him be the glory both now and forever. Amen.\"\n\n**Found by Him in peace, without spot and blameless.** As Peter brings his final testament to a close, he speaks with warm, fatherly urgency: \"Therefore, beloved, looking forward to these things, **be diligent to be found by Him in peace, without spot and blameless**; and consider that the longsuffering of our Lord is salvation.\" St John Chrysostom notes the tender beauty of those words *found by Him in peace*: we are not preparing for a terrifying ambush by a stranger; we are preparing to meet the Savior who has patiently waited for us, keeping our hearts peaceful, forgiven through Confession, and reconciled with our neighbors!\n\n**Peter’s warm tribute to \"our beloved brother Paul\"—and handling hard Scriptures.** Look at the unforgettable moment of apostolic unity right here: Peter refers to \"**our beloved brother Paul**,\" confirming that Paul wrote \"according to the wisdom given to him,\" and places Paul’s epistles right alongside \"**the rest of the Scriptures**\"! Even after Paul had once publicly corrected Peter in Antioch (Galatians 2), there is zero resentment or rivalry—only humble, brotherly honor! And notice Peter’s honest, practical observation about Paul’s letters: \"in which are some things **hard to understand**, which untaught and unstable people twist to their own destruction, as they do also the rest of the Scriptures.\" Blessed Theophylact of Ochrid and St Bede highlight why this single sentence is pure gold for Orthodox Christians: Scripture is sacred and true, yet it is *not* meant to be ripped out of the Church and twisted by isolated individuals! Reading Scripture with humility inside the teaching of the Church and the Fathers protects us from falling into the error of the wicked.\n\n**Grow in the grace and knowledge of our Lord and Savior Jesus Christ.** Peter leaves us not merely with a defensive warning (\"beware lest you also fall from your own steadfastness\"), but with a vibrant, lifelong positive calling: \"**but grow in the grace and knowledge of our Lord and Savior Jesus Christ.**\" St Basil the Great and St Symeon the New Theologian observe that Christian life is never static—like a living tree, you are always either growing deeper roots or quietly drying out! Notice the two wings on which a Christian grows: *grace* (the living power of God received in prayer, Confession, and the Eucharist) and *knowledge* (deepening personal intimacy with Christ through Scripture and obedience).\n\n**Glory to Christ both now and forever!** Peter’s very last breath in the New Testament is a direct doxology addressed straight to Jesus Christ as God: \"**To Him be the glory both now and forever. Amen.**\" Standing firm in that confession, growing daily in His grace, and walking in peace, we carry Peter’s parting blessing into every day of our lives.\n\n**Living it.** As you finish 2 Peter, ask yourself: am I growing in Christ this year, or just coasting on the faith I had when I was twelve? Growing in grace doesn't happen by accident. It happens through steady nourishment: Sunday Liturgy, regular Confession and Communion, daily prayer, reading Scripture with Orthodox commentary, and asking a priest when you hit passages that are \"hard to understand\". Take one deliberate step this week to grow deeper rather than standing still.",
+        "mk": "**Да ве најде во мир.** Очекувајќи го новото небо и новата земја, Петар дава нежна и практична цел: „потрудете се да ве најде во мир, чисти и непорочни; и долготрпеливоста на вашиот Господ сметајте ја како спасение.“ Забележи ги зборовите: *да ве најде во мир*. Православната подготовка за Христовото доаѓање никогаш не е паника ниту опседнатост со теории на заговор за крајот на светот. Таа е тивок, постојан мир — мир со Бога преку покајание, мир со ближните преку простување, и мир во сопствената совест.\n\n**„Возљубениот наш брат Павле“ — и изопачувањето на Писмото.** Овде стои прекрасен историски и духовен бисер! Сети се како Св. Павле еднаш отворено му приговорил на Св. Петар во Антиохија (Галатјаните 2,11)? А овде Петар зборува за него со целосна топлина и братска љубов: **„возљубениот наш брат Павле“**, и веќе ги става Павловите посланија рамо до рамо со **„другите Писма“**! Меѓу апостолите нема суета ни соперништво; тие проповедаат едно Евангелие. Истовремено, Петар искрено признава дека во Павловите посланија има **„некои работи тешки за разбирање, што неучените и неутврдените ги изопачуваат, како и другите Писма, за своја погибел.“** Колку е важно ова! На пример, некои го изопачуваат Павловото учење за верата за да тврдат дека делата не се важни, или благодатта ја претвораат во изговор за грев. Блажени Теофилакт и Св. Беда нагласуваат дека стабилноста доаѓа од поучувањето *во Црквата*, а не од самоволно вадење тешки стихови.\n\n**Чувајте ја цврстината и растете.** Последните зборови на Петар во целиот Нов Завет имаат два дела: прво, бидете внимателни („пазете се... да не отпаднете од својата утврденост“); второ, никогаш не стојте во место — **„напредувајте во благодатта и во познанието на нашиот Господ и Спасител Исус Христос.“** Во духовниот живот нема „лер“. Ако не растеш во благодатта, полека лизгаш назад. Петар завршува со славословие: „Нему слава и сега и за вечни времиња. Амин!“\n\n**Да нè најде во мир, чисти и непорочни.** Приведувајќи го своето последно послание кон крај, Свети Петар зборува со татковска топлина: „Затоа, возљубени, очекувајќи го ова, **потрудете се да ве најде во мир, чисти и непорочни**, и сметајте го долготрпението на нашиот Господ за спасение.“ Свети Јован Златоуст ја истакнува убавината на зборовите *да ве најде во мир*: не чекаме суров туѓинец, туку милостив Спасител, па затоа срцето го чуваме мирно, очистено преку покајание и помирено со ближните.\n\n**Топлиот поздрав за „нашиот возљубен брат Павле“ и тешките места во Писмото.** Погледни го ова прекрасно сведоштво на апостолското единство: Петар со љубов го спомнува **„нашиот возљубен брат Павле“** и неговите посланија ги вбројува меѓу **„останатите Писма“**! Иако Павле некогаш јавно го поправил Петар во Антиохија, кај Петар нема ни трошка лутина — само смирена братска љубов! Притоа Петар искрено забележува дека во Павловите посланија има некои места **„тешки за разбирање, кои неуките и неутврдените ги извртуваат, како и останатите Писма, за своја сопствена погибел“**. Блажени Теофилакт Охридски и Свети Беда нагласуваат дека затоа Светото Писмо се чита смирено во крилото на Православната Црква и Светите Отци, а не своеволно и отсечено од преданието.\n\n**Растете во благодатта и познавањето на Христа.** Петар не завршува само со опомена да се чуваме од паѓање, туку со ведар, доживотен повик: **„Туку растете во благодатта и познавањето на нашиот Господ и Спасител Исус Христос.“** Свети Василиј Велики и Свети Симеон Нови Богослов потсетуваат дека духовниот живот е како живо дрво — постојано растеме на две крилја: преку *благодатта* (молитвата и Светите Тајни) и преку *познавањето* (личната близина со Христа).\n\n**Слава на Христа сега и во вечноста.** Последните зборови на Петар во Новиот Завет се директно славословие упатено кон Исуса Христа како Бог: **„Нему слава и сега и во денот на вечноста. Амин.“**\n\n**Постојаност и радосен раст во секојдневието.** Икумениј нè поттикнува ова последно охрабрување да го направиме правило на нашиот живот: чувајќи се од заблуди, помирени со Бога и со луѓето, и растејќи секој ден во љубовта и познавањето на нашиот Спасител.\n\n**Растење во благодатта до последниот здив.** Свети Кирил Александриски потсетува дека духовното растење никогаш не запира на земјата: преку смирено читање на Писмото во Црквата и постојана близина со Христа, секој ден стануваме помирни, поцврсти и поподготвени за вечноста.\n\n**Во секојдневието.** Завршувајќи го 2 Петар, прашај се: дали растам во Христа оваа година, или само се возам на верата што сум ја имал на дванаесет години? Растењето во благодатта не се случува случајно. Се случува преку постојана храна: неделна Литургија, редовна Исповед и Причест, секојдневна молитва, читање Свето Писмо со православно толкување и разговор со свештеник кога ќе наидеш на места „тешки за разбирање“. Направи еден свесен чекор оваа недела за да пораснеш подлабоко."
+      },
+      "think": {
+        "en": "In what specific way have you grown in the grace and knowledge of Christ over the past year — and what is your next step so you don't stand still?",
+        "mk": "На кој конкретен начин си пораснал во благодатта и познанието на Христа во изминатава година — и кој е твојот следен чекор за да не стоиш во место?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "Blessed Theophylact of Ohrid, *Exposition of the Catholic Epistles* (PG 125); insights paraphrased.",
+      "Oecumenius (attributed), *Commentary on the Catholic Epistles* (PG 119); paraphrased.",
+      "St Bede the Venerable, *Commentary on the Seven Catholic Epistles*, trans. David Hurst (Cistercian Publications, 1985).",
+      "St Gregory Palamas, *The Triads* and *Homily 34 on the Transfiguration*; paraphrased.",
+      "St Athanasius the Great, *On the Incarnation*; paraphrased.",
+      "St Nikolai Velimirovich, *The Prologue of Ohrid*; paraphrased.",
+      "St Paisios of Mount Athos, *Spiritual Counsels*; paraphrased.",
+      "*The Orthodox Study Bible* (Thomas Nelson, 2008), notes on 2 Peter.",
+      "Gerald Bray (ed.), *James, 1–2 Peter, 1–3 John, Jude*, Ancient Christian Commentary on Scripture NT XI (IVP, 2000)."
+    ],
+    "mk": [
+      "Блажени Теофилакт Охридски, *Толкување на соборните посланија* (PG 125); мислите се прераскажани.",
+      "Икумениј (припишано), *Толкување на соборните посланија* (PG 119); прераскажано.",
+      "Св. Беда Почитуваниот, *Толкување на седумте соборни посланија*, англ. превод David Hurst (Cistercian Publications, 1985).",
+      "Св. Григориј Палама, *Тријади* и *Беседа 34 за Преображението*; прераскажано.",
+      "Св. Атанасиј Велики, *За овоплотувањето*; прераскажано.",
+      "Св. Николај Велимировиќ, *Охридски пролог*; прераскажано.",
+      "Св. Пајсиј Светогорец, *Слова*; прераскажано.",
+      "*The Orthodox Study Bible* (Thomas Nelson, 2008), белешки кон 2 Петар.",
+      "Gerald Bray (ур.), *James, 1–2 Peter, 1–3 John, Jude*, Ancient Christian Commentary on Scripture NT XI (IVP, 2000)."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}

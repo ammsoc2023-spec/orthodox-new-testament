@@ -1,0 +1,433 @@
+{
+  "book": {
+    "code": "TIT",
+    "order": 17,
+    "name": {
+      "en": "Titus",
+      "mk": "Тит"
+    },
+    "chapters": 3
+  },
+  "intro": {
+    "en": "**Titus** is the third Pastoral Epistle, written by St Paul around AD 63–65 to his trusted Greek co-worker Titus, whom he had left on the island of Crete to organise the newly planted churches. Crete was notorious in the ancient world for rough manners and dishonesty, and false teachers were already unsettling local households. In just three short, punchy chapters, Paul gives Titus a complete pastoral vision: appointing faithful elders of spotless character, teaching every generation to live with clear-headed self-control, anchoring all Christian ethics in God’s saving grace and Christ’s divinity (“our great God and Savior Jesus Christ”, 2:13), celebrating Baptism and Chrismation as “the washing of regeneration and renewing of the Holy Spirit” (3:5), and turning away from pointless arguments toward practical good works. St John Chrysostom’s six Homilies on Titus are the main guide for this commentary.",
+    "mk": "**Посланието до Тит** е третото Пастирско послание, напишано од Св. апостол Павле околу 63–65 година до неговиот верен соработник Тит, кого го оставил на островот Крит за да ги уреди новооснованите цркви. Крит бил познат во антиката по суровите навики, а лажните учители веќе внесувале немир во домовите. Во само три кратки и силни поглавја, Павле му дава на Тит целосна пастирска визија: поставување верни презвитери со чист карактер, воспитување на секое поколение во трезвеност, втемелување на христијанскиот живот во Божјата благодат и Христовото божество („нашиот велик Бог и Спасител Исус Христос“, 2,13), славење на Крштевањето и Миропомазанието како „бања на преродувањето и обновувањето од Светиот Дух“ (3,5) и насочување кон добри дела наместо празни кавги. Главен водич за овој коментар се шесте Беседи на Посланието до Тит од Св. Јован Златоуст."
+  },
+  "sections": [
+    {
+      "id": "TIT-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 16
+      },
+      "reference": {
+        "en": "Titus 1:1–16",
+        "mk": "Тит 1,1–16"
+      },
+      "heading": {
+        "en": "Appointing Elders and Silencing False Teachers",
+        "mk": "Поставување презвитери и лажните учители"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Paul, a servant of God and an apostle of Jesus Christ, according to the faith of God’s chosen ones and the knowledge of the truth which is according to godliness,",
+          "mk": "Павле, слуга Божји и апостол на Исус Христос за верата на Божјите избраници и за спознавање на вистината по побожноста,"
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "in hope of eternal life, which God, who can’t lie, promised before time began;",
+          "mk": "со надеж за вечниот живот, што пред вечни времиња го вети Бог, Кој не лаже,"
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "but in his own time revealed his word in the message with which I was entrusted according to the commandment of God our Savior,",
+          "mk": "во свое време го јави словото Свое преку пораката што ми ја довери мене по заповед на нашиот Спасител, Бог,"
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "to Titus, my true child according to a common faith: Grace, mercy, and peace from God the Father and the Lord Jesus Christ our Savior.",
+          "mk": "до Тит, моето вистинско чедо по заедничката вера. Благодат, милост и мир од Бог Отецот и од Господ Исус Христос, нашиот Спасител!"
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "I left you in Crete for this reason, that you would set in order the things that were lacking and appoint elders in every city, as I directed you—",
+          "mk": "Затоа те оставив во Крит, за да го довршиш несвршеното и во сите градови да поставиш презвитери, како што ти бев порачал:"
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "if anyone is blameless, the husband of one wife, having children who believe, who are not accused of loose or unruly behavior.",
+          "mk": "ако е некој непорочен, маж на една жена и има деца верни, што не се укорувани за блудство или непокорност."
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "For the overseer must be blameless, as God’s steward, not self-pleasing, not easily angered, not given to wine, not violent, not greedy for dishonest gain;",
+          "mk": "Бидејќи епископот, како Божји распоредник, не треба да е порочен, ни гневлив, ни пијаница, ни тепач, ни лаком за гнасна печалба,"
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "but given to hospitality, a lover of good, sober minded, fair, holy, self-controlled,",
+          "mk": "туку гостољубив, доброљубив, трезвен, справедлив, свет, воздржлив;"
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "holding to the faithful word which is according to the teaching, that he may be able to exhort in the sound doctrine, and to convict those who contradict him.",
+          "mk": "кој се придржува до вистинското слово, онака како што е научен, та да биде силен и да поучува во здравото учење, и да ги побива оние кои се противат."
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "For there are also many unruly men, vain talkers and deceivers, especially those of the circumcision,",
+          "mk": "Зашто има и мнозина непокорни, празнословци и измамници, а особено меѓу обрезаните,"
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "en": "whose mouths must be stopped: men who overthrow whole houses, teaching things which they ought not, for dishonest gain’s sake.",
+          "mk": "на кои треба да им се затвори устата: тие растураат цели домови, учејќи на она што не треба, поради одвратна печалба."
+        },
+        {
+          "c": 1,
+          "v": 12,
+          "en": "One of them, a prophet of their own, said, “Cretans are always liars, evil beasts, and idle gluttons.”",
+          "mk": "Еден од нив, нивни пророк, беше рекол: „Критјаните се секогаш лажливци, зли ѕверови, мрзливи мешишта.“"
+        },
+        {
+          "c": 1,
+          "v": 13,
+          "en": "This testimony is true. For this cause, reprove them sharply, that they may be sound in the faith,",
+          "mk": "Тоа сведоштво е вистинско. Поради таа причина укори ги строго за да бидат здрави во верата,"
+        },
+        {
+          "c": 1,
+          "v": 14,
+          "en": "not paying attention to Jewish fables and commandments of men who turn away from the truth.",
+          "mk": "и да не слушаат јудејски бајки и заповеди од луѓе, кои одвраќаат од вистината."
+        },
+        {
+          "c": 1,
+          "v": 15,
+          "en": "To the pure, all things are pure, but to those who are defiled and unbelieving, nothing is pure; but both their mind and their conscience are defiled.",
+          "mk": "За чистите е сѐ чисто, а за осквернетите и неверните нема ништо чисто; напротив, ним им се осквернети и умот и совеста:"
+        },
+        {
+          "c": 1,
+          "v": 16,
+          "en": "They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work.",
+          "mk": "тие зборуваат дека Го познаваат Бога, а со делата свои Го одречуваат, бидејќи се одвратни, непокорни и неспособни за никакво добро дело."
+        }
+      ],
+      "commentary": {
+        "en": "**Truth that leads to godliness.** Paul writes to Titus, his trusted Greek co-worker whom he left on the rugged Mediterranean island of Crete. Right in his opening sentence, Paul links right belief and right living: “the acknowledgment of the truth which accords with godliness, in hope of eternal life which God, who cannot lie, promised before time began.” Truth is never mere trivia; real truth transforms how you live.\n\n**Setting the Church in order.** Titus has a concrete apostolic mission: “set in order the things that are lacking, and appoint elders in every city as I commanded you.” Notice that in Paul’s vocabulary here, “elders” (presbyters) and “bishops” (overseers) overlap as ordained pastoral shepherds of local churches. Their qualifications mirror First Timothy 3: faithful in marriage and family life, “blameless, as a steward of God, not self-willed, not quick-tempered, not given to wine, not violent, not greedy for money, but hospitable, a lover of what is good, sober-minded, just, holy, self-controlled, holding fast the faithful word as he has been taught.” A church leader is a steward, not an owner; he serves Christ’s house with gentleness and doctrinal clarity.\n\n**Exposing empty religion.** Crete had a rough reputation in the ancient world — Paul even quotes a famous Cretan poet (Epimenides) who bluntly described his own islanders as liars and lazy gluttons! Into that culture, deceptive teachers had crept in, wrecking whole families for “dishonest gain” while arguing over “Jewish fables and commandments of men”. Paul ends with two piercing sentences. First: “To the pure all things are pure, but to those who are defiled and unbelieving nothing is pure; but even their mind and conscience are defiled.” A filthy heart projects filth onto everything it looks at, whereas a pure heart sees God’s goodness everywhere. Second, the saddest epitaph in Scripture: “They profess to know God, but in works they deny Him.”\n\n**The Fathers on purity of heart and true leadership.** In his second and third Homilies on Titus, St John Chrysostom explains that Paul calls a bishop “a steward of God” to remind every pastor that the parish does not belong to him — he will answer to God for how he cares for Christ’s sheep. On verse 15, Blessed Theophylact of Ohrid notes that sin corrupts the lens of the mind itself: two people can look at the exact same world, and the pure-hearted person sees reasons for gratitude while the cynic sees only ugliness.\n\n**Truth that actually produces godliness.** Paul writes to Titus, \"my true child in a common faith,\" whom he had left on the rugged Mediterranean island of Crete to organize young congregations. Look at Paul's opening definition of Christian truth: \"the knowledge of the truth, **which accords with godliness**, in hope of eternal life, which God, who never lies, promised before the ages began!\" St John Chrysostom pauses over that link: genuine Orthodox truth is never abstract trivia that leaves your character unchanged—real truth always produces *godliness*, holiness, and steady hope in the God who cannot lie!\n\n**Appointing elders (presbyters/bishops) in every town.** Why did Paul leave Titus in Crete? \"So that you might put what remained into order, and **appoint elders in every town** as I directed you.\" Notice once more the unmistakable sacramental structure of the apostolic Church: parishes do not simply float along without ordained shepherds! And look closely at Paul's portrait of a faithful church leader: above reproach, faithful in marriage, with believing children not open to wildness, \"as God's steward\"—not arrogant, not quick-tempered, not a drunkard, not violent, not greedy for gain, but **hospitable, a lover of good, self-controlled, upright, holy, and disciplined**, holding firm to the trustworthy word as taught so he can both encourage others in healthy doctrine and gently refute those who contradict it!\n\n**Exposing empty religion on Crete.** Crete had a notorious ancient reputation for rough speech and tall tales—Paul even quotes Crete's own sixth-century BC poet Epimenides (\"Cretans are always liars, evil beasts, lazy gluttons\") not to insult an ethnicity, as St John Chrysostom clarifies, but to show why stubborn troublemakers there who were upsetting whole families \"for shameful gain\" needed crisp, firm correction so they might become \"*sound [healthy] in the faith*\"!\n\n**\"To the pure, all things are pure.\"** Against legalists obsessing over Jewish myths and human taboos about food and ritual defilement, Paul lays down a luminous principle: \"**To the pure, all things are pure, but to the defiled and unbelieving, nothing is pure; but both their minds and their consciences are defiled.**\" St Theophylact of Ochrid explains that evil does not lurk inside God's good created food or world—defilement springs from a corrupt, unbelieving heart! And look at Paul's haunting final diagnosis of fake religion: \"They profess to know God, but they deny Him by their works.\" Orthodox faith never divorces confession from action: knowing the God who never lies must shine out in pure hearts, honest speech, and faithful deeds!\n\n**Building healthy churches on purified hearts.** St Basil the Great reminds us that Paul's instructions to Titus on Crete remain a timeless blueprint for every parish today: sound leadership begins with transparent character at home and in the community, and sound doctrine always shows its authenticity by healing minds, cleansing consciences, and producing humble, consistent good works rather than empty religious noise.\n\n**Living it.** Ask yourself honestly whether your daily actions match your Sunday Creed. Professing God with your lips while denying Him in how you treat your parents, classmates, or workmates is the very hypocrisy Paul warns against.\n\n**Everyday example.** You can spot verse 15 in real life instantly: some people twist every innocent remark into a dirty joke or assume everyone else has selfish motives, because that is what lives inside their own heart. Guard your mind — what you watch, listen to, and laugh at — so your conscience stays clean and clear.",
+        "mk": "**Вистина што води кон побожност.** Павле му пишува на Тит, својот верен соработник кого го оставил на островот Крит. Уште во првата реченица Павле ги поврзува правото верување и правиот живот: познанието на вистината што води кон побожност, во надеж на вечниот живот што го ветил Бог, Кој не лаже. Вистината никогаш не е празна теорија; таа го менува начинот на кој живееш.\n\n**Воспоставување црковен ред.** Тит има јасна апостолска задача: да го доуреди она што недостига и да постави презвитери по сите градови. Нивните особини се исти како во Првото до Тимотеј: непорочни, верни во семејството, како Божји управители — не самоволни, не гневливи, не пијаници, не насилни, не лакоми за нечесна добивка, туку гостољубиви, доброљубиви, трезвени, праведни, свети, воздржани и цврсти во верното слово на учењето. Црковниот пастир е управител, не сопственик; тој му служи на Божјиот дом со кротост и јасна вера.\n\n**Разоткривање на празната вера.** Крит имал суров углед во антиката, па Павле дури цитира еден критски поет за слабостите на тамошната култура. Таму се вовлекле лажни учители што разурнувале цели домови за нечесна добивка. Павле завршува со две продорни реченици. Прво: за чистите сè е чисто, а за осквернетите и неверните ништо не е чисто, зашто им се осквернети и умот и совеста. Второ, најтажниот опис на лицемерието: исповедаат дека Го познаваат Бога, а со делата Го одрекуваат.\n\n**Светите Отци за чистотата на срцето.** Во втората и третата Беседа на Посланието до Тит, Св. Јован Златоуст објаснува дека Павле го нарекува епископот „Божји управител“ за секој пастир да памети дека парохијата не е негова сопственост, туку му припаѓа на Христос. Блажениот Теофилакт Охридски додава дека гревот го изобличува самото око на умот: чистото срце насекаде ја гледа Божјата добрина, а расипаното срце насекаде гледа сомнеж и валканост.\n\n**Вистина што навистина раѓа побожност.** Павле му пишува на Тит, своето „вистинско чедо по заедничката вера“, кого го оставил на островот Крит за да ги уреди младите цркви. Погледнете како Павле ја опишува христијанската вистина уште во поздравот: „познанието на вистината, **која е според побожноста**, во надеж на вечен живот, што го вети пред вечните времиња Бог Кој не лаже!“ Свети Јован Златоуст нагласува: вистинското православно учење никогаш не е сува теорија што го остава срцето непроменето — вистината секогаш раѓа побожност, светост и цврста надеж во Бога!\n\n**Поставување презвитери (свештеници и епископи) во секој град.** Зошто Павле го оставил Тит на Крит? „За да го довршиш недоуреденото и да **поставиш презвитери во секој град**, како што ти заповедав.“ Во апостолската Црква ниедна парохија не останува без ракоположени пастири! А каков треба да биде Божјиот домоуправител? Непорочен, верен во бракот, не самоволен, не гневлив, не пијаница, не тепач, не алчен за нечесна добивка, туку **гостољубив, доброљубив, целомудрен, праведен, побожен, воздржан**, цврсто држејќи се за верното слово според учењето, за да може да поучува во здравото учење и да ги изобличува оние што се противат!\n\n**Разобличување на празната религиозност.** На Крит некои непокорни празнословци ги збунувале цели семејства „заради срамна печалба“, па Павле му вели на Тит одлучно да ги укори — не од лутина, забележува Златоуст, туку за да „бидат *здрави во верата*“!\n\n**„За чистите сè е чисто.“** Наспроти човечките заповеди и суеверни забрани, Павле поставува светло начело: „**За чистите сè е чисто; а за осквернетите и неверните ништо не е чисто, туку им се осквернети и умот и совеста.**“ Свети Теофилакт Охридски објаснува дека злото не се крие во Божјата добра творба, туку во расипаното срце! И најстрашната дијагноза на лажната вера гласи: „Тие тврдат дека Го познаваат Бога, но со своите дела се одрекуваат од Него.“\n\n**Единство на верата и животот во Црквата.** Вистинската православна вера никогаш не ги разделува зборовите од делата: кога срцето и совеста се очистени преку покајание и благодат, нашиот живот станува чисто огледало на Божјата добрина и вистина. Свети Василиј Велики додава дека овие Павлови поуки до Тит се вечен образец за секоја парохија: здравата црква расте кога нејзините пастири се непорочни и гостољубиви, а верниците ја сведочат својата вера не со празни зборови, туку со чисти дела на љубов и правда.\n\n**Како да се живее.** Прашај се искрено дали твоите секојдневни дела се согласуваат со твојот неделен Символ на верата. Да Го исповедаш Бога со устата, а да Го одрекуваш со односот кон родителите, колегите или пријателите е токму лицемерието против кое предупредува Павле.\n\n**Пример од секојдневието.** Петнаесеттиот стих се гледа секој ден: некои луѓе секоја обична реченица ја претвораат во нечиста шега или мислат дека сите имаат себични мотиви, затоа што тоа живее во нивното срце. Чувај го својот ум — што гледаш, слушаш и на што се смееш — за совеста да ти остане чиста и бистра."
+      },
+      "think": {
+        "en": "Where in your life is there the biggest gap between what you profess about God and how you act during the week, and what one step can close that gap?",
+        "mk": "Каде во твојот живот е најголемиот јаз меѓу она што го исповедаш за Бога и начинот на кој постапуваш во текот на неделата, и кој еден чекор може да го затвори тој јаз?"
+      }
+    },
+    {
+      "id": "TIT-2-1",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 1
+      },
+      "end": {
+        "c": 2,
+        "v": 15
+      },
+      "reference": {
+        "en": "Titus 2:1–15",
+        "mk": "Тит 2,1–15"
+      },
+      "heading": {
+        "en": "Sound Doctrine and the Grace of God",
+        "mk": "Здравото учење и Божјата благодат"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "en": "But say the things which fit sound doctrine,",
+          "mk": "А ти, пак, зборувај го она што се согласува со здравото учење."
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "en": "that older men should be temperate, sensible, sober minded, sound in faith, in love, and in perseverance,",
+          "mk": "Старците да бидат трезвени, целомудрени, чисти, здрави во верата, во љубовта, во трпението;"
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "en": "and that older women likewise be reverent in behavior, not slanderers nor enslaved to much wine, teachers of that which is good,",
+          "mk": "старичките, исто така, да живеат како што им прилега на светии – да не клеветат, да не се предаваат на многу вино, да учат за добро,"
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "en": "that they may train the young wives to love their husbands, to love their children,",
+          "mk": "за да ги вразумуваат невестите да ги сакаат мажите свои и децата свои;"
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "en": "to be sober minded, chaste, workers at home, kind, being in subjection to their own husbands, that God’s word may not be blasphemed.",
+          "mk": "да бидат целомудрени, чисти, добри домаќинки, благи, покорни на своите мажи, та да не се хули словото Божјо."
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "en": "Likewise, exhort the younger men to be sober minded.",
+          "mk": "Исто така, советувај ги младежите да бидат чесни,"
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "en": "In all things show yourself an example of good works. In your teaching, show integrity, seriousness, incorruptibility,",
+          "mk": "а во сѐ претстави се сам како образец за добри дела, покажувајќи чистота во учењето, нерасипаност, чесност:"
+        },
+        {
+          "c": 2,
+          "v": 8,
+          "en": "and soundness of speech that can’t be condemned, that he who opposes you may be ashamed, having no evil thing to say about us.",
+          "mk": "слово здраво, без укор, та да се посрами противникот, бидејќи не ќе има да рече ништо лошо за нас."
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "en": "Exhort servants to be in subjection to their own masters and to be well-pleasing in all things, not contradicting,",
+          "mk": "Советувај ги слугите да ги слушаат своите господари, да им угодуваат во сѐ, не противречејќи им;"
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "en": "not stealing, but showing all good fidelity, that they may adorn the doctrine of God, our Savior, in all things.",
+          "mk": "да не крадат, туку во сѐ да покажуваат добра вера, та науката на нашиот Спасител, Бог, да ја украсуваат во сѐ."
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "en": "For the grace of God has appeared, bringing salvation to all men,",
+          "mk": "Бидејќи се јави Божјата благодат, спасителна за сите луѓе."
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "en": "instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;",
+          "mk": "Таа нѐ учи да ги отфрлиме нечесноста и похотите од овој свет, чесно, праведно и побожно да поживееме во овој век,"
+        },
+        {
+          "c": 2,
+          "v": 13,
+          "en": "looking for the blessed hope and appearing of the glory of our great God and Savior, Jesus Christ,",
+          "mk": "да чекаме да се исполни блажената надеж и да се јави славата на великиот Бог и Спасител, нашиот Исус Христос,"
+        },
+        {
+          "c": 2,
+          "v": 14,
+          "en": "who gave himself for us, that he might redeem us from all iniquity and purify for himself a people for his own possession, zealous for good works.",
+          "mk": "Кој се даде самиот Себе за нас, за да нѐ избави од секакво беззаконие и да нѐ очисти, та да Му бидеме народ избран, ревносен кон добри дела."
+        },
+        {
+          "c": 2,
+          "v": 15,
+          "en": "Say these things and exhort and reprove with all authority. Let no one despise you.",
+          "mk": "Ова зборувај го, советувај и изобличувај со полна власт; никој да не те презира."
+        }
+      ],
+      "commentary": {
+        "en": "**Every generation has a calling.** Paul paints a beautiful portrait of a healthy Orthodox parish where every age group strengthens the others. Older men are called to be “sober, reverent, temperate, sound in faith, in love, in patience.” Older women are called to live with reverence, refuse gossip, and mentor younger women in loving their families and building peaceful homes. Then Paul speaks straight to young men — and to young Titus himself: “exhort the young men to be sober-minded, in all things showing yourself to be a pattern of good works; in doctrine showing integrity, reverence, incorruptibility, sound speech that cannot be condemned.” Notice that word “sober-minded” (sophron) appears across almost every group in this chapter: clear-headed self-control is the spine of Christian maturity.\n\n**Adorning the Gospel.** Even Christian servants working in ordinary, difficult households can live with such honesty and faithfulness (“not answering back, not pilfering, but showing all good fidelity”) that they “adorn the doctrine of God our Savior in all things.” Think of that word “adorn” (kosmeo — the root of “cosmetics”): your everyday reliability and honesty make the Orthodox faith look radiant and attractive to people watching you!\n\n**Grace is a teacher.** Why should Christians live like this? Not to impress neighbours or earn points with God, but because of what has already happened in Christ: “For the grace of God that brings salvation has appeared to all men, teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly in the present age, looking for the blessed hope and glorious appearing of our great God and Savior Jesus Christ.” Look at two huge truths packed into those lines. First, grace is not an excuse to sin — grace **teaches** and trains us to say no to destructive passions and yes to holiness! Second, verse 13 is one of the clearest declarations of Christ’s divinity in the whole New Testament: “our great God and Savior Jesus Christ”, who gave Himself to purify us as His own special people, “zealous for good works.”\n\n**The Fathers on grace as teacher and Christ as God.** In his fifth Homily on Titus, St John Chrysostom highlights verse 13 as unmistakable proof that Jesus Christ is truly God — one and the same “great God and Savior” — and explains that God’s grace does not merely forgive past sins, it actively reshapes our desires so we become eager to do good. St Nikolai Velimirovich observes that a Christian whose life is clean and generous preaches a louder sermon without speaking a word than a hypocrite who shouts from a rooftop.\n\n**Every single generation has a sacred calling.** Chapter two is one of the warmest intergenerational portraits in the entire Bible! Rather than treating Christianity as only for monks or elders, Paul walks through *every* age group in the parish so everyone knows how to live \"what accords with sound [healthy] doctrine.\" **Older men** are called to be sober-minded, dignified, self-controlled, and sound in faith, love, and steadfastness—anchoring the church with calm wisdom! **Older women** are called to be reverent, not slanderers or enslaved to wine, teaching what is good and gently mentoring **younger women** to love their husbands and children, to be self-controlled, pure, and kind! **Young men**—like Timothy and Titus—are urged to be self-controlled, while Titus himself sets a living example of good works, integrity, and healthy speech that silences critics. Even **enslaved household servants** are given astonishing spiritual dignity: by working honestly without stealing or talking back, \"**in everything they may adorn the doctrine of God our Saviour!**\" St John Chrysostom marvels at that verb—*adorn* (*kosmosin*, like setting a jewel in a golden crown!): an ordinary believer's honesty, warmth, and patience literally makes the Gospel look breathtakingly beautiful to a watching world!\n\n**Grace is not a lazy excuse—grace is our *Teacher*!** Then Paul unveils the radiant theological engine behind all these virtues—a passage the Orthodox Church reads every single year at the **Feast of Theophany (Epiphany)**! \"**For the grace of God has appeared, bringing salvation for all people, *training [teaching]* us to renounce ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age!**\" Look at that wonderful Greek verb *paideuousa* (\"training/educating like a loving tutor\")! St John Chrysostom and St Cyril of Alexandria point out that grace never whispers \"relax and keep sinning, you're forgiven anyway!\"; rather, the grace of Christ actively *trains* and heals us—teaching us to say \"No!\" to empty passions and \"Yes!\" to self-control, fairness, and godliness right now!\n\n**Waiting for our Great God and Saviour Jesus Christ.** Look at the thunderous confession of Christ's full divinity that follows: \"**waiting for our blessed hope, the appearing of the glory of our great God and Saviour Jesus Christ**, who gave Himself for us to redeem us from all lawlessness and to purify for Himself a people for His own possession who are **zealous for good works!**\" St John Chrysostom and St Athanasius the Great emphasize the crystal-clear Greek grammar here: *one single Person*—Jesus Christ—is explicitly called \"**our great God and Saviour**\"! Redeemed by His self-giving Cross, we are purified into His own treasured family, burning with joyful zeal for good works!\n\n**Every believer adorning the Gospel with daily grace.** St John Chrysostom observes how uplifting it is that Paul includes older men, older women, young mothers, young men, and household workers alike: no stage of life is too small or too ordinary to make the teaching of our great God and Saviour Jesus Christ shine brightly through self-control, warmth, honesty, and joyful zeal for good works.\n\n**Living it.** The Orthodox Church reads Titus 2:11–14 on the Great Feast of Theophany (Epiphany, 6/19 January), celebrating the day “the grace of God that brings salvation has appeared to all men” at Christ’s baptism in the Jordan!\n\n**Everyday example.** At your part-time job, university placement, or family business, you “adorn” the Gospel in tiny moments: showing up on time, not cutting corners when the manager isn’t looking, refusing to steal supplies or gossip about co-workers, and speaking cleanly. People notice integrity long before they ever ask about theology.",
+        "mk": "**Секое поколение има свој повик.** Павле црта прекрасна слика на здрава православна парохија каде секое поколение ги зајакнува другите. Постарите мажи се повикани на трезвеност, достоинство, вера, љубов и трпение; постарите жени на чесно однесување без клеветење и на поучување на помладите жени да ги љубат своите семејства и да градат мирни домови. А потоа Павле им се обраќа директно на младите мажи и на самиот Тит: да бидат трезвени и целомудрени, пример во добри дела, со искрено и здраво слово. Трезвеноста и самоконтролата се столбот на христијанската зрелост.\n\n**Украсување на Евангелието.** Дури и слугите во обичните, тешки секојдневни околности, кога работат чесно, без крадење и без дрскост, го „украсуваат учењето на нашиот Спасител Бог во сè“. Твојата секојдневна чесност и доверливост ја прават православната вера привлечна и сјајна пред очите на луѓето околу тебе!\n\n**Благодатта е учител.** Зошто христијаните треба да живеат вака? Не за да импресионираат некого, туку затоа што се јави спасоносната Божја благодат за сите луѓе, поучувајќи нè да се откажеме од безбожноста и светските похоти и да живееме трезвено, праведно и побожно во овој век, чекајќи ја блажената надеж и славното јавување на нашиот велик Бог и Спасител Исус Христос. Овде стојат две огромни вистини: благодатта не е изговор за грев, туку нè **воспитува** за светост; и 13-тиот стих е едно од најјасните исповедања на Христовото божество во Новиот Завет — „нашиот велик Бог и Спасител Исус Христос“.\n\n**Светите Отци за благодатта и Христовото божество.** Во петтата Беседа на Посланието до Тит, Св. Јован Златоуст го истакнува 13-тиот стих како непобитен доказ дека Исус Христос е вистински Бог, и објаснува дека Божјата благодат не само што ги простува минатите гревови, туку ги преобразува нашите желби за да станеме ревносни за добри дела. Св. Николај Велимировиќ вели дека христијанинот чиј живот е чист и великодушен проповеда погласно без збор отколку лицемер што вика од покрив.\n\n**Секоја генерација има свој свет повик во Црквата.** Второто поглавје дава прекрасна слика како целата парохија живее според „здравото учење“. **Постарите мажи** се повикани да бидат трезвени, чесни, целомудрени, здрави во верата, љубовта и трпението! **Постарите жени** да бидат достоинствени, не клеветнички, учителки на доброто, кои со нежност ги советуваат **помладите жени** да ги љубат своите мажи и деца и да бидат чисти и добри! **Младите мажи** да бидат целомудрени, а самиот Тит да биде жив пример за добри дела и здрав збор. Па дури и **слугите** добиваат восхитувачко достоинство: со својата чесност и верност тие „**во сè го украсуваат учењето на нашиот Спасител Бог**“! Свети Јован Златоуст се восхитува на глаголот *украсуваат* — како скапоцен камен во круна: чесниот, кроток живот на секој обичен верник го прави Евангелието неодоливо убаво пред светот!\n\n**Благодатта не е изговор за мрзливост — благодатта е наш *Учител*!** Потоа следи блескавиот дел што Православната Црква го чита секоја година на **Богојавление**: „**Зашто се јави Божјата благодат, спасителна за сите луѓе, која нè *поучува* да се одречеме од безбожноста и од световните похоти, и да живееме целомудрено, праведно и побожно во сегашниот век!**“ Свети Јован Златоуст и Свети Кирил Александриски истакнуваат дека благодатта никогаш не нè успива во гревот, туку нè воспитува како љубезен учител да растеме во воздржаност, правда и побожност!\n\n**Очекувајќи Го нашиот велик Бог и Спасител Исус Христос.** Погледнете го јасното исповедање на Христовата божественост: „**очекувајќи ја блажената надеж и славното јавување на великиот Бог и наш Спасител Исус Христос**, Кој се даде Себеси за нас, за да нè избави од секое беззаконие и да си очисти за Себе народ избран, **ревносен за добри дела!**“ Свети Атанасиј Велики и Златоуст нагласуваат дека Исус Христос овде директно е наречен „**великиот Бог и наш Спасител**“!\n\n**Народ избран и ревносен за доброто.** Искупени со Неговата жртва на Крстот, сите генерации во Црквата — стари и млади — заедно Го чекаат славното јавување на Христа, украсувајќи го Евангелието со радосна ревност за секое добро дело. Свети Јован Златоуст нагласува колку е охрабрувачко тоа што ниту една возраст и ниту една обична служба не е премала за да ја прослави Божјата благодат: преку воздржаноста, чесноста и љубовта, секој верник го прави Евангелието живо и привлечно за целиот свет.\n\n**Како да се живее.** Православната Црква го чита токму овој дел (Тит 2,11–14) на големиот празник Богојавление (Водици), славејќи го денот кога „се јави спасоносната Божја благодат за сите луѓе“ при Христовото крштевање во Јордан!\n\n**Пример од секојдневието.** На твојата работа, факултет или во семејството го „украсуваш“ Евангелието во мали нешта: да доаѓаш навреме, да не забушаваш кога никој не гледа, да не озборуваш колеги и да зборуваш чисто. Луѓето ја забележуваат чесноста многу пред да прашаат за богословие."
+      },
+      "think": {
+        "en": "In your everyday work, studies, or home life, what is one practical habit that would “adorn the doctrine of God our Savior” for the people watching you?",
+        "mk": "Во твојата секојдневна работа, учење или домашен живот, која една практична навика би го „украсила учењето на нашиот Спасител Бог“ пред луѓето што те гледаат?"
+      }
+    },
+    {
+      "id": "TIT-3-1",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 1
+      },
+      "end": {
+        "c": 3,
+        "v": 8
+      },
+      "reference": {
+        "en": "Titus 3:1–8",
+        "mk": "Тит 3,1–8"
+      },
+      "heading": {
+        "en": "Saved by Mercy and the Washing of Regeneration",
+        "mk": "Спасени по милост преку бањата на преродувањето"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 1,
+          "en": "Remind them to be in subjection to rulers and to authorities, to be obedient, to be ready for every good work,",
+          "mk": "Напомнувај им да се покоруваат на началствата и властите, да бидат готови за секое добро дело,"
+        },
+        {
+          "c": 3,
+          "v": 2,
+          "en": "to speak evil of no one, not to be contentious, to be gentle, showing all humility toward all men.",
+          "mk": "никого да не хулат, да не се караат, туку да бидат мирни, и да покажуваат секаква кроткост кон сите луѓе."
+        },
+        {
+          "c": 3,
+          "v": 3,
+          "en": "For we were also once foolish, disobedient, deceived, serving various lusts and pleasures, living in malice and envy, hateful, and hating one another.",
+          "mk": "Бидејќи и ние некогаш бевме неразумни, непокорни, заблудени, бевме робови на желби и на разни сладострастија, живеевме во злоба и завист, бевме одвратни, се мразевме еден со друг."
+        },
+        {
+          "c": 3,
+          "v": 4,
+          "en": "But when the kindness of God our Savior and his love toward mankind appeared,",
+          "mk": "А кога се јави добротата и човекољубието на нашиот Спасител, Бог,"
+        },
+        {
+          "c": 3,
+          "v": 5,
+          "en": "not by works of righteousness which we did ourselves, but according to his mercy, he saved us through the washing of regeneration and renewing by the Holy Spirit,",
+          "mk": "Тој нѐ спаси, но не според извршените од нас праведни дела, туку по Својата милост, преку бањата на преродување – и обновувањето од Светиот Дух,"
+        },
+        {
+          "c": 3,
+          "v": 6,
+          "en": "whom he poured out on us richly through Jesus Christ our Savior;",
+          "mk": "Кого изобилно Го излеа на нас преку Исус Христос, нашиот Спасител,"
+        },
+        {
+          "c": 3,
+          "v": 7,
+          "en": "that being justified by his grace, we might be made heirs according to the hope of eternal life.",
+          "mk": "та оправдани со Неговата благодат да станеме по надеж наследници на вечниот живот."
+        },
+        {
+          "c": 3,
+          "v": 8,
+          "en": "This saying is faithful, and concerning these things I desire that you insist confidently, so that those who have believed God may be careful to maintain good works. These things are good and profitable to men;",
+          "mk": "Верни се тие зборови; и јас сакам да го утврдуваш тоа, та оние што поверувале во Бога, да се трудат и да се грижат за добри дела: ова е полезно и добро за луѓето."
+        }
+      ],
+      "commentary": {
+        "en": "**Gentle citizens who remember where they came from.** Paul reminds the Cretan Christians how to live in wider society: obey lawful authorities, be ready for every good work, “speak evil of no one, to be peaceable, gentle, showing all humility to all men.” Why should Christians be humble and patient even with difficult, unbelieving neighbours? Because we must never forget what we ourselves were without Christ: “For we ourselves were also once foolish, disobedient, deceived, serving various lusts and pleasures, living in malice and envy, hateful and hating one another.” Remembering our own need for mercy kills self-righteousness on the spot.\n\n**Saved by mercy through Baptism and the Spirit.** Here is one of the grandest summaries of Orthodox salvation in the entire New Testament: “But when the kindness and the love of God our Savior toward man appeared, not by works of righteousness which we have done, but according to His mercy He saved us, through the washing of regeneration and renewing of the Holy Spirit, whom He poured out on us abundantly through Jesus Christ our Savior, that having been justified by His grace we should become heirs according to the hope of eternal life.” Notice every single piece! First, God’s motive is **philanthropia** (“love... toward man” — the very word Orthodox liturgies repeat when calling Christ “Lover of mankind”). Second, we cannot earn salvation by our own resume (“not by works of righteousness which we have done, but according to His mercy”). Third, HOW does Christ apply that saving mercy to us? Through the sacraments of Christian initiation: “the washing of regeneration” (Holy Baptism) and “renewing of the Holy Spirit” (Chrismation, the outpouring of the Spirit)!\n\n**Good works as the fruit of grace.** Immediately after saying we are not saved by our own works, Paul adds: “those who have believed in God should be careful to maintain good works.” There is zero contradiction: good works do not buy God’s mercy — they are the joyful, living fruit of a heart reborn by His mercy.\n\n**The Fathers on Baptism and God’s love for mankind.** In his fifth Homily on Titus, St John Chrysostom says that Baptism is not a mere outward symbol; Paul literally calls it “the washing of regeneration” because the Holy Spirit truly washes away sin and gives us new birth as God’s heirs. Blessed Theophylact of Ohrid adds that calling God “Lover of mankind” reminds us that even our repentance is made possible by His initiative of mercy.\n\n**Gentle citizens who never forget where they came from.** Chapter three opens with practical wisdom for living peacefully inside a largely non-Christian society: remind believers to respect lawful authorities, to be ready for every good work, \"to speak evil of no one, to avoid quarrelling, to be gentle, and to **show perfect courtesy [meekness] toward all people**.\" Why should Christians never look down their noses at non-believers or harsh neighbours? Paul immediately humbles every proud heart: \"**For we ourselves were once foolish, disobedient, led astray, slaves to various passions and pleasures, passing our days in malice and envy, hated by others and hating one another!**\" St John Chrysostom notes the healing power of remembering our own past weakness: when you remember that you too were a lost sinner rescued purely by mercy, arrogance melts away and genuine compassion for everyone takes its place!\n\n**Saved by God's *philanthropia* through the Washing of Regeneration.** Then comes one of the most radiant baptismal passages in the entire New Testament—also chanted at **Theophany** and in Orthodox liturgical prayers! \"**But when the goodness and loving-kindness [*philanthropia*—literally 'love for mankind'!] of God our Saviour appeared, He saved us, not because of works done by us in righteousness, but according to His own mercy, by the washing of regeneration and renewal of the Holy Spirit, whom He poured out on us richly through Jesus Christ our Saviour!**\" Pause over that beloved Orthodox word—*philanthropia*! In almost every single prayer of the Divine Liturgy, we call God *Philanthropos* (\"Lover of Mankind\")! Notice too the unmistakable sacramental realism of \"**the washing of regeneration and renewal of the Holy Spirit**\": St John Chrysostom, St Cyril of Jerusalem, and St John of Damascus all recognize right here the Holy Mystery of **Baptism and Chrismation**! Baptism is not an empty symbol; it is the real spiritual bath of rebirth where the Father pours out the Holy Spirit richly upon us through Jesus Christ our Saviour, justifying us by His grace so that we become heirs of eternal life!\n\n**Careful to devote ourselves to good works.** Notice how seamlessly Paul joins free mercy with active, loving obedience! Right after insisting we are saved *not* by our own righteous works but by God's mercy, Paul adds: \"The saying is trustworthy, and I want you to insist on these things, **so that those who have believed in God may be careful to devote themselves to good works. These things are excellent and profitable for people.**\" St Theophylact of Ochrid loves this Orthodox balance: God's mercy rescues us freely at the font, and grateful believers immediately pour out that new life in practical, helpful good deeds that bless our neighbours and glorify our Lover of Mankind!\n\n**Living out our baptismal rebirth with gentle humility.** St Cyril of Jerusalem reminds us that every time we treat a difficult neighbour with courtesy instead of bitterness, we are living out the renewal of the Holy Spirit poured richly upon us at Baptism—reflecting the boundless *philanthropia* of our God and Saviour who rescued us purely by mercy and called us to overflow with helpful good works.\n\n**Living it.** Remember your own Baptism and Chrismation — not as a baby photo in a family album, but as the moment God poured out His Spirit on you and made you an heir of eternal life. When you feel tempted to look down on someone else’s sins, re-read verse 3 and replace pride with humility and compassion.\n\n**Everyday example.** It is easy to feel morally superior when you see classmates making messy choices, or to fall into bitter online arguments. Paul brings us back down to earth: we are not saved because we are smarter or cleaner than everyone else; we are saved purely by God’s mercy. Let that humility make you the kindest, most peaceable person in the room.",
+        "mk": "**Кротки граѓани што паметат од каде дошле.** Павле ги потсетува христијаните на Крит како да живеат во општеството: да ги почитуваат властите, да бидат подготвени за секое добро дело, никого да не хулат, да не се караат, туку да бидат кротки и да покажуваат секакво смирение кон сите луѓе. Зошто? Зашто никогаш не смееме да заборавиме какви бевме без Христос — и самите некогаш бевме неразумни, непокорни, заблудени, робови на разни страсти, живеејќи во злоба и завист. Сеќавањето на сопствената потреба од милост веднаш ја убива самоправедноста.\n\n**Спасени по милост преку Крштевањето и Духот.** Тука стои едно од највеличествените резимеа на православното спасение во целиот Нов Завет: кога се јави добрината и човекољубието на нашиот Спасител Бог, Тој нè спаси не по делата на правдата што ги направивме ние, туку по Својата милост — преку бањата на преродувањето и обновувањето од Светиот Дух, Кого обилно Го излеа врз нас преку Исус Христос, за да станеме наследници на вечниот живот. Забележи ги трите столба: Божјото **човекољубие** (збор што го повторуваме на секоја Литургија), спасението по милост а не по заслуга, и Светите Тајни преку кои Христос ни ја дава таа благодат — „бањата на преродувањето“ (Светото Крштевање) и „обновувањето од Светиот Дух“ (Миропомазанието)!\n\n**Добрите дела како плод на благодатта.** Веднаш откако вели дека не сме спасени по сопствени заслуги, Павле додава: оние што поверувале во Бога да се грижат да предничат во добри дела. Нема никаква противречност: добрите дела не ја купуваат Божјата милост — тие се живиот плод на срцето преродено од Неговата милост.\n\n**Светите Отци за Крштевањето и човекољубието.** Во петтата Беседа на Посланието до Тит, Св. Јован Златоуст нагласува дека Крштевањето не е само надворешен симбол; Павле го нарекува „бања на преродувањето“ зашто Светиот Дух навистина ги мие гревовите и ни дава ново раѓање. Блажениот Теофилакт Охридски додава дека Божјото човекољубие е почеток и на самото наше покајание.\n\n**Кротки граѓани што не забораваат од каде дошле.** Третото поглавје започнува со мудра поука како да живееме во мир среде светот: верниците да ги почитуваат законитите власти, да бидат подготвени за секое добро дело, „никого да не хулат, да не се караат, туку да бидат благи и **да покажуваат секаква кротост кон сите луѓе**“. Зошто христијаните никогаш не смеат со гордост да ги гледаат другите од високо? Павле веднаш го смирува секое гордо срце: „**Зашто и ние некогаш бевме неразумни, непокорни, заблудени, робови на разни похоти и уживања, живеејќи во злоба и завист!**“ Свети Јован Златоуст потсетува дека сеќавањето на сопствената слабост ја топи гордоста и раѓа искрено сочувство кон секој човек!\n\n**Спасени по Божјото човекољубие преку бањата на преродувањето.** Потоа следи еден од најсветлите стихови за Светото Крштение, кој се чита и на **Богојавление**: „**Но кога се јави благоста и човекољубието [*филантропија*] на нашиот Спасител Бог, Он нè спаси не поради праведните дела што ги направивме ние, туку по Својата милост, преку бањата на преродувањето и обновувањето од Светиот Дух, Кого богато Го излеа врз нас преку Исуса Христа, нашиот Спасител!**“ На секоја Литургија ние Го нарекуваме Бога *Човекољубец*! Свети Јован Златоуст, Свети Кирил Ерусалимски и Свети Јован Дамаскин овде ја гледаат живата стварност на **Светото Крштение и Миропомазание**: тоа не е празен обред, туку вистинско духовно преродување каде што Отецот го излева Светиот Дух врз нас преку Христа, правејќи нè по благодат наследници на вечниот живот!\n\n**Ревносно посветување на добри дела.** Погледнете колку складно Павле ги спојува бесплатната милост и живите дела на љубовта: „Сакам во ова цврсто да настојуваш, **та оние што поверувале во Бога да се грижат да предничат во добри дела; тоа е добро и полезно за луѓето.**“\n\n**Плодот на благодарноста кон Човекољубецот Бог.** Свети Теофилакт Охридски ја истакнува оваа православна хармонија: Божјата милост бесплатно нè спасува и обновува во крштението, а благодарното срце веднаш го прелева тој нов живот во кротост, мир и конкретни добри дела што ги благословуваат сите луѓе околу нас. Свети Кирил Ерусалимски потсетува дека секојпат кога на грубоста возвраќаме со кротост и милосрдие, ние го живееме обновувањето од Светиот Дух што богато се излеа врз нас при Светото Крштение. Така нашето секојдневие станува благодарен одговор на неизмерното Божјо човекољубие и извор на вистинско добро за сите луѓе околу нас. Преку таква смирена кротост и милосрдие, нашата вера станува светла и полезна за целата заедница.\n\n**Како да се живее.** Сеќавај се на своето Крштевање и Миропомазание — не само како стара фотографија, туку како миг кога Бог Го излеа Својот Дух врз тебе и те направи наследник на вечниот живот. Кога ќе те фати искушение да ги осудуваш другите, прочитај го 3-тиот стих и замени ја гордоста со смирение.\n\n**Пример од секојдневието.** Лесно е да се чувствуваш морално надмоќен кога гледаш како врсниците прават погрешни избори, или да влезеш во огорчени расправии. Павле нè враќа на земја: не сме спасени зашто сме попаметни или подобри од другите, туку чисто по Божјата милост. Нека тоа смирение те направи најкроткиот и најмирољубив човек во просторијата."
+      },
+      "think": {
+        "en": "How does remembering that God saved us “according to His mercy” — not our own achievements — change how you treat people who frustrate you?",
+        "mk": "Како свеста дека Бог нè спасил „по Својата милост“ — а не по наши заслуги — го менува начинот на кој се однесуваш кон луѓето што те нервираат?"
+      }
+    },
+    {
+      "id": "TIT-3-9",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 9
+      },
+      "end": {
+        "c": 3,
+        "v": 15
+      },
+      "reference": {
+        "en": "Titus 3:9–15",
+        "mk": "Тит 3,9–15"
+      },
+      "heading": {
+        "en": "Avoid Foolish Disputes and Do Good",
+        "mk": "Избегнувај празни препирки и прави добро"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 9,
+          "en": "but shun foolish questionings, genealogies, strife, and disputes about the law; for they are unprofitable and vain.",
+          "mk": "А од глупави распрашувања и родословија на племињата, од препирки и расправии, по однос на Законот, клони се, зашто се бесплодни и празни."
+        },
+        {
+          "c": 3,
+          "v": 10,
+          "en": "Avoid a factious man after a first and second warning,",
+          "mk": "Бегај од човек раздорник, откако ќе го посоветуваш еднаш или двапати,"
+        },
+        {
+          "c": 3,
+          "v": 11,
+          "en": "knowing that such a one is perverted and sinful, being self-condemned.",
+          "mk": "знаејќи дека таков човек се изопачил, греши и дека се осудил сам себеси."
+        },
+        {
+          "c": 3,
+          "v": 12,
+          "en": "When I send Artemas to you, or Tychicus, be diligent to come to me to Nicopolis, for I have determined to winter there.",
+          "mk": "Кога ќе ги пратам кај тебе Артем и Тихик, побрзај да дојдеш кај мене во Никопол, зашто решив таму да презимувам."
+        },
+        {
+          "c": 3,
+          "v": 13,
+          "en": "Send Zenas the lawyer and Apollos on their journey speedily, that nothing may be lacking for them.",
+          "mk": "Законикот Зина и Аполос погрижи се да ги приготвиш за пат, така, та да немаат потреба од ништо."
+        },
+        {
+          "c": 3,
+          "v": 14,
+          "en": "Let our people also learn to maintain good works to meet necessary needs, that they may not be unfruitful.",
+          "mk": "И нашите нека се учат да прават добри дела за неопходните потреби, за да не бидат бесплодни."
+        },
+        {
+          "c": 3,
+          "v": 15,
+          "en": "All who are with me greet you. Greet those who love us in faith. Grace be with you all. Amen.",
+          "mk": "Те поздравуваат сите што се со мене. Поздрави ги оние кои нѐ милуваат по вера. Нека биде благодатта со сите вас. Амин!"
+        }
+      ],
+      "commentary": {
+        "en": "**Walking away from divisive arguments.** Paul closes his letter to Titus with sharp, practical parish wisdom. First: “avoid foolish disputes, genealogies, contentions, and strivings about the law; for they are unprofitable and useless.” Not every argument deserves your energy! Second, if someone is deliberately stirring up division and heresy in the church (“a divisive man” — the Greek word is hairetikos, from which we get “heretic”), warn him patiently once, then a second time, and if he still refuses to listen, step back and protect the flock. Notice the patience built into that rule: never write someone off on the first mistake — warn them twice in love — yet do not let stubborn factionalism tear a parish apart.\n\n**Friends on mission and meeting urgent needs.** Paul sends warm travel notes: he plans to winter in Nicopolis (on the western coast of Greece) and asks Titus to send Zenas the lawyer and Apollos on their way well supplied so they “lack nothing.” Then comes Paul’s final takeaway for every ordinary Christian: “And let our people also learn to maintain good works, to meet urgent needs, that they may not be unfruitful.” Real faith does not live only in your head; it notices urgent needs right in front of you and steps in practically. He signs off with warm greetings and his classic blessing: “Grace be with you all. Amen.”\n\n**The Fathers on patience and fruitful love.** In his sixth Homily on Titus, St John Chrysostom explains why Paul says to admonish a divisive person twice before stepping back: we must show real patience and never act in anger, yet once someone proves determined to wreck the peace of the Church, arguing endlessly only feeds their pride. St Justin Popović adds that a Christian life without practical love for people in need is like a tree with lush leaves and zero fruit.\n\n**Walking away from toxic, fruitless arguments.** Paul closes his letter to Titus with crisp, timeless pastoral wisdom about handling divisive people: \"**But avoid foolish controversies, genealogies, dissensions, and quarrels about the law, for they are unprofitable and worthless.**\" St John Chrysostom notes how much spiritual energy gets wasted on petty religious arguments that produce heat instead of light! And what if someone deliberately keeps stirring up division (*hairetikon anthropon*, a factious or heretical troublemaker)? \"After warning him once and then twice, have nothing more to do with him, knowing that such a person is warped and sinful; he is self-condemned.\" Notice the patient mercy built right into that rule: you never write someone off instantly—you admonish them gently *once*, and then *a second time*, giving every chance for repentance! Only when they stubbornly choose division over truth and love do you step back so the parish's peace is protected.\n\n**Practical teamwork—and meeting urgent human needs.** Look at the warm network of friends Paul mentions as he signs off: he plans to send Artemas or Tychicus to relieve Titus so Titus can join Paul for the winter in Nicopolis (on the Adriatic coast of Greece!), and he asks Titus to do his best to speed Zenas the lawyer and Apollos on their journey, \"seeing that they lack nothing.\" Then Paul gives one final, golden summary of practical Christianity: \"**And let our people learn to devote themselves to good works, so as to help cases of urgent need, and not be unfruitful.**\" St Theophylact of Ochrid loves how down-to-earth that closing charge is: healthy Orthodox faith never stays trapped in abstract debates—it keeps its eyes open for real, urgent human needs and bears warm, generous fruit in love, sealed with Paul's parting blessing: \"Grace be with you all.\"\n\n**Choosing fruitful mercy over endless controversies.** St John Chrysostom and St Basil the Great both draw a vivid lesson from the closing lines of Titus: divisive arguments drain a parish's joy and scatter its energy, whereas quiet teamwork, hospitality toward fellow workers like Zenas and Apollos, and practical attention to urgent human needs make the whole Church blossom. When we step away from quarrels and devote ourselves to concrete acts of kindness, our faith stays healthy, peaceful, and richly fruitful in Christ. Indeed, a parish that trades divisive quarrels for steady hospitality and practical care for those in urgent need becomes a living witness of Christ's grace.\n\n**Living it.** Ask your parish priest or youth coordinator if there is an urgent practical need you can help with — a charity drive, visiting someone sick, helping set up for a feast day, or donating to a family in crisis. That is how we stay “fruitful” in Christ.\n\n**Everyday example.** Every group chat and comment thread has at least one person who thrives on stirring up drama and pointless arguments. Verse 9–10 is pure sanity: speak the truth calmly if needed, do not take the bait of endless useless quarrels, and pour your energy instead into practical good works that actually help real human beings.",
+        "mk": "**Далеку од празни расправии и раздори.** Павле го завршува посланието до Тит со остра и практична парохиска мудрост. Прво: избегнувај глупави препирки, родословија и кавги околу законот, зашто се бескорисни и суетни. Не секоја расправа ја заслужува твојата енергија! Второ, ако некој намерно внесува раздор и ерес во Црквата, поучи го трпеливо еднаш, па вторпат, а потоа тргни се за да го заштитиш стадото. Забележи го трпението во ова правило: никого не го отпишуваш веднаш, но не дозволуваш тврдоглав раздор да ја раскине парохијата.\n\n**Соработници и грижа за итните потреби.** Павле испраќа кратки патнички пораки за зимовањето во Никопол и го моли Тит добро да ги испрати законикот Зина и Аполос за ништо да не им недостига. Потоа доаѓа последната порака за сите верници: и нашите нека учат да предничат во добри дела, за да одговорат на итните потреби и да не останат бесплодни. Вистинската вера не живее само во мислите; таа ги забележува конкретните потреби пред себе и помага.\n\n**Светите Отци за трпението и плодната љубов.** Во шестата Беседа на Посланието до Тит, Св. Јован Златоуст објаснува зошто Павле бара да се опомене раздорникот двапати пред да се тргнеме: мора да покажеме трпение без гнев, но кога некој упорно го руши мирот на Црквата, бескрајните кавги само му ја хранат гордоста. Св. Јустин Поповиќ додава дека христијанскиот живот без практична љубов кон ближните во неволја е како дрво со многу лисја, а без плод.\n\n**Одбегнување на празни и штетни расправии.** Павле го затвора писмото до Тит со бистра пастирска мудрост: „**А од глупави прашања, родословија, кавги и расправии за Законот бегај, зашто се некорисни и суетни!**“ Свети Јован Златоуст забележува колку духовна сила се троши залудно на суетни препирки што не носат ниту љубов ниту светлина. А ако некој упорно внесува раздор и ерес во заедницата? „По првото и второто советување, тргај се од него, знаејќи дека таков човек се изопачил и греши, самиот осудувајќи се.“ Забележете го трпението во ова правило: никого не отфрлаш веднаш, туку му даваш две искрени шанси за покајание, па дури потоа го штитиш мирот на заедницата.\n\n**Братска соработка и помош во итни потреби.** Во завршните поздрави Павле спомнува жива мрежа од соработници — Артема, Тихик, законикот Зина и Аполос — молејќи го Тит да ги испрати со сè што им треба, и дава златна завршна порака: „**А нека се учат и нашите да предничат во добри дела за неопходните потреби, за да не бидат бесплодни.**“\n\n**Плодна вера што ги отвора очите за ближниот.** Свети Теофилакт Охридски истакнува колку е жива оваа завршница: вистинската православна вера бега од бесплодни кавги, а срцето и рацете ги држи отворени за реалните потреби на ближните, носејќи тивок и богат плод во благодатта Христова.\n\n**Плодно милосрдие наместо бескрајни препирки.** Свети Јован Златоуст и Свети Василиј Велики извлекуваат јасна поука од крајот на Посланието до Тит: празните расправии ја трошат радоста на парохијата, додека братската соработка, гостољубивоста и брзата помош во итни човечки потреби ја прават Црквата жива и плодна. Кога бегаме од кавги и се посветуваме на добри дела, Божјата благодат обилно почива врз сите нас. Така парохијата што ги заменува празните кавги со братска гостољубивост и реална помош во итните потреби на ближните станува живо сведоштво на Христовата благодат, мир и љубов во светот.\n\n**Како да се живее.** Прашај го свештеникот или парохијата дали има некоја конкретна потреба каде можеш да помогнеш — хуманитарна акција, посета на болен, помош околу празник или поддршка за семејство во криза. Така остануваме плодни во Христос.\n\n**Пример од секојдневието.** Секоја групна порака или интернет дискусија има барем еден човек што живее за драма и бесмислени кавги. Стиховите 9–10 се чисто здравје: кажи ја вистината мирно ако е потребно, не фаќај се на јадицата на бескрајни препирки, и вложи ја енергијата во добри дела што навистина им помагаат на луѓето."
+      },
+      "think": {
+        "en": "What is one “urgent need” in your family, parish, or local community that you could quietly help meet this week instead of wasting energy on pointless arguments?",
+        "mk": "Која е една „итна потреба“ во твоето семејство, парохија или околина на која можеш тивко да одговориш оваа недела, наместо да трошиш енергија на бесмислени расправии?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "St John Chrysostom, Homilies on Titus (NPNF 1st series, vol. 13; New Advent).",
+      "Blessed Theophylact of Ohrid, Explanation of the Epistle to Titus (paraphrased).",
+      "St Nikolai Velimirovich, Homilies and Prologue from Ohrid (paraphrased).",
+      "St Justin Popović, Commentary on the Epistles of St Paul (paraphrased).",
+      "The Divine Liturgy of St John Chrysostom; the Feast of Theophany (6/19 January); the Orthodox service of Baptism and Chrismation."
+    ],
+    "mk": [
+      "Св. Јован Златоуст, Беседи на Посланието до Тит.",
+      "Блажениот Теофилакт Охридски, Толкување на Посланието до Тит (парафразирано).",
+      "Св. Николај Велимировиќ, Охридски пролог и беседи (парафразирано).",
+      "Св. Јустин Поповиќ, Толкување на посланијата на Св. апостол Павле (парафразирано).",
+      "Божествена Литургија на Св. Јован Златоуст; празникот Богојавление (Водици); чинот на Крштевањето и Миропомазанието."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "book": {
+    "code": "2TH",
+    "order": 14,
+    "name": {
+      "en": "2 Thessalonians",
+      "mk": "2 Солунјаните"
+    },
+    "chapters": 3
+  },
+  "intro": {
+    "en": "**Second Thessalonians** was written by St Paul from Corinth only a few months after First Thessalonians (around AD 51–52). Persecution in Thessalonica had grown sharper, and a fresh confusion had arisen: someone — possibly through a forged letter — had convinced parts of the church that the Day of the Lord had already begun. Some believers had panicked, while others had stopped working altogether. Paul writes to steady their hearts. He assures them that God is a righteous Judge who sees their endurance, clarifies the signs that must precede Christ’s return (including the apostasy and the man of sin), commands them to hold fast to the apostolic Traditions handed down both by word and by letter (2:15), and insists on quiet, honest daily work. St John Chrysostom’s five Homilies on Second Thessalonians are the main guide for this commentary.",
+    "mk": "**Второто послание до Солунјаните** Св. апостол Павле го напишал од Коринт само неколку месеци по Првото (околу 51–52 година). Прогонството во Солун се засилило, а се појавила и нова забуна: некој — можеби преку лажно писмо — убедил дел од црквата дека Денот Господов веќе настапил. Некои верници ги фатила паника, а други сосема престанале да работат. Павле пишува за да ги смири и утврди. Ги уверува дека Бог е праведен Судија што го гледа нивното трпение, ги разјаснува знаците што мора да претходат на Христовото доаѓање (вклучително и отстапништвото и човекот на беззаконието), им заповеда цврсто да се држат до апостолските Преданија предадени и со слово и со послание (2,15), и повикува на тивок, чесен секојдневен труд. Главен водич за овој коментар се петте Беседи на Второто послание до Солунјаните од Св. Јован Златоуст."
+  },
+  "sections": [
+    {
+      "id": "2TH-1-1",
+      "chapter": 1,
+      "start": {
+        "c": 1,
+        "v": 1
+      },
+      "end": {
+        "c": 1,
+        "v": 12
+      },
+      "reference": {
+        "en": "2 Thessalonians 1:1–12",
+        "mk": "2 Солунјаните 1,1–12"
+      },
+      "heading": {
+        "en": "Thanksgiving and the Righteous Judgment of God",
+        "mk": "Благодарност и праведниот Божји суд"
+      },
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "en": "Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God our Father and the Lord Jesus Christ:",
+          "mk": "Павле, Силван и Тимотеј до црквата на Солуњаните во Бог Отецот наш и Господ Исус Христос:"
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "en": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
+          "mk": "благодат вам и мир од Бог Отецот наш и Господ Исус Христос!"
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "en": "We are bound to always give thanks to God for you, brothers, even as it is appropriate, because your faith grows exceedingly, and the love of each and every one of you toward one another abounds,",
+          "mk": "Должни сме секогаш да Му благодариме на Бога за вас, браќа, онака како што прилега, затоа што верата ваша необично многу расте, и заемната љубов кај сите вас изобилува,"
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "en": "so that we ourselves boast about you in the assemblies of God for your perseverance and faith in all your persecutions and in the afflictions which you endure.",
+          "mk": "така што ние самите се фалиме со вас во Божјите цркви за вашето трпение и вера и покрај сите прогони и маки, што ги поднесувате:"
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "en": "This is an obvious sign of the righteous judgment of God, to the end that you may be counted worthy of God’s Kingdom, for which you also suffer.",
+          "mk": "тоа е доказ за праведниот Божји суд дека вие ќе се удостоите со царството Божјо за кое страдате."
+        },
+        {
+          "c": 1,
+          "v": 6,
+          "en": "For it is a righteous thing with God to repay affliction to those who afflict you,",
+          "mk": "Бидејќи справедливо е пред Бога да им ги врати маките ваши на оние што ве мачеа,"
+        },
+        {
+          "c": 1,
+          "v": 7,
+          "en": "and to give relief to you who are afflicted with us when the Lord Jesus is revealed from heaven with his mighty angels in flaming fire,",
+          "mk": "а вам, на мачените, да ви возврати спокојство заедно со нас, кога Господ Исус ќе се јави од небото со ангелите на Својата сила,"
+        },
+        {
+          "c": 1,
+          "v": 8,
+          "en": "punishing those who don’t know God, and to those who don’t obey the Good News of our Lord Jesus,",
+          "mk": "во распламнат оган да им се одмаздува на оние кои не Го познаваат Бога, кои не го послушаа Евангелието на нашиот Господ Исус Христос."
+        },
+        {
+          "c": 1,
+          "v": 9,
+          "en": "who will pay the penalty: eternal destruction from the face of the Lord and from the glory of his might,",
+          "mk": "Тие со вечна погибел ќе бидат казнети далеку од лицето на Господ и од славата на Неговата моќ,"
+        },
+        {
+          "c": 1,
+          "v": 10,
+          "en": "when he comes in that day to be glorified in his saints and to be admired among all those who have believed, because our testimony to you was believed.",
+          "mk": "кога ќе дојде Тој за да биде прославен во оној ден сред Своите светии, и да Му се восхитуваат сите оние што поверуваа, а исто така и вие, бидејќи со вера го примивте нашето сведоштво."
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "en": "To this end we also pray always for you that our God may count you worthy of your calling, and fulfill every desire of goodness and work of faith with power,",
+          "mk": "Затоа и се молиме секогаш за вас да ве удостои нашиот Бог за звањето и да ја исполни со сила секоја желба за добрина и секое дело на верата,"
+        },
+        {
+          "c": 1,
+          "v": 12,
+          "en": "that the name of our Lord Jesus may be glorified in you, and you in him, according to the grace of our God and the Lord Jesus Christ.",
+          "mk": "та да се прослави во вас името на нашиот Господ Исус Христос, и вие во Него по благодатта на нашиот Бог и на Господ Исус Христос."
+        }
+      ],
+      "commentary": {
+        "en": "**Growing faith under pressure.** Only a few months after his first letter, Paul writes again from Corinth with Silvanus and Timothy to the young church in Thessalonica. Persecution has not stopped — if anything, it has intensified. Yet instead of collapsing, the Thessalonians are thriving: “your faith grows exceedingly, and the love of every one of you all abounds toward each other.” Paul even boasts about their endurance to other churches. Suffering does not automatically make people bitter; when met with Christ, it deepens faith and knits a parish together.\n\n**God’s justice is not blind.** When good people suffer and bullies seem to win, the natural question is: does God even care? Paul insists that their endurance is “manifest evidence of the righteous judgment of God, that you may be counted worthy of the kingdom of God, for which you also suffer.” God sees every injustice. He promises “to give you who are troubled rest with us when the Lord Jesus is revealed from heaven with His mighty angels.” Because justice belongs to God, Christians do not need to take revenge into their own hands.\n\n**Fire, separation, and glory.** Paul uses stark Old Testament imagery: Christ comes “in flaming fire taking vengeance on those who do not know God, and on those who do not obey the gospel of our Lord Jesus Christ.” The punishment is “everlasting destruction from the presence of the Lord and from the glory of His power.” In Orthodox theology, hell is not a torture chamber God invents out of spite; it is the tragic self-exclusion of a soul that has refused God’s love and therefore experiences His blinding presence as fire rather than warmth. For those who love Him, the very same Day is pure joy, when He comes “to be glorified in His saints and to be admired among all those who believe.”\n\n**Prayer for a worthy life.** Paul ends the chapter by praying that God will “fulfill all the good pleasure of His goodness and the work of faith with power, that the name of our Lord Jesus Christ may be glorified in you, and you in Him.” Glory is a two-way street: as Christ shines through our ordinary faithfulness, He shares His own glory with us.\n\n**The Fathers on God’s presence as fire.** In his Homilies on Second Thessalonians, St John Chrysostom emphasises that the greatest pain of the lost is not merely outward suffering, but being cut off from the face of Christ — the very Source of life and joy. St Isaac the Syrian and St Gregory Palamas teach that the river of God’s love and glory is one and the same for all: it is light and bliss to those who have learned to love, and burning sorrow to those who cling to hatred and pride.\n\n**Faith and love growing even stronger under fire.** Shortly after First Thessalonians arrived, Paul heard two things from Thessalonica: first, persecution had grown even heavier, yet the congregation's faith was flourishing amazingly and their love for one another was increasing; second, a rumour—even a forged letter claiming to be from Paul!—had panicked people into thinking the Day of the Lord had already started! Paul opens Second Thessalonians by praising their steadfast endurance so warmly that he \"boasts\" about them across all the churches of God! St John Chrysostom observes a vital spiritual law here: persecution does not crush authentic faith; like gold placed in a furnace, real faith and love grow brighter, purer, and stronger under pressure.\n\n**God's righteous judgment—not petty revenge, but moral justice.** To comfort bruised believers wondering whether evil ever answers for its cruelty, Paul points to \"evidence of the righteous judgment of God\"—that they may be considered worthy of the Kingdom for which they are suffering! Notice how St John Chrysostom and St Theophylact of Ochrid read Paul's solemn words about God repaying affliction to those who afflict the innocent and granting relief (*anesis*—literally loosening a taut bowstring!) to the afflicted when the Lord Jesus is revealed from heaven with His mighty angels in flaming fire. This is not human vindictiveness; it is the unshakeable moral order of a just Creator who refuses to let cruelty, abuse, and stubborn rebellion against the Gospel have the last word in history!\n\n**The fire of God's presence: light to the saints, burning to the impenitent.** Look closely at how Paul describes the destiny of those who stubbornly refuse to know God and obey the Gospel: they suffer \"eternal destruction, away from the presence of the Lord and from the glory of His might,\" while on the exact same Day Christ comes \"to be glorified in His saints, and to be marvelled at among all who have believed.\" St Isaac the Syrian, St Basil the Great, and St John of Damascus offer the profound Orthodox understanding of this \"flaming fire\": God's own uncreated glory and love is *one single fire* filling the age to come! For those who opened their hearts to Christ in repentance and love, that radiant presence is endless joy, warmth, and wonder; for those who permanently hardened themselves in hatred and pride, the very same light of God's presence feels unbearable—which is why Paul calls separation from Christ's face the deepest tragedy of all.\n\n**A prayer for God's grace to finish every good resolve.** Paul closes chapter one with a warm, grounded prayer: \"that our God may make you worthy of His calling and may fulfil every resolve for good and every work of faith by His power, so that the name of our Lord Jesus may be glorified in you, and you in Him, according to the grace of our God and the Lord Jesus Christ.\" Notice that mutual glorification: when ordinary believers walk faithfully in Christ, Christ's name shines through them—and in return, Christ clothes them in His own eternal glory!\n\n**Endurance that reveals the Kingdom today.** St John Chrysostom reminds us that God's righteous judgment does not wait passively in the distant future; even today, every act of patient endurance and growing love under trial is already living proof that the Kingdom of God belongs to those who walk faithfully with Christ, preparing them to marvel in His glory on the Last Day.\n\n**Living it.** In Orthodox prayer, we never gloat over anyone’s condemnation. At every Liturgy we pray for the peace of the whole world and the salvation of all. Knowing that God is the righteous Judge frees us from both panic and vengeance, letting us endure unfairness with dignity and pray even for those who mistreat us.\n\n**Everyday example.** Suppose someone spreads rumours about you at uni or takes credit for your work at your job, and nothing seems to happen to them. Your gut reaction is to get even or obsess over it at 2 a.m. Paul lifts your eyes higher: God sees clearly, nothing is forgotten, and your job is to keep growing in faith and love so that Christ’s name is honoured in how you respond.",
+        "mk": "**Раст на верата под притисок.** Само неколку месеци по првото послание, Павле повторно им пишува од Коринт, заедно со Силуан и Тимотеј, на младите христијани во Солун. Прогонството не престанало — дури и се засилило. Но наместо да се скршат, Солунјаните духовно напредуваат: нивната вера силно расте, а љубовта на секого кон другите се умножува. Павле дури се фали со нивното трпение пред другите цркви. Страдањето не мора да го направи човекот огорчен; кога се носи со Христос, ја продлабочува верата и ја зближува заедницата.\n\n**Божјата правда не е слепа.** Кога добрите страдаат, а насилниците навидум победуваат, природно се прашуваме дали Бог воопшто гледа. Павле уверува дека нивното трпение е знак за праведниот Божји суд, за да се удостојат за Божјото Царство за кое и страдаат. Бог ја гледа секоја неправда и ветува одмор и утеха кога Господ Исус ќе се јави од небото со ангелите на Својата сила. Бидејќи правдата е во Божји раце, христијаните не мораат да се одмаздуваат.\n\n**Оган, одделеност и слава.** Павле користи силни старозаветни слики за Господовото доаѓање во огнен пламен и вечната погибел далеку од лицето на Господа и од славата на Неговата сила. Во православното богословие, пеколот не е мачилиште што Бог го смислил од злоба, туку трагично самоисклучување на душата што ја одбила Божјата љубов, па Неговото присуство го доживува како оган наместо како топлина. За оние што Го љубат, истиот тој Ден е чиста радост, кога Христос ќе се прослави во Своите светии.\n\n**Молитва за достоен живот.** Павле го завршува поглавјето со молитва Бог да го исполни секое добро дело на верата со сила, за да се прослави името на нашиот Господ Исус Христос во нив, и тие во Него. Кога Христос свети преку нашата секојдневна верност, Тој ни ја дарува и Својата слава.\n\n**Светите Отци за Божјото присуство.** Во своите Беседи на Второто послание до Солунјаните, Св. Јован Златоуст нагласува дека најголемата болка на изгубените не е само надворешната мака, туку одделеноста од лицето Христово — самиот Извор на животот и радоста. Св. Исак Сирин и Св. Григориј Палама учат дека реката на Божјата љубов и слава е иста за сите: светлина и блаженство за оние што научиле да љубат, а оган на тага за оние што остануваат во омраза и гордост.\n\n**Вера и љубов што растат уште посилно во искушенијата.** Набрзо по Првото послание, до Павле стигнале две вести од Солун: прво, прогонствата се засилиле, но нивната вера чудесно растела и меѓусебната љубов се умножувала; второ, некои гласини — па дури и лажно писмо потпишано со името на Павле! — ги вознемириле верниците дека Денот Господов веќе настапил! Павле го отвора Второто послание фалејќи се со нивното трпение пред сите Божји цркви. Свети Јован Златоуст забележува дека вистинската вера под притисок не се крши, туку како злато во печка станува уште почиста и посветла.\n\n**Праведниот Божји суд — не одмазда, туку небесна правда.** За да ги утеши ранетите верници, Павле укажува на „праведниот Божји суд“, за да се удостојат за Божјото Царство заради кое страдаат! Златоуст и Свети Теофилакт Охридски објаснуваат дека Божјата правда не е човечка одмаздливост, туку моралната сигурност дека Создателот нема да дозволи насилството и упорното одбивање на Евангелието да го имаат последниот збор — Он ќе им даде спокој и олеснување на страдалните кога Господ Исус ќе се јави од небото со Своите моќни ангели во пламен оган.\n\n**Огнот на Божјото присуство: светлина за светиите, болка за непокајаните.** Павле вели дека оние што упорно одбиваат да Го познаат Бога и да го послушаат Евангелието ќе претрпат вечна погибел „далеку од лицето на Господа и од славата на Неговата моќ“, додека во истиот Ден Христос ќе се прослави во Своите светии и ќе предизвика восхит кај сите верници. Свети Исаак Сирин, Свети Василиј Велики и Свети Јован Дамаскин го објаснуваат ова длабоко православно учење: Божјата несоздадена светлина и љубов е еден ист оган! За срцата отворени во покајание и љубов, таа светлина е вечна радост и топлина; за срцата скаменети во гордост и омраза, истата таа светлина станува неподнослива.\n\n**Молитва за Божјата сила во секоја добра намера.** Павле го затвора поглавјето со топла молитва: Бог да ги удостои за нивниот повик и „со сила да ја исполни секоја добра намера и секое дело на верата, за да се прослави името на нашиот Господ Исус Христос во вас, и вие во Него, по благодатта на нашиот Бог и Господ Исус Христос.“\n\n**Заемно прославување во благодатта Христова.** Кога обичните верници остануваат трпеливи, кротки и верни во искушенијата, Христовото име свети низ нивниот живот — а Христос за возврат ги украсува со Својата вечна небесна слава. Свети Јован Златоуст потсетува дека трпението во неволјите не е залудно: секој чекор на верност, љубов и простување денес нè подготвува со чиста совест и радост да стоиме пред светлото лице на нашиот Господ кога ќе дојде во слава со Своите ангели. Во таа надеж, срцето останува мирно, а името Исусово се прославува во нашиот живот. Така верата и љубовта што растат под притисок стануваат живо сведоштво за Царството Божјо. Нека Господ секогаш нè крепи со Својата благодат и мир во секое искушение.\n\n**Како да се живее.** Во православната молитва никогаш не се ситиме на туѓа осуда. На секоја Литургија се молиме за мир на целиот свет и спасение на сите. Свеста дека Бог е праведен Судија нè ослободува од паника и одмаздољубивост и ни дава сила достоинствено да ја поднесуваме неправдата.\n\n**Пример од секојдневието.** Замисли некој да шири гласини за тебе на факултет или на работа да ги присвои твоите заслуги, а никој да не реагира. Првиот порив е да вратиш со иста мера или да не спиеш од лутина. Павле ти го крева погледот погоре: Бог гледа јасно, ништо не е заборавено, а твојата задача е да растеш во вера и љубов за Христовото име да се прослави преку твојот одговор."
+      },
+      "think": {
+        "en": "When you have been treated unfairly, what helps you trust God’s justice instead of trying to get even yourself?",
+        "mk": "Кога кон тебе постапиле неправедно, што ти помага да ѝ веруваш на Божјата правда наместо сам да бараш одмазда?"
+      }
+    },
+    {
+      "id": "2TH-2-1",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 1
+      },
+      "end": {
+        "c": 2,
+        "v": 12
+      },
+      "reference": {
+        "en": "2 Thessalonians 2:1–12",
+        "mk": "2 Солунјаните 2,1–12"
+      },
+      "heading": {
+        "en": "The Man of Sin and the Coming of Christ",
+        "mk": "Човекот на беззаконието и Христовото доаѓање"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "en": "Now, brothers, concerning the coming of our Lord Jesus Christ and our gathering together to him, we ask you",
+          "mk": "А што се однесува до доаѓањето на нашиот Господ Исус Христос и нашето собирање кај Него, ве молам, браќа,"
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "en": "not to be quickly shaken in your mind or troubled, either by spirit or by word or by letter as if from us, saying that the day of Christ has already come.",
+          "mk": "да не се поколебате лесно во мислите свои и да ве обзема ужас, било поради некој дух, било поради некој збор, или преку послание, небаре како од нас испратено, дека божем веќе настапил Христовиот ден."
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "en": "Let no one deceive you in any way. For it will not be unless the rebellion comes first, and the man of sin is revealed, the son of destruction.",
+          "mk": "Никој да не ве измами на ниеден начин; зашто оној ден нема да настапи додека најнапред не дојде отпаѓање и не се открие Човекот на гревот, Синот на погибелта,"
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "en": "He opposes and exalts himself against all that is called God or that is worshiped, so that he sits as God in the temple of God, setting himself up as God.",
+          "mk": "кој се противи и се превознесува над сѐ што се нарекува Бог или светост, за да седне како бог во Божјиот храм, претставувајќи се себе самиот како Бог."
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "en": "Don’t you remember that when I was still with you, I told you these things?",
+          "mk": "Не помните ли дека уште кога бев кај вас ви зборував за тоа?"
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "en": "Now you know what is restraining him, to the end that he may be revealed in his own season.",
+          "mk": "Сега знаете што го задржа него да се открие во свое време."
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "en": "For the mystery of lawlessness already works. Only there is one who restrains now, until he is taken out of the way.",
+          "mk": "Тајната на беззаконието веќе дејствува, само тоа нема да биде извршено додека не се оттргне оној што ја задржува сега;"
+        },
+        {
+          "c": 2,
+          "v": 8,
+          "en": "Then the lawless one will be revealed, whom the Lord will kill with the breath of his mouth and destroy by the manifestation of his coming;",
+          "mk": "тогаш ќе се открие и беззаконикот, кого што Господ Исус ќе го убие со здивот на устата Своја и преку појавата на Своето доаѓање ќе го истреби."
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "en": "even he whose coming is according to the working of Satan with all power and signs and lying wonders,",
+          "mk": "Доаѓањето на тој беззаконик ќе биде по дејство на сатаната, со секаква сила и знаци и лажни чудеса,"
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "en": "and with all deception of wickedness for those who are being lost, because they didn’t receive the love of the truth, that they might be saved.",
+          "mk": "и со секакво неправедно измамување меѓу оние кои загинуваат, затоа што не ја примиле љубовта на вистината та да би се спасиле."
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "en": "Because of this, God sends them a powerful delusion, that they should believe a lie,",
+          "mk": "И затоа Бог ќе им испрати сила на заблуда за да поверуваат на лагата,"
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "en": "that they all might be judged who didn’t believe the truth, but had pleasure in unrighteousness.",
+          "mk": "та да бидат осудени сите кои не поверуваа во вистината, а ја засакаа неправдата."
+        }
+      ],
+      "commentary": {
+        "en": "**Do not be rattled by rumours.** Panic had broken out in Thessalonica. Someone — either through a fake prophecy, a rumour, or even a forged letter claiming to be from Paul — had told them that the Day of the Lord had already arrived. Paul urges them “not to be soon shaken in mind or troubled”. True Christian spirituality is calm and grounded, never driven by hype or hysteria.\n\n**The apostasy and the man of sin.** Before Christ returns in glory, two dark signs must first appear: a great “falling away” (apostasy — a widespread turning away from truth and faith) and the unveiling of “the man of sin... the son of perdition”, whom the Church calls the Antichrist. He will be a real human figure energized by evil, who “opposes and exalts himself above all that is called God or that is worshiped, so that he sits as God in the temple of God, showing himself that he is God.” The ultimate lie of sin has always been the same since Eden: humanity trying to sit on God’s throne.\n\n**What restrains him — and how he ends.** Paul reminds them of what he taught in person about “what is restraining” this lawless one until his time. Even now, “the mystery of lawlessness is already at work”, quietly corroding the world beneath the surface. Yet evil does not win. Notice how effortlessly Christ finishes the Antichrist: “whom the Lord will consume with the breath of His mouth and destroy with the brightness of His coming.” There is no close fight between good and evil; one breath of Christ’s glory ends the deception forever.\n\n**Why people fall for the lie.** The lawless one comes with “power, signs, and lying wonders” — proving that flashy miracles alone never guarantee something is from God. Why are people deceived? Paul gives a sobering diagnosis: “because they did not receive the love of the truth, that they might be saved.” When people consistently prefer lies and “pleasure in unrighteousness”, God eventually lets them have the delusion they chose.\n\n**The Fathers on the restrainer and the Antichrist.** In his fourth Homily on Second Thessalonians, St John Chrysostom notes that earlier Christians understood the “restrainer” to be either the lawful order of the Roman state (keeping total chaos at bay) or the grace of the Holy Spirit working in the Church. Blessed Theophylact of Ohrid adds that God permits the Antichrist’s brief reign to test who genuinely loves Christ rather than comfort or spectacle. St Justin Popović observes that whenever society removes Christ from the centre and worships human power, technology, or pleasure as god, the “mystery of lawlessness” is already rehearsing its role.\n\n**Steady heads amid end-time rumours and panic.** Now Paul tackles the exact panic that had rattled Thessalonica: \"We ask you, brothers, not to be quickly shaken in mind or alarmed, either by a spirit or a spoken word, or a letter seeming to be from us, to the effect that the day of the Lord has come.\" St John Chrysostom notes how timely this warning remains in every century—especially today when sensational online videos and self-appointed prophets constantly try to whip people into end-times hysteria! Paul's cure for panic is calm, sober apostolic teaching: before Christ returns in glory, two unmistakable events must occur—first, \"the rebellion\" (the great *apostasy*, a widespread falling away from the true Faith), and second, the unveiling of \"the man of lawlessness\" (the Antichrist), the \"son of destruction.\"\n\n**The portrait of the Antichrist—and why he is doomed from the start.** Look closely at how Paul describes this final adversary: he \"opposes and exalts himself against every so-called god or object of worship, so that he takes his seat in the temple of God, proclaiming himself to be God.\" St John Chrysostom, St Cyril of Jerusalem, and St John of Damascus explain that the Antichrist is not Satan incarnate, but a real human figure empowered by Satan with \"all power and false signs and wonders\" and every wicked deception, demanding the worship that belongs to God alone. Yet right before fear can creep in, look at how effortlessly Christ destroys him! There is not even a prolonged battle: \"the Lord Jesus will kill him with the *breath of His mouth* and bring him to nothing by the *appearance of His coming*!\" St John Chrysostom smiles at that image: just as morning sunlight wipes away darkness without breaking a sweat, the mere appearing of Christ in glory instantly shatters the Antichrist's whole illusion!\n\n**What is \"restraining\" him right now?** Paul reminds the Thessalonians of something he had told them in person: \"You know what is restraining him now so that he may be revealed in his time. For the mystery of lawlessness is already at work. Only he who now restrains it will do so until he is out of the way.\" St John Chrysostom and St Theophylact of Ochrid point to two classic Patristic readings of this \"restrainer\": lawful civil order (which in Paul's day meant the Roman state keeping total anarchy at bay) and, even deeper, the restraining grace of the Holy Spirit and the ongoing preaching of the Gospel in the Church until God's appointed hour!\n\n**The surest shield against deception: loving the truth.** Why do some people get swept away by the Antichrist's dazzling counterfeit miracles? Paul gives the exact diagnosis: \"because they refused to *love the truth* and so be saved!\" St Basil the Great notes that merely knowing facts isn't enough—we must *love* the truth, love Christ, and love righteousness! When someone stubbornly rejects truth and delights in unrighteousness, God respects their tragic freedom and allows them to fall for the lie they chose. By contrast, a humble Christian who loves Christ and stays anchored in the Church has nothing whatsoever to fear.\n\n**Living it.** The best protection against deception is not memorising conspiracy charts; it is cultivating “the love of the truth” — knowing Christ deeply through the Gospels, the Liturgy, and a life of repentance. Someone who knows the real currency spots a counterfeit immediately.\n\n**Everyday example.** Every year brings viral claims about secret signs, “miraculous” influencers, or fake apocalyptic deadlines designed to get clicks and fear. Paul’s advice to an 18-year-old is timeless: do not be easily shaken. Test everything by Christ’s humility and truth, stay close to the Church, and remember that evil is on a short leash — Christ wins with a single breath.",
+        "mk": "**Не вознемирувајте се од гласини.** Во Солун избувнала паника. Некој — преку лажно пророштво, гласина или дури фалсификувано писмо во Павлово име — им кажал дека Денот Господов веќе настапил. Павле ги моли да не се колебаат лесно во умот и да не се вознемируваат. Вистинската христијанска духовност е мирна и цврста, никогаш водена од паника и сензации.\n\n**Отстапништвото и човекот на беззаконието.** Пред Христос да се врати во слава, мора прво да се појават два мрачни знака: големото отстапништво од верата и појавата на „човекот на гревот, синот на погибелта“, кого Црквата го нарекува Антихрист. Тој ќе биде реална човечка личност водена од злото, која ќе се воздигне над сè што се нарекува Бог и ќе седне во Божјиот храм, претставувајќи се себеси за Бог. Најголемата лага на гревот отсекогаш била иста од Еден наваму: човекот да се обиде да седне на Божјиот престол.\n\n**Она што го задржува — и неговиот крај.** Павле ги потсетува на она што им го зборувал лично за силата што засега го задржува беззаконикот. Тајната на беззаконието веќе дејствува скришно во светот. Но злото не победува. Погледни со колкава леснотија Христос го уништува Антихристот: Господ Исус ќе го погуби со здивот на Својата уста и ќе го истреби со блесокот на Своето доаѓање. Нема рамноправна битка меѓу доброто и злото; еден здив на Христовата слава засекогаш ја завршува измамата.\n\n**Зошто луѓето паѓаат на лагата.** Беззаконикот ќе дојде со сила, знаци и лажни чуда — доказ дека самите чуда и спектакли не гарантираат дека нешто е од Бога. Зошто луѓето се измамени? Павле дава сериозна дијагноза: затоа што не ја примиле љубовта кон вистината за да се спасат. Кога човекот упорно ја избира лагата и ужива во неправдата, Бог на крајот го остава на заблудата што сам ја одбрал.\n\n**Светите Отци за Антихристот.** Во четвртата Беседа на Второто послание до Солунјаните, Св. Јован Златоуст забележува дека раните христијани под „оној што задржува“ го разбирале или правниот поредок на државата што го спречува целосниот хаос, или благодатта на Светиот Дух во Црквата. Блажениот Теофилакт Охридски додава дека Бог го допушта краткото владеење на Антихристот за да се покаже кој навистина Го љуби Христос, а не само удобноста или чудата. Св. Јустин Поповиќ забележува дека секогаш кога општеството го трга Христос од центарот и ја обожава човечката моќ или задоволството, тајната на беззаконието веќе го подготвува својот пат.\n\n**Трезвен ум среде гласини и паника за крајот на светот.** Павле директно ја смирува паниката во Солун: „Ве молиме, браќа, да не се колебате брзо во умот, ниту да се плашите, било од дух, било од збор, било од писмо како да е испратено од нас, дека веќе настапил Денот Господов.“ Свети Јован Златоуст забележува колку е актуелно ова предупредување во секое време — особено денес кога сензационални гласини постојано шират страв! Павловиот лек е мирно апостолско учење: пред славното враќање на Христа мора да дојде големото *отстапништво* од верата и да се открие „човекот на гревот [беззаконието]“ — Антихристот.\n\n**Ликот на Антихристот — и неговиот мигновен пораз.** Павле го опишува овој последен противник: тој се противи и се воздигнува над сè што се нарекува Бог, па дури седнува во Божјиот храм, прогласувајќи се себеси за Бог, и доаѓа по дејството на сатаната со „секаква сила, лажни знаци и чудеса“. Свети Кирил Ерусалимски и Свети Јован Дамаскин објаснуваат дека Антихристот е реален човек засилен од сатаната со измамливи чуда. Но погледнете колку лесно Христос го уништува — нема ниту долга битка: „Господ Исус ќе го убие со *здивот на Својата уста* и ќе го уништи со *појавата на Своето доаѓање*!“ Златоуст се насмевнува: како што утринската светлина ја брише темнината без напор, така самата појава на Христа во слава веднаш ја разбива сета измама!\n\n**Што го „задржува“ сега?** Павле ги потсетува Солунјаните дека „тајната на беззаконието веќе дејствува“, но постои сила што ја задржува до определеното време. Златоуст и Свети Теофилакт Охридски ги наведуваат двете главни светоотечки толкувања: законскиот државен поредок што го спречува целосниот хаос, и уште подлабоко, благодатта на Светиот Дух и проповедта на Евангелието во Црквата до Божјиот час!\n\n**Најсигурниот штит против измамата: љубовта кон вистината.** Зошто некои луѓе ќе бидат заведени од лажните чуда? Павле ја дава точната дијагноза: „бидејќи не ја примија *љубовта кон вистината* за да се спасат!“ Свети Василиј Велики нагласува дека не е доволно само да знаеш факти — мораш да ја *љубиш* вистината, Христа и праведноста!\n\n**Спокојна вера наместо страв.** Кога човекот тврдоглаво ја одбива вистината и ужива во неправдата, Бог ја почитува неговата слобода и допушта да поверува на лагата што сам ја избрал. Но смирениот христијанин кој Го љуби Христа и останува цврсто вкоренет во Православната Црква нема од што да се плаши, зашто победата на нашиот Господ е вечна и непобедлива. Свети Теофилакт Охридски нè советува да не го губиме мирот пред темните вести и човечките гласини, туку постојано да ја храниме љубовта кон вистината преку молитвата, Светото Писмо и Светите Тајни. Зашто оној што го љуби Христа никогаш нема да биде измамен од лажни знаци, туку спокојно ќе ја дочека славната победа на Царот на славата. Во тој мирен дух на вера и расудување, Црквата спокојно чекори низ секој век.\n\n**Како да се живее.** Најдобра заштита од измама не е проучувањето теории на заговор, туку негувањето „љубов кон вистината“ — длабоко познавање на Христос преку Евангелието, Литургијата и покајанието. Оној што ја познава вистинската вредност, веднаш го препознава фалсификатот.\n\n**Пример од секојдневието.** Секоја година на интернет кружат вирални тврдења за тајни знаци, лажни „чуда“ или датуми за крајот на светот што ловат кликови и страв. Советот на Павле за еден осумнаесетгодишник е безвременски: не паѓај лесно во паника. Испитувај сè според Христовото смирение и вистина, држи се блиску до Црквата и запомни дека злото има ограничен рок — Христос победува со еден здив."
+      },
+      "think": {
+        "en": "Why does Paul say that “the love of the truth” — not just knowing facts — is what protects us from spiritual deception?",
+        "mk": "Зошто Павле вели дека токму „љубовта кон вистината“ — а не само знаењето факти — нè штити од духовна измама?"
+      }
+    },
+    {
+      "id": "2TH-2-13",
+      "chapter": 2,
+      "start": {
+        "c": 2,
+        "v": 13
+      },
+      "end": {
+        "c": 2,
+        "v": 17
+      },
+      "reference": {
+        "en": "2 Thessalonians 2:13–17",
+        "mk": "2 Солунјаните 2,13–17"
+      },
+      "heading": {
+        "en": "Stand Fast and Hold the Traditions",
+        "mk": "Цврстина во верата и преданието"
+      },
+      "verses": [
+        {
+          "c": 2,
+          "v": 13,
+          "en": "But we are bound to always give thanks to God for you, brothers loved by the Lord, because God chose you from the beginning for salvation through sanctification of the Spirit and belief in the truth,",
+          "mk": "Ние, пак, сме должни да Му благодариме на Бога за вас секогаш, возљубени од Господ браќа, затоа што од почетокот, преку осветувањето од Светиот Дух и преку верата во вистината, Бог ве избра за спасение,"
+        },
+        {
+          "c": 2,
+          "v": 14,
+          "en": "to which he called you through our Good News, for the obtaining of the glory of our Lord Jesus Christ.",
+          "mk": "кон кое ве повика преку нашето Евангелие за да ја придобиете славата на нашиот Господ Исус Христос."
+        },
+        {
+          "c": 2,
+          "v": 15,
+          "en": "So then, brothers, stand firm and hold the traditions which you were taught by us, whether by word or by letter.",
+          "mk": "И така, браќа, стојте и држете ги преданијата што ги научивте било преку нашето слово, било преку нашето послание."
+        },
+        {
+          "c": 2,
+          "v": 16,
+          "en": "Now our Lord Jesus Christ himself, and God our Father, who loved us and gave us eternal comfort and good hope through grace,",
+          "mk": "А сам Господ наш, Исус Христос, и Бог и Отец наш, Кој нѐ возљуби и преку благодатта Своја ни даде вечна утеха и добра надеж,"
+        },
+        {
+          "c": 2,
+          "v": 17,
+          "en": "comfort your hearts and establish you in every good work and word.",
+          "mk": "нека ги утеши срцата ваши и да ве утврди во секое слово и добро дело!"
+        }
+      ],
+      "commentary": {
+        "en": "**Chosen for glory.** After the dark warnings about the lawless one, Paul immediately turns to comfort and assurance. “But we are bound to give thanks to God always for you, brethren beloved by the Lord, because God from the beginning chose you for salvation through sanctification by the Spirit and belief in the truth.” Notice the two wings of salvation: God’s action (“sanctification by the Spirit”) and our free, faithful response (“belief in the truth”). Both work together — what Orthodox theology calls synergy — leading us “for the obtaining of the glory of our Lord Jesus Christ.”\n\n**Hold the traditions.** This is one of the cornerstone verses of the Orthodox Church: “Therefore, brethren, stand fast and hold the traditions which you were taught, whether by word or our epistle.” Notice what Paul says. The apostolic faith was handed down in two ways: “by word” (spoken teaching, liturgical worship, lived parish life) and “our epistle” (written Scripture). Both come from the same apostles and the same Holy Spirit. The Bible itself tells us that Scripture does not stand alone apart from the living Tradition of the Church that wrote, preserved, and interprets it.\n\n**Everlasting consolation.** Paul closes the chapter with a tender blessing: “Now may our Lord Jesus Christ Himself, and our God and Father, who has loved us and given us everlasting consolation and good hope by grace, comfort your hearts and establish you in every good word and work.” Notice that Christ is named alongside God the Father as the single source of grace and comfort — a quiet, unmistakable witness to Christ’s divinity.\n\n**The Fathers on Holy Tradition.** St John Chrysostom comments directly on verse 15 in his fourth Homily on Second Thessalonians, pointing out that the apostles did not hand down everything in writing; many things were given orally, and both are equally worthy of belief — so we must hold fast to the Tradition of the Church. St Basil the Great makes the same point when explaining why we pray facing east, make the sign of the cross, and bless the baptismal water, even though those exact gestures are not spelled out in a Bible verse: they belong to the unbroken apostolic Tradition.\n\n**A sudden shift from dark warning to radiant thanksgiving.** Right after describing the deception of the Antichrist, Paul turns to the Thessalonians with an exhilarating \"But we ought always to give thanks to God for you, brothers beloved by the Lord!\" Why? Because \"God chose you as the firstfruits to be saved, through *sanctification by the Spirit* and *belief in the truth*.\" Notice how Paul weaves the whole Holy Trinity into their salvation in two lines: loved by the Lord (Christ), chosen by God (the Father) through the sanctifying work of the Holy Spirit and living faith in the truth—called through the Gospel \"so that you may obtain the glory of our Lord Jesus Christ\"! St Cyril of Alexandria marvels at that destiny: we are not merely rescued from punishment; we are called to share in the very glory of Christ Himself!\n\n**Standing firm and holding fast to Holy Tradition.** Then comes one of the most famous, foundational verses in all of Orthodox Christianity: \"**So then, brothers, stand firm and hold to the traditions (*paradoseis*) that you were taught by us, either by our spoken word or by our letter.**\" St John Chrysostom pauses right here in his homily and exclaims: \"From this it is clear that the apostles did not hand down everything in writing, but many things also without writing—and both are equally worthy of belief! Therefore let us consider the Tradition of the Church also worthy of belief. It is Tradition—ask no more!\" St Basil the Great echoes the exact same truth in *On the Holy Spirit*: the written Scriptures and the unwritten apostolic Tradition (how the Church worships, baptizes, prays facing East, celebrates the Eucharist, honours the Cross, and reads Scripture in the communion of the saints) are not rival authorities—they are two streams flowing from the very same apostolic fountain! Holding fast to *both*—spoken word and written epistle—is what keeps the Church steady whenever confusing new fads or end-time rumours blow through the world.\n\n**Eternal comfort and good hope through grace.** Look at how tenderly Paul seals this chapter with a prayer that again puts our Lord Jesus Christ and God our Father side by side with a *singular* verb—a quiet, unmistakable confession of Christ's full divinity! \"Now may our Lord Jesus Christ Himself, and God our Father, who loved us and gave us eternal comfort and good hope through grace, comfort your hearts and establish them in every good work and word.\" St Theophylact of Ochrid observes the lovely pairing at the end: *good work and word*! Truth is never meant to stay locked inside our heads; grounded in Holy Tradition and strengthened by Christ's eternal comfort, our faith blossoms into both faithful words and concrete, loving deeds.\n\n**Rooted in the Church's living memory.** St John of Damascus reminds us that holding fast to the apostolic traditions—both spoken and written—is never rigid nostalgia; it is staying plugged into the living stream of the Holy Spirit who sanctifies and comforts the Church across every generation.\n\n**Living it.** When you walk into St Nicholas and see icons, smell incense, cross yourself, hear the Liturgy, and fast before Pascha, you are not looking at random human add-ons. You are stepping into the living Tradition (“paradosis”, literally “that which is handed over”) that Paul commanded the Thessalonians to hold fast. Scripture is the heart of Holy Tradition, read inside the living family of the Church.\n\n**Everyday example.** Sometimes a friend from another Christian background might ask you, “Where is that in the Bible?” about venerating icons, praying for the departed, or liturgical worship. Second Thessalonians 2:15 is a great verse to know gently and respectfully: the apostles themselves taught both by letter and by living word and practice, and the Orthodox Church has faithfully guarded both together for two thousand years.",
+        "mk": "**Избрани за слава.** По мрачните предупредувања за беззаконикот, Павле веднаш преминува кон утеха и сигурност. Тој секогаш Му благодари на Бога за нив, возљубени од Господа, зашто Бог од почетокот ги избрал за спасение преку осветување од Духот и вера во вистината. Забележи ги двете крилја на спасението: Божјото дејство (осветувањето од Духот) и нашиот слободен, верен одговор (верата во вистината). Двете работат заедно — во православното богословие тоа се нарекува синергија — и нè водат кон стекнување на славата на нашиот Господ Исус Христос.\n\n**Држете ги преданијата.** Ова е еден од темелните стихови за Православната Црква: затоа, браќа, стојте цврсто и држете ги преданијата што ги научивте, било преку нашето слово, било преку нашето послание. Забележи што вели Павле: апостолската вера била пренесена на два начина — преку живо слово (усна поука, богослужба, црковен живот) и преку пишано послание (Свето Писмо). И двете доаѓаат од истите апостоли и истиот Свет Дух. Самата Библија сведочи дека Писмото не стои одвоено од живото Предание на Црквата што го напишала, зачувала и толкува.\n\n**Вечна утеха.** Павле го завршува поглавјето со нежен благослов: самиот наш Господ Исус Христос и Бог и Отец наш, Кој нè возљуби и по благодат ни даде вечна утеха и добра надеж, да ги утеши вашите срца и да ве утврди во секое добро слово и дело. Христос е именуван заедно со Бог Отецот како единствен извор на благодат и утеха — тивко, но јасно сведоштво за Христовото божество.\n\n**Светите Отци за Светото Предание.** Св. Јован Златоуст во четвртата Беседа на Второто послание до Солунјаните директно го толкува 15-тиот стих, укажувајќи дека апостолите не предале сè писмено, туку многу нешта предале усно, и дека и обете се подеднакво достојни за вера — затоа треба цврсто да го држиме Преданието на Црквата. Св. Василиј Велики го истакнува истото кога објаснува зошто се молиме свртени кон исток, се прекрстуваме и ја осветуваме водата за крштевање: сè тоа припаѓа на непрекинатото апостолско Предание.\n\n**Ненадеен премин од сериозно предупредување кон светла благодарност.** Веднаш по описот на измамата на Антихристот, Павле им се обраќа на Солунјаните со радосно олеснување: „Ние сме должни секогаш да Му благодариме на Бога за вас, браќа возљубени од Господа, зашто Бог од почетокот ве избра за спасение преку *осветување од Духот* и *вера во вистината*!“ Погледнете ја троичната хармонија: возљубени од Господа Христа, избрани од Отецот преку осветувачкото дејство на Светиот Дух и живата вера — повикани преку Евангелието „за да ја стекнете славата на нашиот Господ Исус Христос“! Свети Кирил Александриски се восхитува на оваа цел: не сме само спасени од казна, туку сме повикани да учествуваме во самата слава Христова!\n\n**Стоење цврсто и држење за Светото Предание.** Потоа следи еден од најтемелните стихови за целото Православие: „**Затоа, браќа, стојте цврсто и држете ги преданијата (*парадосис*) на кои бевте научени, било преку нашето слово, било преку нашето послание.**“ Свети Јован Златоуст овде воскликнува: „Од ова е јасно дека апостолите не предале сè писмено, туку многу нешта и усно — и обете се подеднакво достојни за вера! Затоа да го почитуваме и Преданието на Црквата.“ Свети Василиј Велики го потврдува истото во своето дело *За Светиот Дух*: Светото Писмо и Светото Предание (богослужението, Светите Тајни, начинот на молитва и соборното толкување на Црквата) не се спротивставени, туку два потока од истиот апостолски извор! Токму верноста кон обете ја чува Црквата непоколеблива среде сите ветрови на нови измислици.\n\n**Вечна утеха и добра надеж преку благодатта.** Павле го затвора поглавјето со нежна молитва во која повторно ги поставува Господ Исус Христос и Бог Отец заедно со глагол во еднина — јасно исповедање на Христовата божественост: „Самиот наш Господ Исус Христос и Бог, нашиот Отец, Кој нè возљуби и ни даде вечна утеха и добра надеж преку благодатта, нека ги утеши вашите срца и нека ве утврди во секое добро дело и збор!“\n\n**Вера што цвета и во дело и во збор.** Свети Теофилакт Охридски ја истакнува оваа завршна рамнотежа: вистината на Преданието никогаш не останува само на хартија, туку преку Христовата утеха оживува во секое наше добро дело и секој кроток збор.\n\n**Сигурна котва во секоја генерација.** Кога се држиме за живата вера предадена еднаш засекогаш на светиите, нашите срца остануваат мирни, утешени и исполнети со добра надеж во секој миг од животот. Свети Јован Дамаскин потсетува дека чувањето на апостолските преданија не е ладна навика од минатото, туку останување во живиот поток на Светиот Дух Кој ги утешува, осветува и утврдува верниците во секое добро дело и збор.\n\n**Како да се живее.** Кога влегуваш в црква и гледаш икони, чувствуваш темјан, се прекрстуваш, ја слушаш Литургијата и постиш пред Велигден, не гледаш случајни човечки додатоци. Влегуваш во живото Предание кое Павле им заповедал на Солунјаните цврсто да го држат. Светото Писмо е срцето на Светото Предание, читано во живото семејство на Црквата.\n\n**Пример од секојдневието.** Понекогаш некој пријател од друга христијанска средина може да те праша: „Каде го пишува тоа во Библијата?“ за целивањето икони, молитвите за упокоените или литургијата. Второ Солунјаните 2,15 е одличен стих што вреди да го знаеш и да го споделиш со смирение и почит: самите апостоли поучувале и преку писмо и преку живо слово и пракса, а Православната Црква верно ги чува двете заедно две илјади години."
+      },
+      "think": {
+        "en": "Which part of Orthodox Church Tradition — liturgy, fasting, icons, or prayer — has helped you feel most connected to the apostles’ living faith?",
+        "mk": "Кој дел од православното Предание — литургијата, постот, иконите или молитвата — најмногу ти помогнал да ја почувствуваш живата врска со апостолската вера?"
+      }
+    },
+    {
+      "id": "2TH-3-1",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 1
+      },
+      "end": {
+        "c": 3,
+        "v": 5
+      },
+      "reference": {
+        "en": "2 Thessalonians 3:1–5",
+        "mk": "2 Солунјаните 3,1–5"
+      },
+      "heading": {
+        "en": "Pray for the Word of the Lord",
+        "mk": "Молитва за словото Господово"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 1,
+          "en": "Finally, brothers, pray for us, that the word of the Lord may spread rapidly and be glorified, even as also with you,",
+          "mk": "Потоа, браќа, молете Му се на Бога за нас, та словото Господово да се распространува и да се слави на секое место, како и меѓу вас,"
+        },
+        {
+          "c": 3,
+          "v": 2,
+          "en": "and that we may be delivered from unreasonable and evil men; for not all have faith.",
+          "mk": "и да се избавиме од жестоки и злобни луѓе, бидејќи немаат сите вера."
+        },
+        {
+          "c": 3,
+          "v": 3,
+          "en": "But the Lord is faithful, who will establish you and guard you from the evil one.",
+          "mk": "Но верен е Господ Кој ќе ве утврди и запази од лукавиот."
+        },
+        {
+          "c": 3,
+          "v": 4,
+          "en": "We have confidence in the Lord concerning you, that you both do and will do the things we command.",
+          "mk": "Ние сме уверени за вас во Господ дека го вршите и дека ќе го вршите она што ви го заповедаме."
+        },
+        {
+          "c": 3,
+          "v": 5,
+          "en": "May the Lord direct your hearts into God’s love and into the perseverance of Christ.",
+          "mk": "А Господ нека ги насочи срцата ваши право кон љубовта Божја и трпението Христово!"
+        }
+      ],
+      "commentary": {
+        "en": "**An apostle asking for prayer.** Even St Paul — one of the greatest saints in history — never pretends to be spiritually self-sufficient. He asks these brand-new Christians to pray for him: “Finally, brethren, pray for us, that the word of the Lord may run swiftly and be glorified, just as it is with you, and that we may be delivered from unreasonable and wicked men; for not all have faith.” Notice what he asks for first: not an easy life, not comfort, not fame, but that the Gospel would run freely like a runner on an open track.\n\n**God’s faithfulness beats human hostility.** People will let you down, oppose you, or refuse to believe, “for not all have faith.” Immediately Paul answers that disappointment with a rock-solid promise: “But the Lord is faithful, who will establish you and guard you from the evil one.” Your safety does not depend on everyone around you being fair or faithful; it rests on Christ’s faithfulness. And Paul expresses warm trust in the Thessalonians themselves, confident they will keep living out the apostolic teaching.\n\n**Two directions for the heart.** “Now may the Lord direct your hearts into the love of God and into the patience of Christ.” Think of those two coordinates as a compass for the whole Christian life: love for God, which gives you purpose and warmth, and the patience (endurance) of Christ, which keeps you steady when life gets hard.\n\n**The Fathers on mutual prayer.** In his fifth Homily on Second Thessalonians, St John Chrysostom admires Paul’s humility in asking his own spiritual children to pray for him. No priest, bishop, or elder is above needing the prayers of the faithful, and no young person is too junior for their prayers to matter. Blessed Theophylact of Ohrid notes that “patience of Christ” means both enduring trials as Christ endured the Cross, and waiting patiently for His return.\n\n**The great apostle humbly asking ordinary believers for prayer.** Chapter three opens with one of the most endearing moments in St Paul's letters: \"Finally, brothers, pray for us, that the word of the Lord may speed ahead and be honoured, as happened among you, and that we may be delivered from wicked and evil men. For not all have faith.\" St John Chrysostom pauses in admiration: Paul does not think himself too lofty or \"advanced\" to need the prayers of young Macedonian converts! And notice *what* Paul puts first in his prayer request—not his personal comfort, but that the word of the Lord may *run swiftly* (like an Olympic runner!) and be honoured in other cities just as warmly as it was welcomed in Thessalonica. At the same time, he is completely realistic about human freedom: \"not all have faith,\" and hostile opponents still try to block the Gospel.\n\n**The Lord is faithful—stronger than every adversary.** Right after admitting that not everyone has faith, Paul pivots straight to the rock-solid faithfulness of Christ: \"But *the Lord is faithful*. He will establish you and guard you against the evil one.\" St Theophylact of Ochrid points out the beautiful wordplay in the Greek: human beings may be *apistoi* (faithless), yet the Lord Himself is *pistos* (faithful)! Whenever we feel outnumbered, misunderstood, or targeted by spiritual temptation, our security never rests on human popularity—it rests on the faithful Lord who stands guard over His flock and shields us from the evil one. Notice too Paul's warm confidence in the Thessalonians themselves: \"And we have confidence in the Lord about you, that you are doing and will do the things that we command.\" A good spiritual father never treats his children with sour suspicion; he trusts God's grace working in them!\n\n**Two steady compass directions for every Christian heart.** Paul then lifts up a brief, radiant prayer that sums up the whole spiritual journey: \"May the Lord direct your hearts to the *love of God* and to the *steadfastness of Christ*.\" St Basil the Great loves both halves of this compass! First, the **love of God**—both God's boundless love for us and our answering love for Him—keeps our obedience warm, joyful, and free rather than cold and mechanical. Second, the **steadfastness (patient endurance) of Christ**—the quiet, unbreakable patience Jesus showed under betrayal, slander, and the Cross—teaches us how to keep walking steadily when life gets hard, refusing bitterness or burnout. Notice also how naturally Paul prays directly to \"the Lord\" (Christ or the Spirit) to *direct* our hearts—a reminder that we cannot steer our stubborn hearts by sheer willpower alone; we invite God's grace to straighten our inner compass every single morning!\n\n**Living it.** In every Orthodox Divine Liturgy, the priest prays for the congregation — and the congregation prays right back for the bishop and the priest (“And with your spirit”; “Remember, Lord, our archbishop and our father...”). Praying for your parish priest, your bishop, and missionaries around the world is not a formality; it is how the Body of Christ supports its front line.\n\n**Everyday example.** It is easy to criticise church leaders or complain when things in a parish feel slow or imperfect. Next time you notice something frustrating, flip the script: spend thirty seconds actually praying by name for your priest and for the Gospel to “run swiftly” in Sydney and Macedonia. Prayer changes both the people we pray for and our own hearts.",
+        "mk": "**Апостолот бара молитва.** Дури ни Св. апостол Павле — еден од најголемите светии во историјата — никогаш не се преправа дека си е духовно самодоволен. Тој ги моли овие млади христијани да се молат за него: словото Господово брзо да се шири и да се прославува, како и кај нив, и да бидат избавени од неразумни и зли луѓе, зашто верата не е на сите. Забележи што бара најпрво: не лесен живот ни удобност, туку Евангелието слободно да трча како тркач на отворена патека.\n\n**Божјата верност е посилна од човечкото противење.** Луѓето знаат да те разочараат, да ти се спротивстават или да одбијат да веруваат. Павле веднаш одговара на тоа со цврсто ветување: но верен е Господ, Кој ќе ве утврди и ќе ве запази од лукавиот. Твојата сигурност не зависи од тоа дали сите околу тебе се чесни и верни, туку од Христовата верност. А Павле изразува и топла доверба во самите Солунјани дека ќе продолжат да ги исполнуваат апостолските поуки.\n\n**Две насоки за срцето.** А Господ да ги управи вашите срца кон Божјата љубов и кон Христовото трпение. Гледај на овие две точки како на компас за целиот христијански живот: љубовта кон Бога ти дава смисла и топлина, а Христовото трпение те држи цврст кога животот станува тежок.\n\n**Светите Отци за меѓусебната молитва.** Во петтата Беседа на Второто послание до Солунјаните, Св. Јован Златоуст му се восхитува на Павловото смирение што бара молитви од своите духовни чеда. Ниеден свештеник или епископ не е над потребата од молитвите на верниците, и ниеден млад човек не е премал за неговата молитва да има тежина. Блажениот Теофилакт Охридски забележува дека „Христовото трпение“ значи и да се поднесуваат искушенијата како што Христос го поднел Крстот, и трпеливо да се чека Неговото доаѓање.\n\n**Големиот апостол понизно бара молитва од обичните верници.** Третото поглавје започнува со еден трогателен миг на смирение: „Најпосле, браќа, молете се за нас, словото Господово брзо да се шири и да се прославува, како и кај вас, и да се избавиме од лоши и лукави луѓе; зашто верата не е на сите.“ Свети Јован Златоуст се восхитува на ова: Павле не се смета себеси за премногу висок за да му бидат потребни молитвите на младите солунски верници! И прво се моли не за своја удобност, туку Божјото слово да *трча брзо* и да биде примено со радост и во другите градови. Истовремено, тој трезвено признава дека не сите ја прифаќаат верата.\n\n**Господ е верен — посилен од секој непријател.** Веднаш откако призна дека некои се неверни, Павле го свртува погледот кон непоколебливата верност на Христа: „Но *Господ е верен*: Он ќе ве утврди и ќе ве сочува од лукавиот.“ Свети Теофилакт Охридски ја истакнува играта на зборови: луѓето може да бидат неверни, но Господ е секогаш *верен*! Нашата сигурност никогаш не зависи од човечката наклоност, туку од верниот Господ Кој нè чува од злото. Павле изразува и топла доверба во самите Солунјани — дека веќе го прават и ќе продолжат да го прават она што им го заповедал, покажувајќи како вистинскиот пастир секогаш верува во Божјата благодат во своите чеда.\n\n**Две сигурни насоки за секое христијанско срце.** Потоа Павле вознесува кратка, блескава молитва: „А Господ нека ги управи вашите срца кон *љубовта Божја* и кон *трпението Христово*.“ Свети Василиј Велики ги сака и обете насоки! Прво, **љубовта Божја** ја чува нашата вера топла, слободна и радосна; второ, **трпението Христово** — тивката, непобедлива истрајност што Исус ја покажа на Крстот — нè учи како да продолжиме мирно кога деновите се тешки, без горчина и очај.\n\n**Заемната молитва како крвоток на Црквата.** Кога се молиме еден за друг — свештениците за народот и народот за свештениците и мисијата на Црквата — словото Господово навистина трча слободно, срцата се утврдуваат во Божјата љубов, и ниту една пречка од лоши луѓе или од лукавиот не може да го запре мирот на Божјото Царство. Затоа никогаш да не престануваме да се молиме еден за друг: Бог, Кој е верен, ќе ги утврди нашите срца во Својата љубов и во трпението Христово, чувајќи нè од секое зло.\n\n**Како да се живее.** На секоја православна Литургија свештеникот се моли за народот — а народот веднаш се моли за епископот и за свештеникот. Молитвата за твојот парохиски свештеник, за владиката и за мисионерите не е формалност, туку начин на кој Телото Христово ги поддржува оние што служат.\n\n**Пример од секојдневието.** Лесно е да се критикуваат црковните луѓе или да се приговара кога нешто во парохијата оди бавно. Следниот пат кога нешто ќе те изнервира, сврти ја ситуацијата: одвој триесет секунди и помоли се по име за твојот свештеник и за словото Господово брзо да се шири. Молитвата ги менува и оние за кои се молиме, и нашите сопствени срца."
+      },
+      "think": {
+        "en": "Who is one spiritual leader, priest, or Christian friend you can commit to praying for by name every day this week?",
+        "mk": "Кој е еден духовен пастир, свештеник или пријател христијанин за кого можеш да се молиш по име секој ден оваа недела?"
+      }
+    },
+    {
+      "id": "2TH-3-6",
+      "chapter": 3,
+      "start": {
+        "c": 3,
+        "v": 6
+      },
+      "end": {
+        "c": 3,
+        "v": 18
+      },
+      "reference": {
+        "en": "2 Thessalonians 3:6–18",
+        "mk": "2 Солунјаните 3,6–18"
+      },
+      "heading": {
+        "en": "Warning Against Idleness and Final Blessing",
+        "mk": "Против мрзеливоста и последен благослов"
+      },
+      "verses": [
+        {
+          "c": 3,
+          "v": 6,
+          "en": "Now we command you, brothers, in the name of our Lord Jesus Christ, that you withdraw yourselves from every brother who walks in rebellion and not after the tradition which they received from us.",
+          "mk": "Ви заповедам, браќа, исто така во името на нашиот Господ Исус Христос, да се двоите од секој брат кој живее неуредно, а не според преданието што го добивте од нас!"
+        },
+        {
+          "c": 3,
+          "v": 7,
+          "en": "For you know how you ought to imitate us. For we didn’t behave ourselves rebelliously among you,",
+          "mk": "Сами знаете како треба да се угледате на нас, бидејќи ние не живеевме неуредно кај вас,"
+        },
+        {
+          "c": 3,
+          "v": 8,
+          "en": "neither did we eat bread from anyone’s hand without paying for it, but in labor and travail worked night and day, that we might not burden any of you.",
+          "mk": "ниту, пак, кај некого јадевме леб дарум, туку работевме со труд и мака дење и ноќе за да не му додеваме на никого од вас."
+        },
+        {
+          "c": 3,
+          "v": 9,
+          "en": "This was not because we don’t have the right, but to make ourselves an example to you, that you should imitate us.",
+          "mk": "И не поради тоа што немавме власт, туку за да бидеме пример, та да се угледате на нас."
+        },
+        {
+          "c": 3,
+          "v": 10,
+          "en": "For even when we were with you, we commanded you this: “If anyone is not willing to work, don’t let him eat.”",
+          "mk": "Зашто, кога бевме меѓу вас ви го заповедавме ова – кој не сака да работи, тој нека и не јаде."
+        },
+        {
+          "c": 3,
+          "v": 11,
+          "en": "For we hear of some who walk among you in rebellion, who don’t work at all, but are busybodies.",
+          "mk": "Но слушаме дека некои од вас живеат неуредно, ништо не работат, туку се занимаваат со празни работи;"
+        },
+        {
+          "c": 3,
+          "v": 12,
+          "en": "Now those who are that way, we command and exhort in the Lord Jesus Christ, that they work with quietness and eat their own bread.",
+          "mk": "на таквите им заповедаме и ги молиме во нашиот Господ Исус Христос да работат тивко и да си го јадат својот леб."
+        },
+        {
+          "c": 3,
+          "v": 13,
+          "en": "But you, brothers, don’t be weary in doing what is right.",
+          "mk": "А вам, браќа, да не ви здодејува да правите добро."
+        },
+        {
+          "c": 3,
+          "v": 14,
+          "en": "If any man doesn’t obey our word in this letter, note that man and have no company with him, to the end that he may be ashamed.",
+          "mk": "Ако некој не ги послуша нашите зборови од ова послание, обележете го и не дружете се со него, за да се посрами;"
+        },
+        {
+          "c": 3,
+          "v": 15,
+          "en": "Don’t count him as an enemy, but admonish him as a brother.",
+          "mk": "но не сметајте го за непријател, туку поучувајте го како брат."
+        },
+        {
+          "c": 3,
+          "v": 16,
+          "en": "Now may the Lord of peace himself give you peace at all times in all ways. The Lord be with you all.",
+          "mk": "А Сам Господ на мирот нека ви даде мир секогаш и во секое дело! Господ нека е со сите вас!"
+        },
+        {
+          "c": 3,
+          "v": 17,
+          "en": "I, Paul, write this greeting with my own hand, which is the sign in every letter. This is how I write.",
+          "mk": "Своерачен поздрав од мене, Павле; тоа е белег во секое послание; јас пишувам така."
+        },
+        {
+          "c": 3,
+          "v": 18,
+          "en": "The grace of our Lord Jesus Christ be with you all. Amen.",
+          "mk": "Благодатта на нашиот Господ Исус Христос нека биде со сите вас. Амин."
+        }
+      ],
+      "commentary": {
+        "en": "**Paul’s own work ethic.** Apparently some members of the Thessalonian church had taken the excitement about Christ’s return as an excuse to quit their jobs, sponge off generous church members, and meddle in everyone else’s affairs. Paul speaks firmly: “withdraw from every brother who walks disorderly and not according to the tradition which he received from us.” He points to his own example when he lived among them: he made tents “with labor and toil night and day, that we might not be a burden to any of you.” As an apostle he had every right to church support, yet he worked with his hands to model dignity and self-reliance.\n\n**Honest work, not meddling.** Here comes one of Paul’s most famous blunt sayings: “If anyone will not work, neither shall he eat.” Notice carefully: he says “will not work”, not “cannot work”. The Church has always cared deeply for the sick, the elderly, the poor, and anyone who genuinely cannot find work. Paul is confronting healthy people who refuse to pull their weight and instead become “busybodies” — gossiping and stirring up drama because they have too much idle time. His cure is grounded and practical: “work in quietness and eat their own bread.”\n\n**Firmness without hatred.** “But as for you, brethren, do not grow weary in doing good.” It is tempting to stop being generous when a few people abuse kindness; Paul says keep doing good anyway. And if someone still refuses to listen, the parish must set a clear boundary so they feel the weight of their actions — “Yet do not count him as an enemy, but admonish him as a brother.” Church discipline is never about cancelling or hating someone; it is medicine aimed at bringing a brother back.\n\n**Peace and Paul’s signature.** Paul concludes with a blessing of peace — “Now may the Lord of peace Himself give you peace always in every way” — and signs the final greeting in his own handwriting to protect them from forged letters like the one mentioned in chapter 2.\n\n**The Fathers on work and brotherly correction.** St John Chrysostom explains in his fifth Homily on Second Thessalonians that idleness is the mother of gossip and every kind of spiritual drift, whereas honest daily work keeps the mind sober and gives us something to share with the poor. St Anthony the Great and the Desert Fathers built their whole monastic life around alternating prayer and simple manual work — weaving baskets, earning their own bread, and giving the surplus away.\n\n**Honest work instead of idle meddling.** Now Paul addresses a very practical side-effect of the end-time rumours in Thessalonica! Some believers had apparently quit their jobs—thinking \"Christ is coming any minute, why bother working?\"—and were mooching off the generosity of hardworking church members while spending their free hours meddling in everyone else's business! Paul speaks firmly \"in the name of our Lord Jesus Christ\": keep away from any brother who walks in stubborn idleness (*ataktos*, disorderly indiscipline) and ignores the apostolic teaching! Notice how Paul backs up his command with his own living example: when he stayed in Thessalonica, he did not eat anyone's bread without paying for it, even though as an apostle he had the right to support; instead, \"with toil and labour we worked night and day, that we might not be a burden to any of you,\" deliberately offering them a clear model to imitate!\n\n**\"If anyone is not willing to work, let him not eat.\"** St John Chrysostom and St Basil the Great carefully guard this famous proverb against cruel misuse! Notice Paul says \"if anyone is *not willing* to work\"—he is *never* talking about people who *cannot* work because of illness, disability, old age, or genuine unemployment (whom the Church always supports generously with love!). He is confronting healthy, able-bodied freeloaders who refuse to contribute while becoming \"busybodies\" (*periergazomenous*—a witty Greek pun: *not working*, yet *working around* in everyone else's gossip!). Such people, Paul commands gently yet firmly in the Lord, must \"do their work quietly and earn their own living.\" St Basil the Great built this exact principle into Orthodox monasticism: prayer and honest manual labour belong together, keeping both mind and hands healthy and giving us something to share with the poor!\n\n**Firm discipline without hatred—and never tiring of good.** Notice the extraordinary pastoral balance that immediately follows! First, Paul tells the hardworking believers: \"As for you, brothers, do not grow weary in doing good\"—do not let a few freeloaders sour your generous spirit! Second, if someone stubbornly refuses to listen to this letter, the community should take note and step back from enabling their disorder so they feel healthy shame and wake up—*yet* \"do not regard him as an enemy, but warn him as a brother!\" St John Chrysostom treasures that line: Christian correction is never cold ostracism or hatred; its sole aim is healing and welcoming a brother back home!\n\n**Peace at all times, in every way, signed in Paul's own hand.** Paul seals the letter with a luminous blessing—\"Now may the Lord of peace Himself give you peace at all times in every way. The Lord be with you all!\"—and then takes the pen himself to write his personal greeting, \"the sign of genuineness in every letter of mine,\" protecting the church from future forgeries before ending with his unchanging benediction: \"The grace of our Lord Jesus Christ be with you all.\"\n\n**A quiet rhythm of prayer, labour, and peace.** St John Chrysostom notes how beautifully Second Thessalonians concludes: once busybodies return to honest work and the faithful keep doing good without bitterness, the Lord of peace Himself fills the whole congregation with His calm presence at all times and in every way.\n\n**Living it.** Orthodox spirituality never separates “spiritual life” from ordinary work. Whether you are studying for exams, working a casual shift, helping your parents at home, or cleaning up after church coffee hour, doing your work honestly and quietly without complaining is itself an offering to God.\n\n**Everyday example.** Think of a group assignment at uni or a family household where one person never lifts a finger yet constantly criticises how everyone else does things. Paul’s balance is gold: do your own share faithfully without burning out or getting bitter, speak the truth clearly when someone is freeloading, and always keep the door open to them as a brother or sister, never an enemy.",
+        "mk": "**Работната етика на Павле.** Изгледа некои членови на солунската црква го искористиле очекувањето на Христовото доаѓање како изговор да ги напуштат своите работи, да живеат на туѓ грб и да се мешаат во туѓите животи. Павле зборува одлучно: да се оддалечат од секој брат што живее неуредно и не според преданието што го примил. Тој го посочува сопствениот пример: работел дење и ноќе со труд и мака за да не му биде товар никому, иако како апостол имал право на поддршка — за да им остави образец за достоинствен труд.\n\n**Чесна работа, а не озборување.** Тука доаѓа една од најпознатите Павлови реченици: ако некој не сака да работи, нека и не јаде. Забележи внимателно: тој вели „не сака да работи“, а не „не може да работи“. Црквата отсекогаш се грижела за болните, старите, сиромашните и оние што навистина не можат да работат. Павле се соочува со здрави луѓе што одбиваат да го понесат својот дел, па од досада стануваат наметливи и се мешаат во сè. Неговиот лек е едноставен и реален: да работат во тишина и да го јадат својот леб.\n\n**Цврстина без омраза.** А вие, браќа, не изнемоштувајте правејќи добро. Лесно е да престанеш да бидеш великодушен кога неколкумина ја злоупотребуваат добрината, но Павле вели: продолжете да правите добро. А ако некој упорно не слуша, заедницата треба да постави јасна граница за да се засрами и да се поправи — но да не го сметаат за непријател, туку да го поучуваат како брат. Црковната дисциплина никогаш не е отфрлање од омраза, туку лек за да се врати братот.\n\n**Мир и Павловиот потпис.** Павле завршува со благослов за мир — самиот Господ на мирот да им дава мир секогаш и на секој начин — и го додава поздравот со своја рака, како знак за автентичност против лажните писма спомнати во второто поглавје.\n\n**Светите Отци за трудот и братската поука.** Св. Јован Златоуст во петтата Беседа на Второто послание до Солунјаните објаснува дека мрзеливоста е мајка на озборувањето и секоја духовна расеаност, додека чесниот секојдневен труд го чува умот трезвен и ни дава можност да споделиме со сиромашните. Св. Антониј Велики и пустинските отци целиот монашки живот го изградиле врз спој на молитва и едноставен рачен труд.\n\n**Чесна работа наместо мрзливо мешање во туѓи работи.** Павле сега решава една многу конкретна последица од гласините во Солун: некои верници престанале да работат — мислејќи дека крајот е утре — па живееле на туѓ грб и слободното време го трошеле на озборување и мешање во туѓи животи! Павле зборува одлучно „во името на нашиот Господ Исус Христос“: да се тргнат од секој брат што живее неуредно и не според апостолското предание. И го потсетува својот личен пример: додека бил во Солун, не јадел ничиј леб бесплатно, иако имал право, туку со труд и мака работел дење и ноќе за да не му биде товар никому и да им остави жив пример!\n\n**„Ако некој не сака да работи, нека и не јаде.“** Свети Јован Златоуст и Свети Василиј Велики внимателно го чуваат овој стих од сурова злоупотреба! Павле вели „ако некој *не сака* да работи“ — тој никогаш не мисли на болните, старите или оние што навистина не можат да најдат работа (кои Црквата секогаш со љубов ги помага!), туку на здрави, способни луѓе што одбиваат да работат и стануваат досадни сезнајковци! Ним Павле им заповеда во Господа „мирно да работат и да го јадат својот леб“. Свети Василиј Велики го вградил ова начело во православното монаштво: молитвата и чесниот труд секогаш одат заедно, чувајќи ги умот и рацете здрави!\n\n**Цврстина без омраза — и истрајност во доброто.** Погледнете ја чудесната пастирска рамнотежа што следува: прво, на вредните верници Павле им вели „да не ви здодее да правите добро“ — не дозволувајте туѓата мрзливост да ви ја олади дарежливоста! Второ, ако некој упорно не ги слуша овие зборови, заедницата треба да се дистанцира за да се засрами и освести — *но* „не сметајте го за непријател, туку вразумувајте го како брат!“ Златоуст го сака овој стих: црковниот укор никогаш не доаѓа од омраза, туку од љубов што сака да го исцели и врати братот.\n\n**Мир во секое време и личниот потпис на Павле.** Павле го затвора писмото со светол благослов — „Самиот Господ на мирот нека ви дава мир секогаш и во сè! Господ да биде со сите вас!“ — а потоа со своја рака го пишува поздравот како знак на автентичност против лажни писма, завршувајќи со благодатта на Господа Исуса Христа.\n\n**Достоинството на чесниот труд во Црквата.** Свети Теофилакт Охридски потсетува дека чесната, тивка работа не е пречка за духовниот живот, туку дел од него: кога работиме со благодарност, ги чуваме мирот и братската љубов и имаме можност со радост да им помагаме на оние што навистина имаат потреба. Свети Јован Златоуст забележува колку складно завршува ова послание: кога секој си ја врши својата работа мирно и чесно, кога укорот е исполнет со братска љубов без омраза, а верниците не се уморуваат да прават добро, самиот Господ на мирот ја исполнува целата Црква со Своето присуство и благодат.\n\n**Како да се живее.** Православната духовност никогаш не го одвојува „духовниот живот“ од секојдневната работа. Без разлика дали учиш за испити, работиш смена, помагаш дома или помагаш во црква, кога си ја вршиш должноста чесно и тивко без мрморење, самиот тој труд станува принос на Бога.\n\n**Пример од секојдневието.** Помисли на групен проект на факултет или на домаќинство каде што еден човек не мрднува со прст, а постојано ги критикува сите други. Рамнотежата на Павле е златна: врши си го својот дел верно без да се огорчиш, кажи ја вистината јасно кога некој живее на туѓ грб, и секогаш чувај ја вратата отворена за него како за брат или сестра, никогаш како за непријател."
+      },
+      "think": {
+        "en": "How can you treat your ordinary studies, work, or chores this week as a quiet offering to God rather than just something to get through?",
+        "mk": "Како можеш оваа недела да ги сфатиш своите обврски — учењето, работата или домашните задачи — како тивок принос на Бога, а не само како товар што треба да помине?"
+      }
+    }
+  ],
+  "bibliography": {
+    "en": [
+      "St John Chrysostom, Homilies on Second Thessalonians (NPNF 1st series, vol. 13; New Advent).",
+      "Blessed Theophylact of Ohrid, Explanation of the Second Epistle to the Thessalonians (paraphrased).",
+      "St Basil the Great, On the Holy Spirit (on apostolic Tradition, paraphrased).",
+      "St Isaac the Syrian and St Gregory Palamas (on God's presence as light and fire, paraphrased).",
+      "St Justin Popović, Commentary on the Epistles of St Paul (paraphrased).",
+      "The Sayings of the Desert Fathers (Apophthegmata Patrum).",
+      "The Divine Liturgy of St John Chrysostom."
+    ],
+    "mk": [
+      "Св. Јован Златоуст, Беседи на Второто послание до Солунјаните.",
+      "Блажениот Теофилакт Охридски, Толкување на Второто послание до Солунјаните (парафразирано).",
+      "Св. Василиј Велики, За Светиот Дух (за апостолското Предание, парафразирано).",
+      "Св. Исак Сирин и Св. Григориј Палама (за Божјото присуство како светлина и оган, парафразирано).",
+      "Св. Јустин Поповиќ, Толкување на посланијата на Св. апостол Павле (парафразирано).",
+      "Изреки на пустинските отци (Патерик).",
+      "Божествена Литургија на Св. Јован Златоуст."
+    ]
+  },
+  "sources": {
+    "bible_en": "World English Bible (WEB), Public Domain",
+    "bible_mk": "Свето Писмо: Стандардна Библија 2006 (MK2006D), © Библиско здружение на Р. Македонија"
+  }
+}

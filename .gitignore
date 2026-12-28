@@ -1,0 +1,12 @@
+node_modules
+dist
+.netlify
+.env
+.env.*
+!.env.example
+.DS_Store
+.pglite
+playwright-report
+test-results
+blob-report
+*.tsbuildinfo
